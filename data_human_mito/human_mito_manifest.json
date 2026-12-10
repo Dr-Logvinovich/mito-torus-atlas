@@ -1,0 +1,1260 @@
+{
+  "atlas_version": "1.1.0",
+  "utc_discovered": "2026-12-10T06:38:56Z",
+  "haplogroups": [
+    {
+      "acc": "PV560029.1",
+      "macro": "L0",
+      "haplogroup": "L0a",
+      "supergroup": "Africa_Root",
+      "climate": "Tropical",
+      "slen": 16570,
+      "country": "Ethiopia",
+      "title": "Homo sapiens isolate SH_30 haplogroup L0a mitochondrion, complete genome"
+    },
+    {
+      "acc": "PV560019.1",
+      "macro": "L0",
+      "haplogroup": "L0a",
+      "supergroup": "Africa_Root",
+      "climate": "Tropical",
+      "slen": 16570,
+      "country": "Ethiopia",
+      "title": "Homo sapiens isolate SH_13 haplogroup L0a mitochondrion, complete genome"
+    },
+    {
+      "acc": "PV559925.1",
+      "macro": "L0",
+      "haplogroup": "L0a",
+      "supergroup": "Africa_Root",
+      "climate": "Tropical",
+      "slen": 16568,
+      "country": "Ethiopia",
+      "title": "Homo sapiens isolate NAO_18 haplogroup L0a mitochondrion, complete genome"
+    },
+    {
+      "acc": "PV559803.1",
+      "macro": "L0",
+      "haplogroup": "L0a",
+      "supergroup": "Africa_Root",
+      "climate": "Tropical",
+      "slen": 16569,
+      "country": "Ethiopia",
+      "title": "Homo sapiens isolate KA_19 haplogroup L0a mitochondrion, complete genome"
+    },
+    {
+      "acc": "JQ045121.1",
+      "macro": "L1",
+      "haplogroup": "L1b",
+      "supergroup": "Africa_Root",
+      "climate": "Tropical",
+      "slen": 16567,
+      "country": "",
+      "title": "Homo sapiens isolate MAN913 mitochondrion, complete genome"
+    },
+    {
+      "acc": "JQ045119.1",
+      "macro": "L1",
+      "haplogroup": "L1b",
+      "supergroup": "Africa_Root",
+      "climate": "Tropical",
+      "slen": 16567,
+      "country": "",
+      "title": "Homo sapiens isolate MAN911 mitochondrion, complete genome"
+    },
+    {
+      "acc": "JQ045115.1",
+      "macro": "L1",
+      "haplogroup": "L1b",
+      "supergroup": "Africa_Root",
+      "climate": "Tropical",
+      "slen": 16567,
+      "country": "",
+      "title": "Homo sapiens isolate MAN907 mitochondrion, complete genome"
+    },
+    {
+      "acc": "JQ045114.1",
+      "macro": "L1",
+      "haplogroup": "L1b",
+      "supergroup": "Africa_Root",
+      "climate": "Tropical",
+      "slen": 16567,
+      "country": "",
+      "title": "Homo sapiens isolate MAN906 mitochondrion, complete genome"
+    },
+    {
+      "acc": "PV560009.1",
+      "macro": "L2",
+      "haplogroup": "L2a",
+      "supergroup": "Africa_Root",
+      "climate": "Tropical",
+      "slen": 16570,
+      "country": "Democratic Republic of the Congo",
+      "title": "Homo sapiens isolate QUI028 haplogroup L2a mitochondrion, complete genome"
+    },
+    {
+      "acc": "KJ185525.1",
+      "macro": "L2",
+      "haplogroup": "L2a",
+      "supergroup": "Africa_Root",
+      "climate": "Tropical",
+      "slen": 16568,
+      "country": "Angola",
+      "title": "Homo sapiens isolate NAB734 mitochondrion, complete genome"
+    },
+    {
+      "acc": "JQ045124.1",
+      "macro": "L2",
+      "haplogroup": "L2a",
+      "supergroup": "Africa_Root",
+      "climate": "Tropical",
+      "slen": 16569,
+      "country": "",
+      "title": "Homo sapiens isolate MAN917 mitochondrion, complete genome"
+    },
+    {
+      "acc": "JQ045122.1",
+      "macro": "L2",
+      "haplogroup": "L2a",
+      "supergroup": "Africa_Root",
+      "climate": "Tropical",
+      "slen": 16570,
+      "country": "",
+      "title": "Homo sapiens isolate MAN914 mitochondrion, complete genome"
+    },
+    {
+      "acc": "JQ045125.1",
+      "macro": "L3",
+      "haplogroup": "L3e",
+      "supergroup": "Africa_Root",
+      "climate": "Tropical",
+      "slen": 16567,
+      "country": "",
+      "title": "Homo sapiens isolate MAN918 mitochondrion, complete genome"
+    },
+    {
+      "acc": "JQ045118.1",
+      "macro": "L3",
+      "haplogroup": "L3e",
+      "supergroup": "Africa_Root",
+      "climate": "Tropical",
+      "slen": 16567,
+      "country": "",
+      "title": "Homo sapiens isolate MAN910 mitochondrion, complete genome"
+    },
+    {
+      "acc": "JQ045103.1",
+      "macro": "L3",
+      "haplogroup": "L3e",
+      "supergroup": "Africa_Root",
+      "climate": "Tropical",
+      "slen": 16567,
+      "country": "",
+      "title": "Homo sapiens isolate YOR944 mitochondrion, complete genome"
+    },
+    {
+      "acc": "JQ045096.1",
+      "macro": "L3",
+      "haplogroup": "L3e",
+      "supergroup": "Africa_Root",
+      "climate": "Tropical",
+      "slen": 16570,
+      "country": "",
+      "title": "Homo sapiens isolate YOR937 mitochondrion, complete genome"
+    },
+    {
+      "acc": "PZ371291.1",
+      "macro": "H",
+      "haplogroup": "H1-G1462A-T16189C-A16293C-C16400T",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16571,
+      "country": "",
+      "title": "Homo sapiens haplogroup H1-G1462A-T16189C-A16293C-C16400T mitochondrion, complete genome"
+    },
+    {
+      "acc": "PX402539.1",
+      "macro": "H",
+      "haplogroup": "H1",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16569,
+      "country": "",
+      "title": "Homo sapiens isolate F9 haplogroup H1 mitochondrion, complete genome"
+    },
+    {
+      "acc": "PX402537.1",
+      "macro": "H",
+      "haplogroup": "H1",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16569,
+      "country": "",
+      "title": "Homo sapiens isolate F7 haplogroup H1 mitochondrion, complete genome"
+    },
+    {
+      "acc": "PX402526.1",
+      "macro": "H",
+      "haplogroup": "H1",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16569,
+      "country": "",
+      "title": "Homo sapiens isolate F12 haplogroup H1 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MZ387956.1",
+      "macro": "HV",
+      "haplogroup": "HV0",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16571,
+      "country": "",
+      "title": "Homo sapiens haplogroup HV0 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MZ387863.1",
+      "macro": "HV",
+      "haplogroup": "HV0",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16570,
+      "country": "",
+      "title": "Homo sapiens haplogroup HV0 mitochondrion, complete genome"
+    },
+    {
+      "acc": "KY671124.1",
+      "macro": "HV",
+      "haplogroup": "HV0",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16569,
+      "country": "Russia: Belgorod region",
+      "title": "Homo sapiens isolate II_52_BG haplogroup HV0 mitochondrion, complete genome"
+    },
+    {
+      "acc": "JX153420.1",
+      "macro": "HV",
+      "haplogroup": "HV0",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16573,
+      "country": "Denmark",
+      "title": "Homo sapiens isolate 2505733 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MW389267.1",
+      "macro": "J",
+      "haplogroup": "J1c",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16566,
+      "country": "Italy",
+      "title": "Homo sapiens haplogroup J1c mitochondrion, complete genome"
+    },
+    {
+      "acc": "MT588263.1",
+      "macro": "J",
+      "haplogroup": "J1c",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16505,
+      "country": "Poland",
+      "title": "Homo sapiens isolate poz475 haplogroup J1c mitochondrion, complete genome"
+    },
+    {
+      "acc": "MT588222.1",
+      "macro": "J",
+      "haplogroup": "J1c",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16565,
+      "country": "Poland",
+      "title": "Homo sapiens isolate poz339 haplogroup J1c mitochondrion, complete genome"
+    },
+    {
+      "acc": "MH209577.1",
+      "macro": "J",
+      "haplogroup": "J1c",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16570,
+      "country": "",
+      "title": "Homo sapiens haplogroup J1c mitochondrion, complete genome"
+    },
+    {
+      "acc": "PX402963.1",
+      "macro": "T",
+      "haplogroup": "T1a",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16570,
+      "country": "Sudan: Shwaiga Arab",
+      "title": "Homo sapiens isolate Sg33 haplogroup T1a mitochondrion, complete genome"
+    },
+    {
+      "acc": "PX402924.1",
+      "macro": "T",
+      "haplogroup": "T1a",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16570,
+      "country": "Sudan: Halfawien Nubian",
+      "title": "Homo sapiens isolate H29 haplogroup T1a mitochondrion, complete genome"
+    },
+    {
+      "acc": "PV621823.1",
+      "macro": "T",
+      "haplogroup": "T1a",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16569,
+      "country": "Tunisia",
+      "title": "Homo sapiens isolate TUN27 haplogroup T1a mitochondrion, complete genome"
+    },
+    {
+      "acc": "OM794683.1",
+      "macro": "T",
+      "haplogroup": "T1a",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16570,
+      "country": "",
+      "title": "Homo sapiens haplogroup T1a mitochondrion, complete genome"
+    },
+    {
+      "acc": "KY496886.1",
+      "macro": "U",
+      "haplogroup": "U5a",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16569,
+      "country": "Finland",
+      "title": "Homo sapiens isolate MP_30 haplogroup U5a mitochondrion, complete genome"
+    },
+    {
+      "acc": "KY496884.1",
+      "macro": "U",
+      "haplogroup": "U5a",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16569,
+      "country": "Finland",
+      "title": "Homo sapiens isolate MP_28 haplogroup U5a mitochondrion, complete genome"
+    },
+    {
+      "acc": "KY496881.1",
+      "macro": "U",
+      "haplogroup": "U5a",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16569,
+      "country": "Finland",
+      "title": "Homo sapiens isolate MP_25 haplogroup U5a mitochondrion, complete genome"
+    },
+    {
+      "acc": "KY496875.1",
+      "macro": "U",
+      "haplogroup": "U5a",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16570,
+      "country": "Finland",
+      "title": "Homo sapiens isolate MP_19 haplogroup U5a mitochondrion, complete genome"
+    },
+    {
+      "acc": "PV560043.1",
+      "macro": "K",
+      "haplogroup": "K1a",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16574,
+      "country": "Ethiopia",
+      "title": "Homo sapiens isolate TS_14 haplogroup K1a mitochondrion, complete genome"
+    },
+    {
+      "acc": "PV559917.1",
+      "macro": "K",
+      "haplogroup": "K1a",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16574,
+      "country": "Ethiopia",
+      "title": "Homo sapiens isolate NAO_05 haplogroup K1a mitochondrion, complete genome"
+    },
+    {
+      "acc": "PV559680.1",
+      "macro": "K",
+      "haplogroup": "K1a",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16574,
+      "country": "Ethiopia",
+      "title": "Homo sapiens isolate HAH_25 haplogroup K1a mitochondrion, complete genome"
+    },
+    {
+      "acc": "PV559676.1",
+      "macro": "K",
+      "haplogroup": "K1a",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16574,
+      "country": "Ethiopia",
+      "title": "Homo sapiens isolate HAH_17 haplogroup K1a mitochondrion, complete genome"
+    },
+    {
+      "acc": "PV621706.1",
+      "macro": "I",
+      "haplogroup": "I1a",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16569,
+      "country": "Morocco",
+      "title": "Homo sapiens isolate MOR24 haplogroup I1a mitochondrion, complete genome"
+    },
+    {
+      "acc": "OQ982011.1",
+      "macro": "I",
+      "haplogroup": "I1a",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16574,
+      "country": "",
+      "title": "Homo sapiens haplogroup I1a mitochondrion, complete genome"
+    },
+    {
+      "acc": "KY671085.1",
+      "macro": "I",
+      "haplogroup": "I1a",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16571,
+      "country": "Russia: Vladimir region",
+      "title": "Homo sapiens isolate 821_Vl haplogroup I1a mitochondrion, complete genome"
+    },
+    {
+      "acc": "KY671032.1",
+      "macro": "I",
+      "haplogroup": "I1a",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16574,
+      "country": "Russia: Tula region",
+      "title": "Homo sapiens isolate 90_T haplogroup I1a mitochondrion, complete genome"
+    },
+    {
+      "acc": "GU290216.1",
+      "macro": "N",
+      "haplogroup": "N1a",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16574,
+      "country": "",
+      "title": "Homo sapiens isolate Russian_330 mitochondrion, complete genome"
+    },
+    {
+      "acc": "GU290215.1",
+      "macro": "N",
+      "haplogroup": "N1a",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16574,
+      "country": "",
+      "title": "Homo sapiens isolate Russian_233 mitochondrion, complete genome"
+    },
+    {
+      "acc": "GU290214.1",
+      "macro": "N",
+      "haplogroup": "N1a",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16570,
+      "country": "",
+      "title": "Homo sapiens isolate Kazakh_93 mitochondrion, complete genome"
+    },
+    {
+      "acc": "GU290213.1",
+      "macro": "N",
+      "haplogroup": "N1a",
+      "supergroup": "Eurasia_West",
+      "climate": "Temperate",
+      "slen": 16574,
+      "country": "",
+      "title": "Homo sapiens isolate N1a_15 mitochondrion, complete genome"
+    },
+    {
+      "acc": "GU123012.1",
+      "macro": "M",
+      "haplogroup": "M7b",
+      "supergroup": "Asia_Pacific",
+      "climate": "Subtrop",
+      "slen": 16569,
+      "country": "Russia",
+      "title": "Homo sapiens isolate Tm45 mitochondrion, complete genome"
+    },
+    {
+      "acc": "PV695909.1",
+      "macro": "M",
+      "haplogroup": "M9a",
+      "supergroup": "Asia_Pacific",
+      "climate": "Subtrop",
+      "slen": 16571,
+      "country": "China",
+      "title": "UNVERIFIED: Homo sapiens isolate TJ036 haplogroup M9a mitochondrion, complete genome"
+    },
+    {
+      "acc": "PQ827343.1",
+      "macro": "B",
+      "haplogroup": "B2",
+      "supergroup": "Asia_Pacific",
+      "climate": "Subtrop",
+      "slen": 16568,
+      "country": "Peru",
+      "title": "Homo sapiens isolate LAL28 haplogroup B2 mitochondrion, complete genome"
+    },
+    {
+      "acc": "PQ827312.1",
+      "macro": "B",
+      "haplogroup": "B2",
+      "supergroup": "Asia_Pacific",
+      "climate": "Subtrop",
+      "slen": 16568,
+      "country": "Peru",
+      "title": "Homo sapiens isolate LAM33 haplogroup B2 mitochondrion, complete genome"
+    },
+    {
+      "acc": "PQ827308.1",
+      "macro": "B",
+      "haplogroup": "B2",
+      "supergroup": "Asia_Pacific",
+      "climate": "Subtrop",
+      "slen": 16568,
+      "country": "Peru",
+      "title": "Homo sapiens isolate LAM29 haplogroup B2 mitochondrion, complete genome"
+    },
+    {
+      "acc": "PQ827307.1",
+      "macro": "B",
+      "haplogroup": "B2",
+      "supergroup": "Asia_Pacific",
+      "climate": "Subtrop",
+      "slen": 16568,
+      "country": "Peru",
+      "title": "Homo sapiens isolate LAM28 haplogroup B2 mitochondrion, complete genome"
+    },
+    {
+      "acc": "PV695975.1",
+      "macro": "F",
+      "haplogroup": "F1a",
+      "supergroup": "Asia_Pacific",
+      "climate": "Subtrop",
+      "slen": 16568,
+      "country": "China",
+      "title": "UNVERIFIED: Homo sapiens isolate TJ104 haplogroup F1a mitochondrion, complete genome"
+    },
+    {
+      "acc": "PV695902.1",
+      "macro": "F",
+      "haplogroup": "F1a",
+      "supergroup": "Asia_Pacific",
+      "climate": "Subtrop",
+      "slen": 16567,
+      "country": "China",
+      "title": "UNVERIFIED: Homo sapiens isolate TJ029 haplogroup F1a mitochondrion, complete genome"
+    },
+    {
+      "acc": "MH449459.1",
+      "macro": "F",
+      "haplogroup": "F1a",
+      "supergroup": "Asia_Pacific",
+      "climate": "Subtrop",
+      "slen": 16568,
+      "country": "Viet Nam",
+      "title": "Homo sapiens isolate Tay380 haplogroup F1a mitochondrion, complete genome"
+    },
+    {
+      "acc": "MH449147.1",
+      "macro": "F",
+      "haplogroup": "F1a",
+      "supergroup": "Asia_Pacific",
+      "climate": "Subtrop",
+      "slen": 16566,
+      "country": "Viet Nam",
+      "title": "Homo sapiens isolate Kinh714 haplogroup F1a mitochondrion, complete genome"
+    },
+    {
+      "acc": "PX402889.1",
+      "macro": "R",
+      "haplogroup": "R0a",
+      "supergroup": "Asia_Pacific",
+      "climate": "Subtrop",
+      "slen": 16570,
+      "country": "Sudan: Copt",
+      "title": "Homo sapiens isolate C38 haplogroup R0a mitochondrion, complete genome"
+    },
+    {
+      "acc": "PX402887.1",
+      "macro": "R",
+      "haplogroup": "R0a",
+      "supergroup": "Asia_Pacific",
+      "climate": "Subtrop",
+      "slen": 16570,
+      "country": "Sudan: Copt",
+      "title": "Homo sapiens isolate C34 haplogroup R0a mitochondrion, complete genome"
+    },
+    {
+      "acc": "PX402886.1",
+      "macro": "R",
+      "haplogroup": "R0a",
+      "supergroup": "Asia_Pacific",
+      "climate": "Subtrop",
+      "slen": 16570,
+      "country": "Sudan: Copt",
+      "title": "Homo sapiens isolate C30 haplogroup R0a mitochondrion, complete genome"
+    },
+    {
+      "acc": "MH553807.1",
+      "macro": "R",
+      "haplogroup": "R9",
+      "supergroup": "Asia_Pacific",
+      "climate": "Subtrop",
+      "slen": 16570,
+      "country": "",
+      "title": "Homo sapiens isolate 188 haplogroup R9 mitochondrion, complete genome"
+    },
+    {
+      "acc": "PQ827318.1",
+      "macro": "A",
+      "haplogroup": "A2+(64)+@153",
+      "supergroup": "Arctic_Americas",
+      "climate": "Arctic",
+      "slen": 16568,
+      "country": "Peru",
+      "title": "Homo sapiens isolate LAL02 haplogroup A2+(64)+@153 mitochondrion, complete genome"
+    },
+    {
+      "acc": "PQ827300.1",
+      "macro": "A",
+      "haplogroup": "A2+(64)",
+      "supergroup": "Arctic_Americas",
+      "climate": "Arctic",
+      "slen": 16568,
+      "country": "Peru",
+      "title": "Homo sapiens isolate LAM20 haplogroup A2+(64) mitochondrion, complete genome"
+    },
+    {
+      "acc": "PQ827292.1",
+      "macro": "A",
+      "haplogroup": "A2+(64)",
+      "supergroup": "Arctic_Americas",
+      "climate": "Arctic",
+      "slen": 16568,
+      "country": "Peru",
+      "title": "Homo sapiens isolate LAM12 haplogroup A2+(64) mitochondrion, complete genome"
+    },
+    {
+      "acc": "PQ827290.1",
+      "macro": "A",
+      "haplogroup": "A2+(64)",
+      "supergroup": "Arctic_Americas",
+      "climate": "Arctic",
+      "slen": 16568,
+      "country": "Peru",
+      "title": "Homo sapiens isolate LAM10 haplogroup A2+(64) mitochondrion, complete genome"
+    },
+    {
+      "acc": "MZ387780.1",
+      "macro": "C",
+      "haplogroup": "C1",
+      "supergroup": "Arctic_Americas",
+      "climate": "Arctic",
+      "slen": 16565,
+      "country": "",
+      "title": "Homo sapiens haplogroup C1 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF152735.1",
+      "macro": "C",
+      "haplogroup": "C1",
+      "supergroup": "Arctic_Americas",
+      "climate": "Arctic",
+      "slen": 16566,
+      "country": "Colombia: Guaviare",
+      "title": "Homo sapiens isolate Siriano haplogroup C1 mitochondrion, complete genome"
+    },
+    {
+      "acc": "HM804483.1",
+      "macro": "C",
+      "haplogroup": "C1",
+      "supergroup": "Arctic_Americas",
+      "climate": "Arctic",
+      "slen": 16574,
+      "country": "",
+      "title": "Homo sapiens haplogroup C1 mitochondrion, complete genome"
+    },
+    {
+      "acc": "KU523336.1",
+      "macro": "C",
+      "haplogroup": "C1*",
+      "supergroup": "Arctic_Americas",
+      "climate": "Arctic",
+      "slen": 16538,
+      "country": "Bolivia",
+      "title": "Homo sapiens isolate ACAD13245 haplogroup C1* mitochondrion, complete genome"
+    },
+    {
+      "acc": "PV695941.1",
+      "macro": "D",
+      "haplogroup": "D4a",
+      "supergroup": "Arctic_Americas",
+      "climate": "Arctic",
+      "slen": 16571,
+      "country": "China",
+      "title": "UNVERIFIED: Homo sapiens isolate TJ069 haplogroup D4a mitochondrion, complete genome"
+    },
+    {
+      "acc": "MH449555.1",
+      "macro": "D",
+      "haplogroup": "D4a",
+      "supergroup": "Arctic_Americas",
+      "climate": "Arctic",
+      "slen": 16570,
+      "country": "Viet Nam",
+      "title": "Homo sapiens isolate Mang297 haplogroup D4a mitochondrion, complete genome"
+    },
+    {
+      "acc": "MH449283.1",
+      "macro": "D",
+      "haplogroup": "D4a",
+      "supergroup": "Arctic_Americas",
+      "climate": "Arctic",
+      "slen": 16570,
+      "country": "Viet Nam",
+      "title": "Homo sapiens isolate Mang307 haplogroup D4a mitochondrion, complete genome"
+    },
+    {
+      "acc": "MH449281.1",
+      "macro": "D",
+      "haplogroup": "D4a",
+      "supergroup": "Arctic_Americas",
+      "climate": "Arctic",
+      "slen": 16570,
+      "country": "Viet Nam",
+      "title": "Homo sapiens isolate Mang305 haplogroup D4a mitochondrion, complete genome"
+    },
+    {
+      "acc": "PV695829.1",
+      "macro": "G",
+      "haplogroup": "G2a",
+      "supergroup": "Arctic_Americas",
+      "climate": "Arctic",
+      "slen": 16570,
+      "country": "China",
+      "title": "UNVERIFIED: Homo sapiens isolate Y065 haplogroup G2a mitochondrion, complete genome"
+    },
+    {
+      "acc": "MG660775.1",
+      "macro": "G",
+      "haplogroup": "G2a-152!",
+      "supergroup": "Arctic_Americas",
+      "climate": "Arctic",
+      "slen": 16568,
+      "country": "Russia: Sakhalin, Nogliki",
+      "title": "Homo sapiens isolate Nvh1629 haplogroup G2a-152! mitochondrion, complete genome"
+    },
+    {
+      "acc": "GU123045.1",
+      "macro": "G",
+      "haplogroup": "G2a",
+      "supergroup": "Arctic_Americas",
+      "climate": "Arctic",
+      "slen": 16571,
+      "country": "Russia",
+      "title": "Homo sapiens isolate Tm139 mitochondrion, complete genome"
+    },
+    {
+      "acc": "PV695966.1",
+      "macro": "G",
+      "haplogroup": "G1a",
+      "supergroup": "Arctic_Americas",
+      "climate": "Arctic",
+      "slen": 16571,
+      "country": "China",
+      "title": "UNVERIFIED: Homo sapiens isolate TJ095 haplogroup G1a mitochondrion, complete genome"
+    },
+    {
+      "acc": "MG660559.1",
+      "macro": "Z",
+      "haplogroup": "Z1a",
+      "supergroup": "Arctic_Americas",
+      "climate": "Arctic",
+      "slen": 16567,
+      "country": "Russia: Bekovo",
+      "title": "Homo sapiens isolate TL1603 haplogroup Z1a mitochondrion, complete genome"
+    },
+    {
+      "acc": "MK217945.1",
+      "macro": "Z",
+      "haplogroup": "Z1a",
+      "supergroup": "Arctic_Americas",
+      "climate": "Arctic",
+      "slen": 16569,
+      "country": "Russia",
+      "title": "Homo sapiens isolate Kor9370 haplogroup Z1a mitochondrion, complete genome"
+    },
+    {
+      "acc": "MK217935.1",
+      "macro": "Z",
+      "haplogroup": "Z1a",
+      "supergroup": "Arctic_Americas",
+      "climate": "Arctic",
+      "slen": 16569,
+      "country": "Russia",
+      "title": "Homo sapiens isolate Kor9349 haplogroup Z1a mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF043514.1",
+      "macro": "Z",
+      "haplogroup": "Z1a*",
+      "supergroup": "Arctic_Americas",
+      "climate": "Arctic",
+      "slen": 16568,
+      "country": "Russia: Irkutsk Region",
+      "title": "Homo sapiens isolate 633_Br haplogroup Z1a* mitochondrion, complete genome"
+    }
+  ],
+  "paleo_panel": [
+    {
+      "key": "Human_rCRS",
+      "label": "Modern Human rCRS",
+      "group": "modern_sapiens",
+      "age_bp": 0,
+      "acc": "NC_012920.1"
+    },
+    {
+      "key": "Otzi_Iceman",
+      "label": "Otzi Iceman (K1f)",
+      "group": "ancient_sapiens",
+      "age_bp": 5300,
+      "acc": "EU810403.1"
+    },
+    {
+      "key": "Loschbour_WHG",
+      "label": "Loschbour WHG (U5b1a)",
+      "group": "ancient_sapiens",
+      "age_bp": 8000,
+      "acc": "KC521455.1"
+    },
+    {
+      "key": "Kostenki14",
+      "label": "Kostenki 14 (U2)",
+      "group": "ancient_sapiens",
+      "age_bp": 37000,
+      "acc": "FN600416.1"
+    },
+    {
+      "key": "Tianyuan_40k",
+      "label": "Tianyuan (B)",
+      "group": "ancient_sapiens",
+      "age_bp": 40000,
+      "acc": "KC417443.1"
+    },
+    {
+      "key": "Vindija33_16",
+      "label": "Vindija 33.16 Neand.",
+      "group": "neanderthal",
+      "age_bp": 38000,
+      "acc": "NC_011137.1"
+    },
+    {
+      "key": "Mezmaiskaya1",
+      "label": "Mezmaiskaya 1 Neand.",
+      "group": "neanderthal",
+      "age_bp": 65000,
+      "acc": "FM865411.1"
+    },
+    {
+      "key": "Chagyrskaya_Neand",
+      "label": "Chagyrskaya Neand.",
+      "group": "neanderthal",
+      "age_bp": 80000,
+      "acc": "MK388903.1"
+    },
+    {
+      "key": "Altai_Neand",
+      "label": "Altai Neand. (Den 5)",
+      "group": "neanderthal",
+      "age_bp": 122000,
+      "acc": "KC879692.1"
+    },
+    {
+      "key": "Denisova_3",
+      "label": "Denisova 3",
+      "group": "denisovan",
+      "age_bp": 72000,
+      "acc": "NC_013993.1"
+    },
+    {
+      "key": "Denisova_4",
+      "label": "Denisova 4",
+      "group": "denisovan",
+      "age_bp": 80000,
+      "acc": "FR695060.1"
+    },
+    {
+      "key": "Denisova_8",
+      "label": "Denisova 8",
+      "group": "denisovan",
+      "age_bp": 110000,
+      "acc": "KT780370.1"
+    },
+    {
+      "key": "Sima_Huesos_430k",
+      "label": "Sima de los Huesos",
+      "group": "sima_archaic",
+      "age_bp": 430000,
+      "acc": "NC_023100.1"
+    },
+    {
+      "key": "Chimpanzee",
+      "label": "Chimpanzee (Pan trog.)",
+      "group": "great_ape",
+      "age_bp": 6000000,
+      "acc": "NC_001643.1"
+    },
+    {
+      "key": "Bonobo",
+      "label": "Bonobo (Pan paniscus)",
+      "group": "great_ape",
+      "age_bp": 6000000,
+      "acc": "NC_001644.1"
+    },
+    {
+      "key": "Gorilla",
+      "label": "Gorilla (G. gorilla)",
+      "group": "great_ape",
+      "age_bp": 8500000,
+      "acc": "NC_001645.1"
+    },
+    {
+      "key": "Orangutan",
+      "label": "Orangutan (P. pygmaeus)",
+      "group": "great_ape",
+      "age_bp": 14000000,
+      "acc": "NC_001646.1"
+    }
+  ],
+  "ncbi_numts": [
+    {
+      "acc": "XM_054315606.1",
+      "slen": 5226,
+      "title": "PREDICTED: Homo sapiens CLUH binding protein of NUMT mRNA (CLUH), transcript variant X7, mRNA"
+    },
+    {
+      "acc": "XM_054315605.1",
+      "slen": 5346,
+      "title": "PREDICTED: Homo sapiens CLUH binding protein of NUMT mRNA (CLUH), transcript variant X8, mRNA"
+    },
+    {
+      "acc": "XM_054315604.1",
+      "slen": 5171,
+      "title": "PREDICTED: Homo sapiens CLUH binding protein of NUMT mRNA (CLUH), transcript variant X5, mRNA"
+    },
+    {
+      "acc": "XM_054315603.1",
+      "slen": 5172,
+      "title": "PREDICTED: Homo sapiens CLUH binding protein of NUMT mRNA (CLUH), transcript variant X6, mRNA"
+    },
+    {
+      "acc": "XM_054315602.1",
+      "slen": 5285,
+      "title": "PREDICTED: Homo sapiens CLUH binding protein of NUMT mRNA (CLUH), transcript variant X3, mRNA"
+    },
+    {
+      "acc": "XM_054315601.1",
+      "slen": 5355,
+      "title": "PREDICTED: Homo sapiens CLUH binding protein of NUMT mRNA (CLUH), transcript variant X4, mRNA"
+    },
+    {
+      "acc": "XM_054315600.1",
+      "slen": 7450,
+      "title": "PREDICTED: Homo sapiens CLUH binding protein of NUMT mRNA (CLUH), transcript variant X2, mRNA"
+    },
+    {
+      "acc": "XM_054315599.1",
+      "slen": 6036,
+      "title": "PREDICTED: Homo sapiens CLUH binding protein of NUMT mRNA (CLUH), transcript variant X1, mRNA"
+    },
+    {
+      "acc": "XM_047435695.1",
+      "slen": 5346,
+      "title": "PREDICTED: Homo sapiens CLUH binding protein of NUMT mRNA (CLUH), transcript variant X8, mRNA"
+    },
+    {
+      "acc": "XM_047435694.1",
+      "slen": 5198,
+      "title": "PREDICTED: Homo sapiens CLUH binding protein of NUMT mRNA (CLUH), transcript variant X7, mRNA"
+    },
+    {
+      "acc": "XM_047435693.1",
+      "slen": 5172,
+      "title": "PREDICTED: Homo sapiens CLUH binding protein of NUMT mRNA (CLUH), transcript variant X6, mRNA"
+    },
+    {
+      "acc": "XM_047435692.1",
+      "slen": 5171,
+      "title": "PREDICTED: Homo sapiens CLUH binding protein of NUMT mRNA (CLUH), transcript variant X5, mRNA"
+    },
+    {
+      "acc": "XM_024450679.2",
+      "slen": 5355,
+      "title": "PREDICTED: Homo sapiens CLUH binding protein of NUMT mRNA (CLUH), transcript variant X4, mRNA"
+    },
+    {
+      "acc": "XM_011523768.4",
+      "slen": 5201,
+      "title": "PREDICTED: Homo sapiens CLUH binding protein of NUMT mRNA (CLUH), transcript variant X3, mRNA"
+    },
+    {
+      "acc": "XM_024450676.2",
+      "slen": 5754,
+      "title": "PREDICTED: Homo sapiens CLUH binding protein of NUMT mRNA (CLUH), transcript variant X2, mRNA"
+    },
+    {
+      "acc": "XM_024450675.2",
+      "slen": 5757,
+      "title": "PREDICTED: Homo sapiens CLUH binding protein of NUMT mRNA (CLUH), transcript variant X1, mRNA"
+    },
+    {
+      "acc": "NM_001366661.1",
+      "slen": 5357,
+      "title": "Homo sapiens CLUH binding protein of NUMT mRNA (CLUH), transcript variant 1, mRNA"
+    },
+    {
+      "acc": "NM_015229.4",
+      "slen": 5354,
+      "title": "Homo sapiens CLUH binding protein of NUMT mRNA (CLUH), transcript variant 2, mRNA"
+    },
+    {
+      "acc": "NM_001366662.1",
+      "slen": 5243,
+      "title": "Homo sapiens CLUH binding protein of NUMT mRNA (CLUH), transcript variant 3, mRNA"
+    },
+    {
+      "acc": "NM_001040110.2",
+      "slen": 3517,
+      "title": "Homo sapiens nuclear respiratory factor 1 (NRF1), transcript variant 2, mRNA"
+    },
+    {
+      "acc": "NM_018696.3",
+      "slen": 2211,
+      "title": "Homo sapiens elaC ribonuclease Z 1 (ELAC1), mRNA"
+    },
+    {
+      "acc": "NM_001293164.2",
+      "slen": 3406,
+      "title": "Homo sapiens nuclear respiratory factor 1 (NRF1), transcript variant 4, mRNA"
+    },
+    {
+      "acc": "NM_001293163.2",
+      "slen": 3578,
+      "title": "Homo sapiens nuclear respiratory factor 1 (NRF1), transcript variant 3, mRNA"
+    },
+    {
+      "acc": "NM_021640.4",
+      "slen": 1202,
+      "title": "Homo sapiens MYG1 exonuclease (MYG1), mRNA"
+    },
+    {
+      "acc": "NM_005011.5",
+      "slen": 3518,
+      "title": "Homo sapiens nuclear respiratory factor 1 (NRF1), transcript variant 1, mRNA"
+    },
+    {
+      "acc": "AH006179.2",
+      "slen": 1611,
+      "title": "Homo sapiens chromosome 7 nuclear respiratory factor 1 (NRF1) gene, exons 1 through 6"
+    },
+    {
+      "acc": "KM281533.1",
+      "slen": 14317,
+      "title": "Homo sapiens isolate HGDP00716 polymorphic numt genomic sequence; nuclear copy of mitochondrial sequence"
+    },
+    {
+      "acc": "KM281532.1",
+      "slen": 7763,
+      "title": "Homo sapiens isolate HGDP00950 polymorphic numt genomic sequence; nuclear copy of mitochondrial sequence"
+    },
+    {
+      "acc": "KM281526.1",
+      "slen": 2027,
+      "title": "Homo sapiens isolate HGDP01029 polymorphic numt genomic sequence; nuclear copy of mitochondrial sequence"
+    },
+    {
+      "acc": "KM281523.1",
+      "slen": 1870,
+      "title": "Homo sapiens isolate HGDP00474 polymorphic numt genomic sequence; nuclear copy of mitochondrial sequence"
+    },
+    {
+      "acc": "KM281521.1",
+      "slen": 12416,
+      "title": "Homo sapiens isolate HGDP00462 polymorphic numt genomic sequence; nuclear copy of mitochondrial sequence"
+    },
+    {
+      "acc": "L22454.1",
+      "slen": 2969,
+      "title": "Homo sapiens nuclear respiratory factor-1 (NRF-1) mRNA, complete cds"
+    },
+    {
+      "acc": "X02226.1",
+      "slen": 1641,
+      "title": "Human nuclear mitochondrial DNA-like region homologous to mitochondrial 16S rRNA and 12S rRNA 3' portion"
+    }
+  ],
+  "ancient_refseq_numts": [
+    {
+      "symbol": "MTRNR2L1",
+      "chr_acc": "NC_000017.11",
+      "start_1b": 22523415,
+      "stop_1b": 22524663,
+      "slen": 1249,
+      "title": "MTRNR2L1 (NC_000017.11:22523415-22524663) MT-RNR2 like 1 (pseudogene)"
+    },
+    {
+      "symbol": "MTRNR2L8",
+      "chr_acc": "NC_000011.10",
+      "start_1b": 10507887,
+      "stop_1b": 10509176,
+      "slen": 1290,
+      "title": "MTRNR2L8 (NC_000011.10:10507887-10509176) MT-RNR2 like 8 (pseudogene)"
+    },
+    {
+      "symbol": "MTRNR2L5",
+      "chr_acc": "NC_000010.11",
+      "start_1b": 55599042,
+      "stop_1b": 55600728,
+      "slen": 1687,
+      "title": "MTRNR2L5 (NC_000010.11:55599042-55600728) MT-RNR2 like 5 (pseudogene)"
+    },
+    {
+      "symbol": "MTRNR2L10",
+      "chr_acc": "NC_000023.11",
+      "start_1b": 55181392,
+      "stop_1b": 55182442,
+      "slen": 1051,
+      "title": "MTRNR2L10 (NC_000023.11:55181392-55182442) MT-RNR2 like 10 (pseudogene)"
+    },
+    {
+      "symbol": "MTRNR2L4",
+      "chr_acc": "NC_000016.10",
+      "start_1b": 3371053,
+      "stop_1b": 3372283,
+      "slen": 1231,
+      "title": "MTRNR2L4 (NC_000016.10:3371053-3372283) MT-RNR2 like 4 (pseudogene)"
+    },
+    {
+      "symbol": "MTRNR2L7",
+      "chr_acc": "NC_000010.11",
+      "start_1b": 37601438,
+      "stop_1b": 37602974,
+      "slen": 1537,
+      "title": "MTRNR2L7 (NC_000010.11:37601438-37602974) MT-RNR2 like 7 (pseudogene)"
+    },
+    {
+      "symbol": "MTRNR2L12",
+      "chr_acc": "NC_000003.12",
+      "start_1b": 96617186,
+      "stop_1b": 96618223,
+      "slen": 1038,
+      "title": "MTRNR2L12 (NC_000003.12:96617186-96618223) MT-RNR2 like 12 (pseudogene)"
+    },
+    {
+      "symbol": "MTRNR2L13",
+      "chr_acc": "NC_000004.12",
+      "start_1b": 116298860,
+      "stop_1b": 116300322,
+      "slen": 1463,
+      "title": "MTRNR2L13 (NC_000004.12:116298860-116300322) MT-RNR2 like 13 (pseudogene)"
+    },
+    {
+      "symbol": "MTRNR2L11",
+      "chr_acc": "NC_000001.11",
+      "start_1b": 237943724,
+      "stop_1b": 237945213,
+      "slen": 1490,
+      "title": "MTRNR2L11 (NC_000001.11:237943724-237945213) MT-RNR2 like 11 (pseudogene)"
+    },
+    {
+      "symbol": "MTCO1P12",
+      "chr_acc": "NC_000001.11",
+      "start_1b": 631074,
+      "stop_1b": 632616,
+      "slen": 1543,
+      "title": "MTCO1P12 (NC_000001.11:631074-632616) MT-CO1 pseudogene 12"
+    },
+    {
+      "symbol": "MTCYBP1",
+      "chr_acc": "NC_000024.10",
+      "start_1b": 8364032,
+      "stop_1b": 8365150,
+      "slen": 1119,
+      "title": "MTCYBP1 (NC_000024.10:8364032-8365150) MT-CYB pseudogene 1"
+    },
+    {
+      "symbol": "MTND1P22",
+      "chr_acc": "NC_000004.12",
+      "start_1b": 155462873,
+      "stop_1b": 155463823,
+      "slen": 951,
+      "title": "MTND1P22 (NC_000004.12:155462873-155463823) MT-ND1 pseudogene 22"
+    },
+    {
+      "symbol": "MTND2P28",
+      "chr_acc": "NC_000001.11",
+      "start_1b": 629640,
+      "stop_1b": 630686,
+      "slen": 1047,
+      "title": "MTND2P28 (NC_000001.11:629640-630686) MT-ND2 pseudogene 28"
+    },
+    {
+      "symbol": "MTND5P46",
+      "chr_acc": "NC_000002.12",
+      "start_1b": 237520685,
+      "stop_1b": 237523349,
+      "slen": 2665,
+      "title": "MTND5P46 (NC_000002.12:237520685-237523349) MT-ND5 pseudogene 46"
+    },
+    {
+      "symbol": "MTND5P44",
+      "chr_acc": "NC_000008.11",
+      "start_1b": 67583296,
+      "stop_1b": 67585348,
+      "slen": 2053,
+      "title": "MTND5P44 (NC_000008.11:67583296-67585348) MT-ND5 pseudogene 44"
+    },
+    {
+      "symbol": "MTND4P39",
+      "chr_acc": "NC_000008.11",
+      "start_1b": 67585601,
+      "stop_1b": 67586959,
+      "slen": 1359,
+      "title": "MTND4P39 (NC_000008.11:67585601-67586959) MT-ND4 pseudogene 39"
+    },
+    {
+      "symbol": "MTND5P45",
+      "chr_acc": "NC_000019.10",
+      "start_1b": 37572843,
+      "stop_1b": 37574748,
+      "slen": 1906,
+      "title": "MTND5P45 (NC_000019.10:37572843-37574748) MT-ND5 pseudogene 45"
+    },
+    {
+      "symbol": "MTCYBP42",
+      "chr_acc": "NC_000007.14",
+      "start_1b": 22747675,
+      "stop_1b": 22748804,
+      "slen": 1130,
+      "title": "MTCYBP42 (NC_000007.14:22747675-22748804) MT-CYB pseudogene 42"
+    }
+  ]
+}

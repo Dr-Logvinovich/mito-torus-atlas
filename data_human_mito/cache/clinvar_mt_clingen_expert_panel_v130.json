@@ -1,0 +1,2603 @@
+[
+  {
+    "uid": "689805",
+    "pos": 578,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TF):m.578T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9573",
+    "pos": 583,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TF):m.583G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "30005",
+    "pos": 586,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TF):m.586G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "870573",
+    "pos": 590,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TF):m.590A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "1177637",
+    "pos": 591,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TF):m.591C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "30006",
+    "pos": 608,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TF):m.608A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9574",
+    "pos": 611,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TF):m.611G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9576",
+    "pos": 616,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TF):m.616T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9577",
+    "pos": 616,
+    "ref": "T",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TF):m.616T>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "689818",
+    "pos": 618,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TF):m.618T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9575",
+    "pos": 622,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TF):m.622G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "178943",
+    "pos": 1027,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-RNR1):m.1027A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9631",
+    "pos": 1095,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-RNR1):m.1095T>C",
+    "condition": "kanamycin response - Toxicity; streptomycin response - Toxicity; gentamicin response - Toxicity; aminoglycoside antibacterials response - Toxicity",
+    "clinsig_desc": "drug response"
+  },
+  {
+    "uid": "9632",
+    "pos": 1494,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-RNR1):m.1494C>T",
+    "condition": "Mitochondrial disease; tobramycin response - Toxicity; aminoglycoside antibacterials response - Toxicity; kanamycin response - Toxicity",
+    "clinsig_desc": "Likely pathogenic; drug response"
+  },
+  {
+    "uid": "9628",
+    "pos": 1555,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-RNR1):m.1555A>G",
+    "condition": "Mitochondrial disease; aminoglycoside antibacterials response - Toxicity; kanamycin response - Toxicity; streptomycin response - Toxicity",
+    "clinsig_desc": "Pathogenic; drug response"
+  },
+  {
+    "uid": "9548",
+    "pos": 1606,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TV):m.1606G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "618222",
+    "pos": 1619,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TV):m.1619C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9549",
+    "pos": 1624,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TV):m.1624C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "689840",
+    "pos": 1630,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TV):m.1630A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "689846",
+    "pos": 1644,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TV):m.1644G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "689852",
+    "pos": 1659,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TV):m.1659T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "370043",
+    "pos": 1661,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TV):m.1661A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9600",
+    "pos": 3242,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TL1):m.3242G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9589",
+    "pos": 3243,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TL1):m.3243A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Pathogenic"
+  },
+  {
+    "uid": "689856",
+    "pos": 3243,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TL1):m.3243A>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9599",
+    "pos": 3249,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TL1):m.3249G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9595",
+    "pos": 3251,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TL1):m.3251A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9594",
+    "pos": 3252,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TL1):m.3252A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "689861",
+    "pos": 3255,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TL1):m.3255G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9591",
+    "pos": 3256,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TL1):m.3256C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "986454",
+    "pos": 3258,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TL1):m.3258T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9596",
+    "pos": 3260,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TL1):m.3260A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9590",
+    "pos": 3271,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TL1):m.3271T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Pathogenic"
+  },
+  {
+    "uid": "9598",
+    "pos": 3274,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TL1):m.3274A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "986458",
+    "pos": 3280,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TL1):m.3280A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "689870",
+    "pos": 3288,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TL1):m.3288A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "223247",
+    "pos": 3291,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TL1):m.3291T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "689871",
+    "pos": 3302,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TL1):m.3302A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9592",
+    "pos": 3303,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TL1):m.3303C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "692343",
+    "pos": 3357,
+    "ref": "G",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.3357G>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "65921",
+    "pos": 3376,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3376G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "692346",
+    "pos": 3380,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3380G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9725",
+    "pos": 3394,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.3394T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9722",
+    "pos": 3460,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3460G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Pathogenic"
+  },
+  {
+    "uid": "155880",
+    "pos": 3481,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3481G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "692361",
+    "pos": 3502,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.3502T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "65518",
+    "pos": 3635,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3635G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "1328561",
+    "pos": 3685,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.3685T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "3774391",
+    "pos": 3688,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3688G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9733",
+    "pos": 3697,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3697G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "65519",
+    "pos": 3700,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3700G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9736",
+    "pos": 3733,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3733G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "3900732",
+    "pos": 3734,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND1):m.3734A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "800504",
+    "pos": 3761,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3761C>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "155881",
+    "pos": 3890,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3890G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9734",
+    "pos": 3946,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3946G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9735",
+    "pos": 3949,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.3949T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "377340",
+    "pos": 4132,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.4132G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "692427",
+    "pos": 4142,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.4142G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9723",
+    "pos": 4160,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.4160T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9732",
+    "pos": 4171,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.4171C>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9602",
+    "pos": 4269,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TI):m.4269A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9604",
+    "pos": 4284,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TI):m.4284G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9607",
+    "pos": 4291,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TI):m.4291T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9603",
+    "pos": 4295,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TI):m.4295A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "689873",
+    "pos": 4296,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TI):m.4296G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "689874",
+    "pos": 4298,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TI):m.4298G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9606",
+    "pos": 4300,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TI):m.4300A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "689875",
+    "pos": 4308,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TI):m.4308G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9616",
+    "pos": 4332,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TQ):m.4332G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9615",
+    "pos": 4336,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TQ):m.4336T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Benign"
+  },
+  {
+    "uid": "689895",
+    "pos": 4372,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TQ):m.4372C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9578",
+    "pos": 4409,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TM):m.4409T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "689913",
+    "pos": 4437,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TM):m.4437C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "986440",
+    "pos": 4450,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TM):m.4450G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9721",
+    "pos": 4681,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND2):m.4681T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "1328512",
+    "pos": 4735,
+    "ref": "C",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND2):m.4735C>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "441150",
+    "pos": 4769,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND2):m.4769A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Benign"
+  },
+  {
+    "uid": "9720",
+    "pos": 4810,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND2):m.4810G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "439962",
+    "pos": 4983,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND2):m.4983C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9717",
+    "pos": 5244,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND2):m.5244G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "692567",
+    "pos": 5293,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND2):m.5293G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely benign"
+  },
+  {
+    "uid": "9556",
+    "pos": 5521,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TW):m.5521G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "155882",
+    "pos": 5523,
+    "ref": "T",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TW):m.5523T>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9557",
+    "pos": 5532,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TW):m.5532G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "689930",
+    "pos": 5538,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TW):m.5538G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "689933",
+    "pos": 5540,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TW):m.5540G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "689935",
+    "pos": 5543,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TW):m.5543T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9558",
+    "pos": 5545,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TW):m.5545C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9554",
+    "pos": 5549,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TW):m.5549G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "30007",
+    "pos": 5556,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TW):m.5556G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "689941",
+    "pos": 5558,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TW):m.5558A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9625",
+    "pos": 5591,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TA):m.5591G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "162370",
+    "pos": 5610,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TA):m.5610G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "162369",
+    "pos": 5631,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TA):m.5631G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9624",
+    "pos": 5650,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TA):m.5650G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "560167",
+    "pos": 5667,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TN):m.5667G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "986477",
+    "pos": 5690,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TN):m.5690A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9621",
+    "pos": 5692,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TN):m.5692T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "812543",
+    "pos": 5702,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TN):m.5702A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9620",
+    "pos": 5703,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TN):m.5703G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Pathogenic"
+  },
+  {
+    "uid": "9622",
+    "pos": 5728,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TN):m.5728T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "30001",
+    "pos": 5814,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TC):m.5814T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely benign"
+  },
+  {
+    "uid": "30002",
+    "pos": 5816,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TC):m.5816A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9550",
+    "pos": 5874,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TY):m.5874T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9552",
+    "pos": 5877,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TY):m.5877C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9669",
+    "pos": 5920,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.5920G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "692624",
+    "pos": 6145,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.6145G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9671",
+    "pos": 6328,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO1):m.6328C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "692657",
+    "pos": 6526,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6526T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9665",
+    "pos": 6721,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6721T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9664",
+    "pos": 6742,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6742T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9668",
+    "pos": 6930,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.6930G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "692687",
+    "pos": 6951,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.6951G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely benign"
+  },
+  {
+    "uid": "1676315",
+    "pos": 7028,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO1):m.7028C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Benign"
+  },
+  {
+    "uid": "1328511",
+    "pos": 7092,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.7092T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "692717",
+    "pos": 7222,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.7222A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "40158",
+    "pos": 7443,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.7443A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9663",
+    "pos": 7444,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.7444G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely benign"
+  },
+  {
+    "uid": "9568",
+    "pos": 7445,
+    "ref": "A",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TS1):m.7445A>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9563",
+    "pos": 7445,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TS1):m.7445A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Pathogenic"
+  },
+  {
+    "uid": "631469",
+    "pos": 7445,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TS1):m.7445A>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "869395",
+    "pos": 7453,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TS1):m.7453G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "631470",
+    "pos": 7462,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TS1):m.7462C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "42228",
+    "pos": 7476,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TS1):m.7476C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Benign"
+  },
+  {
+    "uid": "9569",
+    "pos": 7497,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TS1):m.7497G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "228859",
+    "pos": 7502,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TS1):m.7502C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "40885",
+    "pos": 7505,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TS1):m.7505T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9565",
+    "pos": 7510,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TS1):m.7510T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9566",
+    "pos": 7511,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TS1):m.7511T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9562",
+    "pos": 7512,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TS1):m.7512T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9619",
+    "pos": 7526,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TD):m.7526A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "690050",
+    "pos": 7566,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TD):m.7566G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9658",
+    "pos": 7587,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO2):m.7587T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "439912",
+    "pos": 7637,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO2):m.7637G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9660",
+    "pos": 7671,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO2):m.7671T>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "692767",
+    "pos": 7724,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO2):m.7724A>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "692768",
+    "pos": 7746,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO2):m.7746A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9662",
+    "pos": 7896,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO2):m.7896G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Pathogenic"
+  },
+  {
+    "uid": "430690",
+    "pos": 7989,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO2):m.7989T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9584",
+    "pos": 8296,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TK):m.8296A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "690063",
+    "pos": 8299,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TK):m.8299G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "986422",
+    "pos": 8306,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TK):m.8306T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9583",
+    "pos": 8313,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TK):m.8313G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "690070",
+    "pos": 8319,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TK):m.8319A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "986424",
+    "pos": 8340,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TK):m.8340G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9582",
+    "pos": 8342,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TK):m.8342G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9579",
+    "pos": 8344,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TK):m.8344A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Pathogenic"
+  },
+  {
+    "uid": "9580",
+    "pos": 8356,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TK):m.8356T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9585",
+    "pos": 8361,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TK):m.8361G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "690084",
+    "pos": 8362,
+    "ref": "T",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TK):m.8362T>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9581",
+    "pos": 8363,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TK):m.8363G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "370050",
+    "pos": 8418,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP8):m.8418T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "692855",
+    "pos": 8430,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP8):m.8430T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9640",
+    "pos": 8528,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP8):m.8528T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9639",
+    "pos": 8529,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP8):m.8529G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "618720",
+    "pos": 8553,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP8):m.8553C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "692900",
+    "pos": 8557,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP8):m.8557G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Benign"
+  },
+  {
+    "uid": "3900733",
+    "pos": 8570,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP8):m.8570T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "235260",
+    "pos": 8704,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.8704A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "692961",
+    "pos": 8719,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8719G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "692983",
+    "pos": 8783,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8783G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "235370",
+    "pos": 8803,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.8803A>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "155892",
+    "pos": 8839,
+    "ref": "G",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.8839G>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9645",
+    "pos": 8851,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.8851T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "235343",
+    "pos": 8932,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.8932C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Benign"
+  },
+  {
+    "uid": "1172526",
+    "pos": 8936,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8936T>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "191364",
+    "pos": 8969,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8969G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "155893",
+    "pos": 8989,
+    "ref": "G",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.8989G>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9642",
+    "pos": 8993,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.8993T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Pathogenic"
+  },
+  {
+    "uid": "9641",
+    "pos": 8993,
+    "ref": "T",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.8993T>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Pathogenic"
+  },
+  {
+    "uid": "693057",
+    "pos": 9025,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.9025G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "693058",
+    "pos": 9026,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.9026G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "693061",
+    "pos": 9032,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.9032T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "690280",
+    "pos": 9035,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.9035T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "693062",
+    "pos": 9038,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.9038T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "693064",
+    "pos": 9049,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.9049G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "693067",
+    "pos": 9055,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.9055G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Benign"
+  },
+  {
+    "uid": "376876",
+    "pos": 9091,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.9091A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Benign"
+  },
+  {
+    "uid": "693105",
+    "pos": 9134,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.9134A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "235698",
+    "pos": 9152,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.9152T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "986472",
+    "pos": 9155,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.9155A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9644",
+    "pos": 9176,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.9176T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Pathogenic"
+  },
+  {
+    "uid": "9650",
+    "pos": 9176,
+    "ref": "T",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.9176T>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9647",
+    "pos": 9185,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.9185T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Pathogenic"
+  },
+  {
+    "uid": "40153",
+    "pos": 9191,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.9191T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "370052",
+    "pos": 9237,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO3):m.9237G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9657",
+    "pos": 9379,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO3):m.9379G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "155885",
+    "pos": 9478,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO3):m.9478T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9652",
+    "pos": 9804,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO3):m.9804G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9655",
+    "pos": 9952,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO3):m.9952G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "690090",
+    "pos": 9997,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TG):m.9997T>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9611",
+    "pos": 9997,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TG):m.9997T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9612",
+    "pos": 10010,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TG):m.10010T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "690104",
+    "pos": 10034,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TG):m.10034T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Benign"
+  },
+  {
+    "uid": "156375",
+    "pos": 10134,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND3):m.10134C>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9714",
+    "pos": 10158,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND3):m.10158T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Pathogenic"
+  },
+  {
+    "uid": "1328510",
+    "pos": 10172,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND3):m.10172G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely benign"
+  },
+  {
+    "uid": "9712",
+    "pos": 10191,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND3):m.10191T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Pathogenic"
+  },
+  {
+    "uid": "9715",
+    "pos": 10197,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND3):m.10197G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Pathogenic"
+  },
+  {
+    "uid": "155887",
+    "pos": 10254,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND3):m.10254G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "690112",
+    "pos": 10406,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TR):m.10406G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "690113",
+    "pos": 10408,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TR):m.10408T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9623",
+    "pos": 10438,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TR):m.10438A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "30000",
+    "pos": 10450,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TR):m.10450A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "690123",
+    "pos": 10455,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TR):m.10455A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "690126",
+    "pos": 10460,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TR):m.10460T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9706",
+    "pos": 10563,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4L):m.10563T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "618217",
+    "pos": 10644,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4L):m.10644G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9707",
+    "pos": 10663,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4L):m.10663T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "618728",
+    "pos": 10931,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4):m.10931T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "522716",
+    "pos": 11467,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4):m.11467A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Benign"
+  },
+  {
+    "uid": "9711",
+    "pos": 11777,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4):m.11777C>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9708",
+    "pos": 11778,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4):m.11778G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Pathogenic"
+  },
+  {
+    "uid": "9610",
+    "pos": 12147,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TH):m.12147G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "690133",
+    "pos": 12148,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TH):m.12148T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9609",
+    "pos": 12183,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TH):m.12183G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "30004",
+    "pos": 12201,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TH):m.12201T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9561",
+    "pos": 12207,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TS2):m.12207G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "690161",
+    "pos": 12217,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TS2):m.12217A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "235361",
+    "pos": 12239,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TS2):m.12239C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Benign"
+  },
+  {
+    "uid": "9560",
+    "pos": 12258,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TS2):m.12258C>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "690177",
+    "pos": 12258,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TS2):m.12258C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "690178",
+    "pos": 12264,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TS2):m.12264C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "430687",
+    "pos": 12271,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TL2):m.12271T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "690181",
+    "pos": 12276,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TL2):m.12276G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "430688",
+    "pos": 12283,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TL2):m.12283G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "986494",
+    "pos": 12294,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TL2):m.12294G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "690193",
+    "pos": 12308,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TL2):m.12308A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Benign"
+  },
+  {
+    "uid": "9586",
+    "pos": 12315,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TL2):m.12315G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "986496",
+    "pos": 12316,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TL2):m.12316G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9587",
+    "pos": 12320,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TL2):m.12320A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "690197",
+    "pos": 12335,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TL2):m.12335T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "522717",
+    "pos": 12372,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.12372G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Benign"
+  },
+  {
+    "uid": "693460",
+    "pos": 12544,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.12544A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9698",
+    "pos": 12706,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.12706T>C (p.Phe124Leu)",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9699",
+    "pos": 12770,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.12770A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "65510",
+    "pos": 12811,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.12811T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Benign"
+  },
+  {
+    "uid": "9704",
+    "pos": 12848,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.12848C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9703",
+    "pos": 13042,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13042G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9700",
+    "pos": 13045,
+    "ref": "A",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13045A>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "693512",
+    "pos": 13046,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13046T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "430689",
+    "pos": 13051,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13051G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "693513",
+    "pos": 13063,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13063G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9701",
+    "pos": 13084,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13084A>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "693516",
+    "pos": 13094,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13094T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Pathogenic"
+  },
+  {
+    "uid": "986501",
+    "pos": 13379,
+    "ref": "A",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13379A>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "1693553",
+    "pos": 13379,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13379A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9702",
+    "pos": 13513,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13513G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Pathogenic"
+  },
+  {
+    "uid": "155889",
+    "pos": 13514,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13514A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "618218",
+    "pos": 13528,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13528A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely benign"
+  },
+  {
+    "uid": "9697",
+    "pos": 13730,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13730G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9692",
+    "pos": 14453,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14453G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9689",
+    "pos": 14459,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14459G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Pathogenic"
+  },
+  {
+    "uid": "693726",
+    "pos": 14465,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14465G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9693",
+    "pos": 14482,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14482C>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "65513",
+    "pos": 14482,
+    "ref": "C",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14482C>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9688",
+    "pos": 14484,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND6):m.14484T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Pathogenic"
+  },
+  {
+    "uid": "9694",
+    "pos": 14487,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND6):m.14487T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Pathogenic"
+  },
+  {
+    "uid": "9691",
+    "pos": 14495,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14495A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "65515",
+    "pos": 14568,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14568C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9690",
+    "pos": 14596,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14596A>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "209173",
+    "pos": 14597,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14597A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "374080",
+    "pos": 14598,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND6):m.14598T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "618219",
+    "pos": 14633,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14633A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9618",
+    "pos": 14674,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TE):m.14674T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "30003",
+    "pos": 14674,
+    "ref": "T",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TE):m.14674T>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "267298",
+    "pos": 14692,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TE):m.14692A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9617",
+    "pos": 14709,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TE):m.14709T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "690207",
+    "pos": 14710,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TE):m.14710G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "805947",
+    "pos": 14724,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TE):m.14724G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "690211",
+    "pos": 14739,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TE):m.14739G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9679",
+    "pos": 14846,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.14846G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9685",
+    "pos": 14849,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.14849T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "693828",
+    "pos": 15117,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15117T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9681",
+    "pos": 15150,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15150G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9682",
+    "pos": 15197,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15197T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9680",
+    "pos": 15242,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15242G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "140592",
+    "pos": 15326,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15326A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Benign"
+  },
+  {
+    "uid": "618216",
+    "pos": 15467,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15467A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9683",
+    "pos": 15579,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15579A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9678",
+    "pos": 15615,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15615G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "377369",
+    "pos": 15848,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15848A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "690233",
+    "pos": 15915,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TT):m.15915G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "39575",
+    "pos": 15923,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TT):m.15923A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "870596",
+    "pos": 15958,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TP):m.15958A>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9572",
+    "pos": 15967,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TP):m.15967G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  },
+  {
+    "uid": "9570",
+    "pos": 15990,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TP):m.15990C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "690271",
+    "pos": 16002,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TP):m.16002T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Uncertain significance"
+  }
+]

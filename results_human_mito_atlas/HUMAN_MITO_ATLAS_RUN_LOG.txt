@@ -1,0 +1,169 @@
+========================================================================================
+HUMAN MITOCHONDRIAL TORUS ATLAS v1.7.2 (Zero-RNG, Zero-NMF, p = 0, chrM = 25th Chr)
+========================================================================================
+
+[TRACK H0] Executing Mandatory 142/142 Algebraic, PELT, Anchor, Mito-Nuclear Shield, VUS, Viral, Thermal, Drug-Mito & Central Dogma Self-Tests...
+  -> ALL 142/142 SELF-TESTS PASSED! (Zero-RNG AST Verified)
+  -> Script SHA-256: f1666a023d2711cc08b9fea3...
+
+[TRACK H1] Auditing Human rCRS (NC_012920.1) as the 25th Human Chromosome...
+  -> rCRS: L=16,569 bp, GC=44.36%, CpG O/E=0.641, PR2-raw=53.8%, 3600D=14.2%
+  -> Circular WW/SS FFT: 3-bp beat=+0.0103, 10bp Nuc SNR=1.48 (vs Nuclear T2T histones!)
+  -> Blind 100-bp BIC LRV-PELT chi_KM : K=2 segs (R^2=0.078), cps_bp=[10746]
+  -> Blind 100-bp BIC LRV-PELT GC_skew: K=2 segs (R^2=0.170), cps_bp=[3315]
+
+[TRACK H2] Auditing Global Human Haplogroup Atlas (L0 -> Z)...
+  -> Audited 73 UNIQUE human mtDNA genomes (9 exact duplicates removed) across 21 macro-haplogroups (547 unique neutral SNPs).
+     DeepBranch_M_vs_N_OOA            | CpG_OE            : r_rb=-0.981 (p=2.02e-12, q_BH=9.68e-11)
+     Africa_Root_vs_Eurasia_West      | dist_BM2_rCRS_ppm : r_rb=+0.768 (p=6.88e-06, q_BH=1.45e-04)
+     DeepBranch_M_vs_N_OOA            | n_snps_vs_rCRS    : r_rb=+0.771 (p=9.92e-06, q_BH=1.45e-04)
+     Africa_Root_vs_Eurasia_West      | n_snps_vs_rCRS    : r_rb=+0.802 (p=1.21e-05, q_BH=1.45e-04)
+     Arctic_Americas_vs_Eurasia_West  | PR2_ok_raw_pct    : r_rb=-0.674 (p=6.00e-05, q_BH=5.59e-04)
+     Arctic_N_A_vs_EurasiaWest_N      | chi_KM            : r_rb=+0.984 (p=7.64e-05, q_BH=5.59e-04)
+
+[TRACK H3] Auditing 430,000-Year Paleo-mtDNA Chronology & TV-Shielded Firewall...
+  -> Loaded 17 paleo-hominin & great ape complete mtDNA rings.
+     Clock (All+Apes): rho_S=+0.822 (p=9.42e-05) | Hominins 430k: rho_S=+0.578 (p=4.90e-02) | TV-Shield: rho_S=+0.670 (p=1.71e-02)
+
+[TRACK H4] Auditing Human Nuclear Mitochondrial Fossils (NUMTs vs Matched rCRS Slices)...
+  -> Verified 23 homologous human NUMT fossils (16 Ancient Fixed, 7 Young Polymorphic).
+     ALL NUMTs (CpG_OE      ): 0.475 vs 0.631 (shift=-0.147, dec:inc=[18, 5], p=1.06e-02)
+     ALL NUMTs (abs_GC_skew ): 0.295 vs 0.354 (shift=-0.054, dec:inc=[23, 0], p=2.38e-07)
+     ALL NUMTs (PR2_raw_pct ): 51.351 vs 51.295 (shift=-0.470, dec:inc=[16, 7], p=9.31e-02)
+     ALL NUMTs (GC_pct      ): 40.191 vs 44.244 (shift=-3.747, dec:inc=[17, 6], p=3.47e-02)
+     Fossilization Clock (dCpG_OE     ): rho_S=-0.865 (p=1.04e-07, n=23)
+     Fossilization Clock (d_abs_GC_skew): rho_S=-0.954 (p=2.05e-12, n=23)
+     Fossilization Clock (dGC_pct     ): rho_S=-0.688 (p=2.87e-04, n=23)
+     Fossilization Clock (d_PR2_raw_pp): rho_S=-0.193 (p=3.78e-01, n=23)
+
+[TRACK H5] Auditing Live ClinVar (Pathogenic vs Benign vs H2 Neutral) & TALED/DdCBE Safety Map...
+     Pathogenic   (n=  32): Ti/Tv=9.67 dSW=+0.125 dKM=-0.281 Gran=63.04793125116122 ROS=0.0%
+     Pathogenic_plus_LP (n= 118): Ti/Tv=8.83 dSW=-0.119 dKM=-0.271 Gran=65.06409370190578 ROS=0.0%
+     Benign       (n=1001): Ti/Tv=17.20 dSW=+0.184 dKM=-0.027 Gran=58.74707222544989 ROS=0.0%
+     H2_Neutral   (n= 547): Ti/Tv=15.09 dSW=+0.060 dKM=-0.049 Gran=55.93061572325444 ROS=2.6%
+  -> Base-Editing Safety (+/-5bp Table 2): TALED=13 (Clean=2, RNA=3, STOP=1) | DdCBE=16 (5'-TC=0, Clean=1, RNA=6, STOP=1) | Tv=3
+  -> ClinVar Pathogenic Syndromes (strict): {'MELAS': 1, 'Leigh_NARP': 1, 'MERRF': 1, 'Hearing_Loss': 1, 'Myopathy_Cardio': 2, 'Mito_OXPHOS_Other': 20, 'Other': 6}
+  -> ClinVar Pathogenic+LP Syndromes      : {'LHON': 2, 'MELAS': 2, 'Leigh_NARP': 2, 'MERRF': 1, 'Hearing_Loss': 2, 'Myopathy_Cardio': 3, 'Mito_OXPHOS_Other': 98, 'Other': 8}
+
+[TRACK H6] Auditing Mito-Nuclear Anti-Cancer Shield (Live Tumor Rings + ClinVar Neoplasm + NCI GDC Nuclear Gatekeepers)...
+  -> Verified 228 UNIQUE somatic cancer mtDNA SNVs (sources={'NCBI_Tumor_Genomes_Private': 174, 'ClinVar_Neoplasm': 83, 'Tumor_Rings_Audited': 40}).
+     Cancer Somatic: Ti/Tv=13.25 dKM=-0.009 dKD=-0.6784615384615386 Stops=3/165 (1.82%) ROS=0.0%
+     Cancer_vs_Benign             | Mis_vs_Syn_Fisher     : A=40.625 vs B=85.075 (p=2.53e-29, q_BH=4.30e-28)
+     Cancer_vs_Pathogenic         | Mis_vs_Syn_Fisher     : A=40.625 vs B=94.444 (p=1.44e-05, q_BH=1.23e-04)
+     Cancer_vs_Benign             | StopGained_CDS_Fisher : A=1.818 vs B=0.000 (p=5.97e-03, q_BH=3.38e-02)
+     Cancer_vs_H2_Neutral         | Mis_vs_Syn_Fisher     : A=40.625 vs B=29.912 (p=1.96e-02, q_BH=8.32e-02)
+     18-Gene Nuclear+Antiviral Mito Shield (GDC n=1659): Ti/Tv=1.68 Mis=74.5% Stops=70/1509 (4.64%) dSW=-0.527 dKM=+0.002
+     Viral vs Non-Viral TCGA APOBEC3 TCW on Shield: Viral=26/179 (14.5%) vs Non-Viral=81/726 (11.2%) (Fisher p=2.44e-01)
+
+[TRACK H7] Auditing Zero-Parameter (p=0) Pathogenicity Index, Blind Holdout & Live ClinVar VUS Triage...
+     Pathogenic_vs_Benign                : TPI_p0 AUC=0.760 (p=5.51e-07) | Bio=0.582 | Evo=0.723 | V4=0.656
+     Pathogenic_vs_H2_Neutral            : TPI_p0 AUC=0.976 (p=1.21e-19) | Bio=0.749 | Evo=0.832 | V4=0.674
+     Holdout_LikelyPath_vs_LikelyBenign  : TPI_p0 AUC=0.819 (p=1.03e-21) | Bio=0.785 | Evo=0.721 | V4=0.668
+     WetLab_ClinGen_VCEP_Path_vs_Benign  : TPI_p0 AUC=0.821 (p=4.10e-06) | Bio=0.726 | Evo=0.824 | V4=0.595
+     WetLab_ClinGen_VCEP_Path_vs_H2_Neutral: TPI_p0 AUC=0.974 (p=1.71e-49) | Bio=0.826 | Evo=0.853 | V4=0.614
+  -> ClinVar VUS Triage (n=1234): High-Risk=665, Hidden Stops=23, Cancer-Overlap=21, Clean-Editable=115
+     Cohort sizes: {'Pathogenic': 32, 'Benign': 1001, 'Likely_Pathogenic_Holdout': 86, 'Likely_Benign_Holdout': 599, 'ClinVar_VUS_Disjoint': 1234, 'H2_Neutral': 547}
+     Nussinov tRNA Stem Break: Path=1/8 (12.5%) vs Ben=68/228 (29.8%) (Fisher p=4.43e-01)
+     Dual-Branch Table 1 vs Table 2 Stop Trap: VUS+Benign=17/21 (81.0%: 13 AGA/AGG + 4 TGA->TAA) vs Pathogenic=0/1 (0.0%, Fisher p=2.27e-01)
+     ClinGen VCEP Expert Panel Wet-Lab Cohort: {'Path_LP': 95, 'Ben_LB': 21, 'VUS': 172}
+
+[TRACK H8] Auditing BLAST-Blind Horizon, Non-Canonical MDPs (Humanin/MOTS-c/SHLP6) & 1.5-Gyr Endosymbiont Bridge...
+  -> At 40% divergence: BLAST 11-mer survival=0.36% vs V4 cos(W--)=77.4% | 100-bp Block-Scramble cos(BM2)=0.9591
+  -> Audited 5 known MDPs + 55 blind cryptic rRNA/D-loop ORFs + 4 endosymbiont rings.
+
+[TRACK H9] Auditing Viral-Mitochondrial Hijacking & Wet-Lab Transcriptomic Shutdown (GSE147507 + 10 Human Viruses)...
+  -> Wet-Lab GSE147507 (78 human samples, 21,797 genes | chrM=0, NucOXPHOS=23):
+     Calu3_SARS2     : NucOXPHOS=-0.636 (Down:Up=22:1, p=5.72e-06) | CI=-0.681 | POLG/TFAM=-0.084 | MAVS=+0.015 | Warburg=-0.122 | APOBEC3=+0.208
+     A549ACE2_SARS2  : NucOXPHOS=-0.833 (Down:Up=22:1, p=5.72e-06) | CI=-1.082 | POLG/TFAM=+0.030 | MAVS=-0.496 | Warburg=+0.507 | APOBEC3=+0.207
+     NHBE_SARS2      : NucOXPHOS=+0.055 (Down:Up=9:14, p=4.05e-01) | CI=+0.083 | POLG/TFAM=-0.050 | MAVS=-0.017 | Warburg=+0.144 | APOBEC3=+0.097
+     COVID19_Lung    : NucOXPHOS=-1.732 (Down:Up=22:1, p=5.72e-06) | CI=-1.776 | POLG/TFAM=-2.145 | MAVS=-2.567 | Warburg=-0.477 | APOBEC3=+1.148
+     A549_IAV        : NucOXPHOS=-0.040 (Down:Up=13:10, p=6.78e-01) | CI=-0.127 | POLG/TFAM=-0.214 | MAVS=-0.699 | Warburg=+0.096 | APOBEC3=+0.082
+     A549_RSV        : NucOXPHOS=-0.542 (Down:Up=19:4, p=2.60e-03) | CI=-0.752 | POLG/TFAM=+0.282 | MAVS=+0.210 | Warburg=+1.116 | APOBEC3=-0.308
+     A549_HPIV3      : NucOXPHOS=-0.430 (Down:Up=17:6, p=3.47e-02) | CI=-0.968 | POLG/TFAM=+0.351 | MAVS=-0.243 | Warburg=+0.312 | APOBEC3=+0.156
+  -> Audited 10 live NCBI RefSeq mitochondria-hijacking human viruses.
+     Viral Hijacker vs Rest (d_chi_KM    ): med_shift=+0.005, inc:dec=[6, 3] (p=5.08e-01)
+     Viral Hijacker vs Rest (d_CpG_OE    ): med_shift=+0.107, inc:dec=[7, 2] (p=1.80e-01)
+     Viral Hijacker vs Rest (d_mean_KD   ): med_shift=+0.079, inc:dec=[5, 4] (p=1.00e+00)
+     Viral Hijacker vs Rest (d_basic_pct ): med_shift=+2.707, inc:dec=[6, 3] (p=5.08e-01)
+
+[TRACK H10] Auditing Dual-Strand Complementarity & Wet-Lab Mito-to-DNA Fueling Circuit...
+  -> 37/37 Zero-Exception Strand Bipartition: (+)28/28 Amino vs (-)9/9 Keto (Exact Fisher p=8.04e-09)!
+  -> 22-tRNA Anticodon Pos-2 Inversion Law: (-)=7/8 Keto vs (+)=4/14 (MW p=0.0094, Fisher p=0.0237); NUN Hydrophobic on (+): 6/6
+  -> Replication Wave D_ssH (n=101 Major-Arc sectors): rho(GC_skew)=-0.361 (p=2.12e-04) | rho(chi_KM)=-0.425 (p=9.63e-06)
+  -> Perez (2017) Modular-Wrap & Control Firewall: max_wrap_err=0 | 6765-arc drop Path=28.1% vs Ben=32.2% (p=7.04e-01) vs H2Neu=47.5% (p=4.36e-02)
+  -> Wet-Lab Mito-to-DNA Fueling Coupling across n=78 Human Samples (GSE147507):
+     OXPHOS <-> Pyrimidine_ETC_Mito   : pooled=+0.656 (q=4.1e-10) | within-series=+0.693 (q=1.2e-11)
+     OXPHOS <-> Nuc_DNA_Repl_Repair   : pooled=+0.579 (q=8.5e-08) | within-series=+0.644 (q=6.1e-10)
+     OXPHOS <-> Purine_1C_Mito        : pooled=+0.407 (q=4.3e-04) | within-series=+0.352 (q=2.4e-03)
+     OXPHOS <-> Chromatin_Methyl_SAM  : pooled=+0.361 (q=1.8e-03) | within-series=+0.186 (q=1.0e-01)
+     OXPHOS <-> Chromatin_Open_Acetyl_aKG: pooled=-0.098 (q=3.9e-01) | within-series=-0.451 (q=6.8e-05)
+     OXPHOS <-> Antiviral_dNTP_Weapon : pooled=-0.125 (q=3.3e-01) | within-series=-0.320 (q=5.2e-03)
+     Top Gatekeepers vs OXPHOS: TET2=-0.83, DHODH=+0.68, OGG1=+0.63, POLE=+0.55, TK2=+0.55, MUTYH=+0.52, RRM2=+0.49, RAD51=+0.47
+
+[TRACK H11] Auditing Mitochondrial Thermodynamics, Febrile Stress & Proton-Leak Uncoupling...
+  -> SantaLucia (1998) Thermal Fragility: 22 mt-tRNAs med Tm=84.3 C (min=76.9 C) vs 13 CDS med Tm=86.6 C (delta=-2.2 C, MW p=3.15e-02)
+  -> tRNA Stem H-Bond Loss: Pathogenic=4/8 (50.0%) vs Benign=130/228 (57.0%) vs H2_Neutral=18/27 (66.7%)
+     tRNA Stem Loss Pathogenic_vs_Benign    : r_rb=+0.009 (MW p=9.65e-01, Fisher p=7.29e-01)
+     tRNA Stem Loss Pathogenic_vs_H2_Neutral: r_rb=+0.162 (MW p=4.76e-01, Fisher p=4.33e-01)
+  -> Wet-Lab GSE147507 Isothermal (37C) vs Febrile (COVID-19 Lung) Thermal & Uncoupling Audit:
+     Calu3_SARS2     [Isothermal_37C]: OXPHOS=-0.64 | CV=-0.27 | Leak=-0.49 (UCP2=-1.37, PPIF=-0.54) | UPRmt=-0.41 | HSP=-0.64 | Fever=+3.66
+     A549ACE2_SARS2  [Isothermal_37C]: OXPHOS=-0.83 | CV=-1.08 | Leak=-0.48 (UCP2=-2.15, PPIF=+1.15) | UPRmt=-0.78 | HSP=-0.41 | Fever=+2.44
+     NHBE_SARS2      [Isothermal_37C]: OXPHOS=+0.06 | CV=-0.14 | Leak=-0.01 (UCP2=-0.32, PPIF=+0.29) | UPRmt=+0.06 | HSP=+0.07 | Fever=+0.74
+     COVID19_Lung    [Febrile_InVivo]: OXPHOS=-1.73 | CV=-1.66 | Leak=-0.65 (UCP2=+3.36, PPIF=-0.65) | UPRmt=-1.69 | HSP=-0.87 | Fever=-0.16
+     A549_IAV        [Isothermal_37C]: OXPHOS=-0.04 | CV=-0.11 | Leak=+0.09 (UCP2=+0.02, PPIF=-0.30) | UPRmt=-0.03 | HSP=+0.18 | Fever=+0.21
+     A549_RSV        [Isothermal_37C]: OXPHOS=-0.54 | CV=-0.32 | Leak=-0.33 (UCP2=-2.12, PPIF=+0.89) | UPRmt=+0.55 | HSP=+1.47 | Fever=+1.77
+     A549_HPIV3      [Isothermal_37C]: OXPHOS=-0.43 | CV=-0.27 | Leak=-0.09 (UCP2=-1.43, PPIF=+0.04) | UPRmt=-0.12 | HSP=+0.08 | Fever=+1.09
+     OXPHOS <-> Proton_Leak_Uncoupling: pooled=+0.782 (q=1.4e-16) | within-series=+0.775 (q=2.1e-16)
+     OXPHOS <-> ATP_Synthase_ComplexV : pooled=+0.720 (q=2.6e-13) | within-series=+0.782 (q=1.5e-16)
+     OXPHOS <-> Mito_UPRmt_Chaperones : pooled=+0.304 (q=8.4e-03) | within-series=+0.248 (q=2.9e-02)
+     OXPHOS <-> Cytosolic_HeatShock   : pooled=+0.137 (q=2.3e-01) | within-series=+0.447 (q=5.0e-05)
+     OXPHOS <-> Pyrogenic_Fever_Axis  : pooled=-0.702 (q=1.4e-12) | within-series=-0.677 (q=1.7e-11)
+
+[TRACK H12] Auditing Antipyretic & Anti-Inflammatory Drug-Mitochondrial Interactions (IMM Matrix Trap + GSE147507 Ruxolitinib Trial)...
+     Salicylate (Aspirin)  : pKa=2.97 logP=2.26 | IMM Matrix Trap=10.00x | Protonophore=YES | Nernst37=398x
+     Diclofenac (NSAID)    : pKa=4.15 logP=4.51 | IMM Matrix Trap= 9.99x | Protonophore=YES | Nernst37=398x
+     Naproxen (NSAID)      : pKa=4.15 logP=3.18 | IMM Matrix Trap= 9.99x | Protonophore=YES | Nernst37=398x
+     Ibuprofen (NSAID)     : pKa=4.45 logP=3.97 | IMM Matrix Trap= 9.97x | Protonophore=YES | Nernst37=398x
+     Paracetamol (APAP)    : pKa=9.38 logP=0.46 | IMM Matrix Trap= 1.04x | Protonophore=no  | Nernst37=398x
+  -> Complex V Auto-Discovered in GSE147507: 3 genes (ATPAF1, ATPAF2, DMAC2L)
+     Calu3_SARS2      : OXPHOS=-0.64 | CV=-0.27 | ReyeBetaOx=-0.23 | APAP_GSH=-0.27 | JNK_mPTP=-0.07 | COX_PGE2=+0.19 | IFN=+3.83
+     A549ACE2_SARS2   : OXPHOS=-0.83 | CV=-1.08 | ReyeBetaOx=-0.92 | APAP_GSH=-1.21 | JNK_mPTP=-0.32 | COX_PGE2=+0.27 | IFN=+5.31
+     A549ACE2_Rux_vsM : OXPHOS=-0.81 | CV=-0.82 | ReyeBetaOx=-0.81 | APAP_GSH=-1.11 | JNK_mPTP=-0.14 | COX_PGE2=+0.15 | IFN=+0.66
+     Rux_Delta_vsS2   : OXPHOS=+0.08 | CV=+0.19 | ReyeBetaOx=+0.12 | APAP_GSH=+0.08 | JNK_mPTP=+0.15 | COX_PGE2=-0.13 | IFN=-4.65
+     COVID19_Lung     : OXPHOS=-1.73 | CV=-1.66 | ReyeBetaOx=-2.31 | APAP_GSH=-0.91 | JNK_mPTP=-2.45 | COX_PGE2=-1.23 | IFN=+4.80
+     A549_RSV         : OXPHOS=-0.54 | CV=-0.32 | ReyeBetaOx=-0.02 | APAP_GSH=-0.42 | JNK_mPTP=+0.25 | COX_PGE2=+0.52 | IFN=+4.83
+     A549_HPIV3       : OXPHOS=-0.43 | CV=-0.27 | ReyeBetaOx=-0.00 | APAP_GSH=-0.33 | JNK_mPTP=+0.08 | COX_PGE2=+0.31 | IFN=+5.66
+     A549_IAV         : OXPHOS=-0.04 | CV=-0.11 | ReyeBetaOx=+0.00 | APAP_GSH=-0.08 | JNK_mPTP=+0.08 | COX_PGE2=-0.06 | IFN=-0.81
+     OXPHOS <-> APAP_GSH_Mito_Detox     : pooled=+0.740 (q=7.9e-14) | within-series=+0.602 (q=8.7e-09)
+     OXPHOS <-> ATP_Synthase_ComplexV   : pooled=+0.720 (q=4.2e-13) | within-series=+0.782 (q=1.2e-16)
+     OXPHOS <-> Reye_Mito_BetaOxidation : pooled=+0.602 (q=1.1e-08) | within-series=+0.680 (q=2.1e-11)
+     OXPHOS <-> PhaseII_Drug_Conjugation: pooled=+0.315 (q=8.0e-03) | within-series=+0.797 (q=2.1e-17)
+     OXPHOS <-> APAP_JNK_mPTP_Cascade   : pooled=+0.124 (q=3.2e-01) | within-series=+0.213 (q=6.9e-02)
+     OXPHOS <-> COX_PGE2_Fever_Targets  : pooled=+0.036 (q=7.5e-01) | within-series=-0.193 (q=9.1e-02)
+     OXPHOS <-> IFN_Antiviral_Alarm     : pooled=-0.220 (q=7.0e-02) | within-series=-0.447 (q=5.5e-05)
+     OXPHOS <-> Pyrogenic_Fever_Axis    : pooled=-0.702 (q=2.2e-12) | within-series=-0.677 (q=2.1e-11)
+  -> ClinVar chrM Pharmacogenetic Loci Verified (All Buckets): 4/4 (A>G@1555[pathogenic], C>T@1494[likely pathogenic], T>C@1095[other], A>G@827[uncertain significance])
+
+[TRACK H13] Auditing Central Dogma Causal Closure (DNA -> RNA G4/Punctuation -> 22-tRNA Pos-35 Shield & Taurine ND6 -> Mitoribosome)...
+  -> G4/G3+ Asymmetry: G4 L(+)=0 vs H(-)=5 (p=6.25e-02) | G3+ runs 57 vs 400 (7.0x, p=1.66e-64); Poly-A Stops=6/13
+  -> 22-tRNA Pos-35 Deamination Shield: 17/22 (77.3%, p=0.0169); ND6 Taurine UUG Trap: 16.6x vs H12 (p=4.98e-07)
+  -> Wet-Lab GSE147507 Central Dogma: Mitoribosome=76 vs CytoRib=83 genes | Calu3 dRib=-0.30 (p=3.83e-06)
+
+[FIGURES] Generating 14 Publication-Grade 300-DPI Figures...
+  -> Saved results_human_mito_atlas/figures/fig_H1_chrM_25th_chromosome_ring.png
+  -> Saved results_human_mito_atlas/figures/fig_H2_global_haplogroup_atlas.png
+  -> Saved results_human_mito_atlas/figures/fig_H3_paleo_430kyr_chronology.png
+  -> Saved results_human_mito_atlas/figures/fig_H4_numt_nuclear_fossils.png
+  -> Saved results_human_mito_atlas/figures/fig_H5_clinvar_3bit_v4_and_nnls.png
+  -> Saved results_human_mito_atlas/figures/fig_H6_taled_ddcbe_editing_safety_map.png
+  -> Saved results_human_mito_atlas/figures/fig_H7_onco_mito_gatekeeper_audit.png
+  -> Saved results_human_mito_atlas/figures/fig_H8_vus_triage_and_roc.png
+  -> Saved results_human_mito_atlas/figures/fig_H9_blast_blind_cryptic_mdps.png
+  -> Saved results_human_mito_atlas/figures/fig_H10_viral_mito_shutdown_wetlab.png
+  -> Saved results_human_mito_atlas/figures/fig_H11_dual_strand_mito_dna_feeder.png
+  -> Saved results_human_mito_atlas/figures/fig_H12_thermal_stability_and_uncoupling.png
+  -> Saved results_human_mito_atlas/figures/fig_H13_antipyretic_drug_mito_audit.png
+  -> Saved results_human_mito_atlas/figures/fig_H14_central_dogma_dna_rna_trna_closure.png
+
+[DONE] Completed in 69.82 s. Receipt sealed: results_human_mito_atlas/human_mito_atlas_receipt.json
+========================================================================================

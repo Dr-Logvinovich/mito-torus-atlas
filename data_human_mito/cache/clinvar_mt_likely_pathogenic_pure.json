@@ -1,0 +1,776 @@
+[
+  {
+    "uid": "1177637",
+    "pos": 591,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TF):m.591C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9576",
+    "pos": 616,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TF):m.616T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9632",
+    "pos": 1494,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-RNR1):m.1494C>T",
+    "condition": "Mitochondrial disease; tobramycin response - Toxicity; aminoglycoside antibacterials response - Toxicity; kanamycin response - Toxicity",
+    "clinsig_desc": "Likely pathogenic; drug response"
+  },
+  {
+    "uid": "9549",
+    "pos": 1624,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TV):m.1624C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "689846",
+    "pos": 1644,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TV):m.1644G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9600",
+    "pos": 3242,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TL1):m.3242G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "689856",
+    "pos": 3243,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TL1):m.3243A>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9595",
+    "pos": 3251,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TL1):m.3251A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9594",
+    "pos": 3252,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TL1):m.3252A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "689861",
+    "pos": 3255,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TL1):m.3255G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9591",
+    "pos": 3256,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TL1):m.3256C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "986454",
+    "pos": 3258,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TL1):m.3258T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9596",
+    "pos": 3260,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TL1):m.3260A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "223247",
+    "pos": 3291,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TL1):m.3291T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "689871",
+    "pos": 3302,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TL1):m.3302A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9592",
+    "pos": 3303,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TL1):m.3303C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "4850158",
+    "pos": 3578,
+    "ref": "T",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND1):m.3578T>G",
+    "condition": "Primary Mitochondrial Disorders",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "65518",
+    "pos": 3635,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3635G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "3774391",
+    "pos": 3688,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3688G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9733",
+    "pos": 3697,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3697G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "800504",
+    "pos": 3761,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3761C>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "155881",
+    "pos": 3890,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3890G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "3390858",
+    "pos": 3922,
+    "ref": "G",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND1):m.3922G>T",
+    "condition": "Nicotinamide adenine dinucleotide coenzyme Q reductase deficiency",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9734",
+    "pos": 3946,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3946G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9606",
+    "pos": 4300,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TI):m.4300A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "986440",
+    "pos": 4450,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TM):m.4450G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9720",
+    "pos": 4810,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND2):m.4810G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "3359048",
+    "pos": 5513,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TW):m.5513G>A",
+    "condition": "New-onset refractory status epilepticus",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9556",
+    "pos": 5521,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TW):m.5521G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "4795903",
+    "pos": 5535,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TW):m.5535C>T",
+    "condition": "Primary Mitochondrial Disorders",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "30007",
+    "pos": 5556,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TW):m.5556G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9624",
+    "pos": 5650,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TA):m.5650G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "986477",
+    "pos": 5690,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TN):m.5690A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "3338063",
+    "pos": 5698,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TN):m.5698G>A",
+    "condition": "Pure mitochondrial myopathy",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9622",
+    "pos": 5728,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TN):m.5728T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9669",
+    "pos": 5920,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.5920G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9668",
+    "pos": 6930,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.6930G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "869395",
+    "pos": 7453,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TS1):m.7453G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9569",
+    "pos": 7497,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TS1):m.7497G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9565",
+    "pos": 7510,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TS1):m.7510T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9566",
+    "pos": 7511,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TS1):m.7511T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9562",
+    "pos": 7512,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TS1):m.7512T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9658",
+    "pos": 7587,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO2):m.7587T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9583",
+    "pos": 8313,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TK):m.8313G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "986424",
+    "pos": 8340,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TK):m.8340G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9580",
+    "pos": 8356,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TK):m.8356T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9581",
+    "pos": 8363,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TK):m.8363G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9640",
+    "pos": 8528,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP8):m.8528T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "191364",
+    "pos": 8969,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8969G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "690280",
+    "pos": 9035,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.9035T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "986472",
+    "pos": 9155,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.9155A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9650",
+    "pos": 9176,
+    "ref": "T",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.9176T>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "40153",
+    "pos": 9191,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.9191T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "4851466",
+    "pos": 9627,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO3):m.9627G>A",
+    "condition": "Leber optic atrophy",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9655",
+    "pos": 9952,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO3):m.9952G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "155887",
+    "pos": 10254,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND3):m.10254G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9707",
+    "pos": 10663,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4L):m.10663T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9711",
+    "pos": 11777,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4):m.11777C>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9610",
+    "pos": 12147,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TH):m.12147G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "30004",
+    "pos": 12201,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TH):m.12201T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9560",
+    "pos": 12258,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TS2):m.12258C>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "690181",
+    "pos": 12276,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TL2):m.12276G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9586",
+    "pos": 12315,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TL2):m.12315G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9698",
+    "pos": 12706,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.12706T>C (p.Phe124Leu)",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "2443068",
+    "pos": 12923,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.12923G>A",
+    "condition": "Juvenile myopathy, encephalopathy, lactic acidosis, stroke; Leber optic atrophy; Leigh syndrome",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9703",
+    "pos": 13042,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13042G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "693512",
+    "pos": 13046,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13046T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "4795905",
+    "pos": 13480,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13480G>A",
+    "condition": "Primary Mitochondrial Disorders",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "155889",
+    "pos": 13514,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13514A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "4795907",
+    "pos": 14430,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14430A>G",
+    "condition": "Leigh syndrome; Primary Mitochondrial Disorders",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9692",
+    "pos": 14453,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14453G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "693726",
+    "pos": 14465,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14465G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9693",
+    "pos": 14482,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14482C>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "65513",
+    "pos": 14482,
+    "ref": "C",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14482C>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9691",
+    "pos": 14495,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14495A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "65515",
+    "pos": 14568,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14568C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "209173",
+    "pos": 14597,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14597A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9618",
+    "pos": 14674,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TE):m.14674T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9617",
+    "pos": 14709,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TE):m.14709T>C",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "4795908",
+    "pos": 15041,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15041G>A",
+    "condition": "Primary Mitochondrial Disorders",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9681",
+    "pos": 15150,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15150G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "2687510",
+    "pos": 15215,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15215G>A",
+    "condition": "Juvenile myopathy, encephalopathy, lactic acidosis, stroke",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9680",
+    "pos": 15242,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15242G>A",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "39575",
+    "pos": 15923,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TT):m.15923A>G",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "9570",
+    "pos": 15990,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TP):m.15990C>T",
+    "condition": "Mitochondrial disease",
+    "clinsig_desc": "Likely pathogenic"
+  },
+  {
+    "uid": "4795902",
+    "pos": 16015,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TP):m.16015T>C",
+    "condition": "Primary Mitochondrial Disorders",
+    "clinsig_desc": "Likely pathogenic"
+  }
+]

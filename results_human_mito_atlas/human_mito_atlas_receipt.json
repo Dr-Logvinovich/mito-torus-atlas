@@ -1,0 +1,28 @@
+{
+  "atlas_version": "1.7.2",
+  "zero_rng": true,
+  "zero_nmf": true,
+  "free_parameters": 0,
+  "utc_timestamp": "2026-12-10T16:01:47Z",
+  "runtime_sec": 69.82,
+  "selftests_passed": "142/142",
+  "sha256": {
+    "human_mito_atlas_v172.py": "f1666a023d2711cc08b9fea30a5a3a0475eed9ea60fd22a805c2dc2a47c1f122",
+    "human_mito_atlas_v1_results.json": "910ccd2d5d9f0a03e989f0021d625606ce8df960231e3b8401b96a5342b3e72b",
+    "HUMAN_MITO_ATLAS_REPORT.md": "d367053fe2ceda92c27f83fac745c7f443076b7e713c196eaa012de4fe9089e7",
+    "fig_H1_chrM_25th_chromosome_ring.png": "caf52d189f3ee2902f4b2e451c3551c9fe4c8b987b5b7298ff0eab647dad8177",
+    "fig_H2_global_haplogroup_atlas.png": "13647e48ac2b202f82293023f5f4517f5c29b1eaa4056e4a8563d8f2a8edfe35",
+    "fig_H3_paleo_430kyr_chronology.png": "de0b9d3de29781f6643900ec21dface531492f7d3d3256927b573154b2e103f5",
+    "fig_H4_numt_nuclear_fossils.png": "141408826d7552585621787c048cb19e5fad07734175ddcea88083a07457dfad",
+    "fig_H5_clinvar_3bit_v4_and_nnls.png": "d5baf36e922ddaccd90bf1d57877102c0900719e9e8951a971846ea7c54c2686",
+    "fig_H6_taled_ddcbe_editing_safety_map.png": "8917004b62b401e2cfedc8370acc7f7209a3dd9828d8e85a3e702c9c47f8108f",
+    "fig_H7_onco_mito_gatekeeper_audit.png": "7e9ffbc7207d481dea8991c92dbe23d02619153ccfb0c2245ac5773751774bc2",
+    "fig_H8_vus_triage_and_roc.png": "6dc03adb9d4f4266dba6760f3af5ed29fc5c1d2fab62a83afcbddc5ae79621c9",
+    "fig_H9_blast_blind_cryptic_mdps.png": "3cbb4b95876f1b3295c174186c35b723336e05188a10a280d9792f8c1f55be4b",
+    "fig_H10_viral_mito_shutdown_wetlab.png": "011c6956c212bb9f695c40e2c5a6c10ba9a84bc58c0e7ee8277e5dc3c23fc6ed",
+    "fig_H11_dual_strand_mito_dna_feeder.png": "098bc349169166e60e7b13c44e681312b30321b72e9977f98869ede0851d8ee5",
+    "fig_H12_thermal_stability_and_uncoupling.png": "1d356513821a3e53bee7671e72959bb72e2ef1c4a74fe4fafcdabb0bb41a15f8",
+    "fig_H13_antipyretic_drug_mito_audit.png": "da5f15471c97ec781494217e1566e0d7d980761b9ba91e2d690cf542d8fda8f4",
+    "fig_H14_central_dogma_dna_rna_trna_closure.png": "f607533de4dcebbe5f6eea041897e81160ad934475d0b2baec2cd5dca298d7b5"
+  }
+}

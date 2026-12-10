@@ -1,0 +1,4002 @@
+[
+  {
+    "uid": "1344497",
+    "pos": 235,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1:m.235A>G",
+    "condition": "Leber optic atrophy"
+  },
+  {
+    "uid": "1684912",
+    "pos": 636,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TF):m.636A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3901282",
+    "pos": 657,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-RNR1):m.657G>A",
+    "condition": ""
+  },
+  {
+    "uid": "805059",
+    "pos": 663,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-RNR1):m.663A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911601",
+    "pos": 709,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-RNR1):m.709G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911602",
+    "pos": 711,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-RNR1):m.711T>C",
+    "condition": ""
+  },
+  {
+    "uid": "994690",
+    "pos": 721,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-RNR1):m.721T>C",
+    "condition": ""
+  },
+  {
+    "uid": "805060",
+    "pos": 813,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-RNR1):m.813A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3906193",
+    "pos": 865,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-RNR1):m.865A>G",
+    "condition": ""
+  },
+  {
+    "uid": "805061",
+    "pos": 930,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-RNR1):m.930G>A",
+    "condition": ""
+  },
+  {
+    "uid": "929973",
+    "pos": 1117,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-RNR1):m.1117A>G",
+    "condition": ""
+  },
+  {
+    "uid": "1806837",
+    "pos": 1118,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-RNR1):m.1118A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3337330",
+    "pos": 1202,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-RNR1):m.1202G>A",
+    "condition": ""
+  },
+  {
+    "uid": "805058",
+    "pos": 1257,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-RNR1):m.1257T>C",
+    "condition": ""
+  },
+  {
+    "uid": "1684926",
+    "pos": 1642,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TV):m.1642G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911603",
+    "pos": 1719,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-RNR2):m.1719G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911604",
+    "pos": 1811,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-RNR2):m.1811A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911605",
+    "pos": 1888,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-RNR2):m.1888G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3337331",
+    "pos": 1955,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-RNR2):m.1955G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3337332",
+    "pos": 1983,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-RNR2):m.1983T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911606",
+    "pos": 2098,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-RNR2):m.2098G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911607",
+    "pos": 2158,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-RNR2):m.2158T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911608",
+    "pos": 2259,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-RNR2):m.2259C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3337333",
+    "pos": 2333,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-RNR2):m.2333G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911609",
+    "pos": 2706,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-RNR2):m.2706A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911611",
+    "pos": 2772,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-RNR2):m.2772C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3337334",
+    "pos": 3003,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-RNR2):m.3003A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911612",
+    "pos": 3197,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-RNR2):m.3197T>C",
+    "condition": ""
+  },
+  {
+    "uid": "1684918",
+    "pos": 3244,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TL1):m.3244G>A",
+    "condition": ""
+  },
+  {
+    "uid": "1684919",
+    "pos": 3264,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TL1):m.3264T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3337319",
+    "pos": 3461,
+    "ref": "C",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND1):m.3461C>G",
+    "condition": ""
+  },
+  {
+    "uid": "1684907",
+    "pos": 3472,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.3472T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911613",
+    "pos": 3480,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND1):m.3480A>G",
+    "condition": ""
+  },
+  {
+    "uid": "994648",
+    "pos": 3504,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.3504T>C",
+    "condition": ""
+  },
+  {
+    "uid": "805044",
+    "pos": 3513,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND1):m.3513C>T",
+    "condition": ""
+  },
+  {
+    "uid": "805045",
+    "pos": 3535,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.3535T>C",
+    "condition": ""
+  },
+  {
+    "uid": "805046",
+    "pos": 3552,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3552T>A",
+    "condition": ""
+  },
+  {
+    "uid": "3337320",
+    "pos": 3553,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND1):m.3553C>T",
+    "condition": ""
+  },
+  {
+    "uid": "805047",
+    "pos": 3555,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.3555T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3337321",
+    "pos": 3578,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.3578T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911614",
+    "pos": 3618,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.3618T>C",
+    "condition": ""
+  },
+  {
+    "uid": "1256442",
+    "pos": 3669,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND1):m.3669A>G",
+    "condition": ""
+  },
+  {
+    "uid": "1256467",
+    "pos": 3693,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3693G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911615",
+    "pos": 3720,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND1):m.3720A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911616",
+    "pos": 3826,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.3826T>C",
+    "condition": ""
+  },
+  {
+    "uid": "805048",
+    "pos": 3915,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3915G>A",
+    "condition": ""
+  },
+  {
+    "uid": "805049",
+    "pos": 3921,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3921C>A",
+    "condition": ""
+  },
+  {
+    "uid": "1684908",
+    "pos": 3995,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND1):m.3995A>G",
+    "condition": ""
+  },
+  {
+    "uid": "805050",
+    "pos": 4158,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND1):m.4158A>G",
+    "condition": ""
+  },
+  {
+    "uid": "805051",
+    "pos": 4167,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND1):m.4167C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3337323",
+    "pos": 4181,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND1):m.4181A>G",
+    "condition": ""
+  },
+  {
+    "uid": "805052",
+    "pos": 4242,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND1):m.4242C>T",
+    "condition": ""
+  },
+  {
+    "uid": "805053",
+    "pos": 4248,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.4248T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911617",
+    "pos": 4529,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND2):m.4529A>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911618",
+    "pos": 4646,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND2):m.4646T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911619",
+    "pos": 4655,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND2):m.4655G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911620",
+    "pos": 4745,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND2):m.4745A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911621",
+    "pos": 4793,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND2):m.4793A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911622",
+    "pos": 4883,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND2):m.4883C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3337324",
+    "pos": 4929,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND2):m.4929C>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911623",
+    "pos": 5147,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND2):m.5147G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911624",
+    "pos": 5252,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND2):m.5252G>A",
+    "condition": ""
+  },
+  {
+    "uid": "4976774",
+    "pos": 5426,
+    "ref": "T",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND2):m.5426T>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911625",
+    "pos": 5495,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND2):m.5495T>C",
+    "condition": ""
+  },
+  {
+    "uid": "1684909",
+    "pos": 5613,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TA):m.5613T>C",
+    "condition": ""
+  },
+  {
+    "uid": "2505112",
+    "pos": 5805,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TC):m.5805A>G",
+    "condition": ""
+  },
+  {
+    "uid": "805023",
+    "pos": 5918,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.5918T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911626",
+    "pos": 5996,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.5996A>G",
+    "condition": ""
+  },
+  {
+    "uid": "994642",
+    "pos": 5999,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.5999T>C",
+    "condition": ""
+  },
+  {
+    "uid": "805024",
+    "pos": 6026,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.6026G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911627",
+    "pos": 6045,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO1):m.6045C>T",
+    "condition": ""
+  },
+  {
+    "uid": "994643",
+    "pos": 6047,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.6047A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911628",
+    "pos": 6152,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6152T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911629",
+    "pos": 6164,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO1):m.6164C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3910041",
+    "pos": 6216,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.6216T>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911630",
+    "pos": 6216,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6216T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3337310",
+    "pos": 6217,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6217T>C",
+    "condition": ""
+  },
+  {
+    "uid": "2412795",
+    "pos": 6243,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.6243G>A",
+    "condition": ""
+  },
+  {
+    "uid": "994644",
+    "pos": 6254,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.6254A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911631",
+    "pos": 6296,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO1):m.6296C>T",
+    "condition": ""
+  },
+  {
+    "uid": "805025",
+    "pos": 6353,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.6353A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3337311",
+    "pos": 6423,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO1):m.6423C>T",
+    "condition": ""
+  },
+  {
+    "uid": "805026",
+    "pos": 6446,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.6446G>A",
+    "condition": ""
+  },
+  {
+    "uid": "994645",
+    "pos": 6497,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6497T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911632",
+    "pos": 6528,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO1):m.6528C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911633",
+    "pos": 6593,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.6593A>G",
+    "condition": ""
+  },
+  {
+    "uid": "805027",
+    "pos": 6626,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6626T>C",
+    "condition": ""
+  },
+  {
+    "uid": "805028",
+    "pos": 6671,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6671T>C",
+    "condition": ""
+  },
+  {
+    "uid": "805029",
+    "pos": 6713,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO1):m.6713C>T",
+    "condition": ""
+  },
+  {
+    "uid": "805030",
+    "pos": 6776,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6776T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911634",
+    "pos": 6821,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO1):m.6821C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911635",
+    "pos": 6872,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.6872A>G",
+    "condition": ""
+  },
+  {
+    "uid": "805031",
+    "pos": 6896,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6896T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911636",
+    "pos": 6899,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.6899G>A",
+    "condition": ""
+  },
+  {
+    "uid": "805032",
+    "pos": 6899,
+    "ref": "G",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6899G>C",
+    "condition": ""
+  },
+  {
+    "uid": "805033",
+    "pos": 6911,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6911T>C",
+    "condition": ""
+  },
+  {
+    "uid": "805034",
+    "pos": 7013,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.7013G>A",
+    "condition": ""
+  },
+  {
+    "uid": "1684904",
+    "pos": 7023,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.7023G>A",
+    "condition": ""
+  },
+  {
+    "uid": "1676315",
+    "pos": 7028,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO1):m.7028C>T",
+    "condition": "Mitochondrial disease"
+  },
+  {
+    "uid": "3911637",
+    "pos": 7076,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.7076A>G",
+    "condition": ""
+  },
+  {
+    "uid": "805035",
+    "pos": 7196,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.7196C>A",
+    "condition": ""
+  },
+  {
+    "uid": "3910042",
+    "pos": 7242,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.7242T>A",
+    "condition": ""
+  },
+  {
+    "uid": "3910043",
+    "pos": 7255,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.7255A>G",
+    "condition": ""
+  },
+  {
+    "uid": "805036",
+    "pos": 7274,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO1):m.7274C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911638",
+    "pos": 7337,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.7337G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3337312",
+    "pos": 7348,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.7348T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3337313",
+    "pos": 7375,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.7375A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911639",
+    "pos": 7394,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.7394A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911640",
+    "pos": 7403,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.7403A>G",
+    "condition": ""
+  },
+  {
+    "uid": "1684923",
+    "pos": 7472,
+    "ref": "A",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TS1):m.7472A>C",
+    "condition": ""
+  },
+  {
+    "uid": "1684924",
+    "pos": 7501,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TS1):m.7501T>A",
+    "condition": ""
+  },
+  {
+    "uid": "1684910",
+    "pos": 7554,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TD):m.7554G>A",
+    "condition": ""
+  },
+  {
+    "uid": "994646",
+    "pos": 7606,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO2):m.7606A>G",
+    "condition": ""
+  },
+  {
+    "uid": "1684905",
+    "pos": 7623,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO2):m.7623C>T",
+    "condition": ""
+  },
+  {
+    "uid": "805037",
+    "pos": 7624,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO2):m.7624T>A",
+    "condition": ""
+  },
+  {
+    "uid": "994647",
+    "pos": 7645,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO2):m.7645T>C",
+    "condition": ""
+  },
+  {
+    "uid": "805038",
+    "pos": 7771,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO2):m.7771A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911641",
+    "pos": 7810,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO2):m.7810C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911642",
+    "pos": 7864,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO2):m.7864C>T",
+    "condition": ""
+  },
+  {
+    "uid": "805039",
+    "pos": 7873,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO2):m.7873C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911643",
+    "pos": 7927,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO2):m.7927C>A",
+    "condition": ""
+  },
+  {
+    "uid": "805040",
+    "pos": 7954,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO2):m.7954T>C",
+    "condition": ""
+  },
+  {
+    "uid": "805041",
+    "pos": 8080,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO2):m.8080C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911644",
+    "pos": 8155,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO2):m.8155G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911645",
+    "pos": 8164,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO2):m.8164C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911646",
+    "pos": 8167,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO2):m.8167T>A",
+    "condition": ""
+  },
+  {
+    "uid": "805042",
+    "pos": 8206,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO2):m.8206G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911647",
+    "pos": 8251,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO2):m.8251G>A",
+    "condition": ""
+  },
+  {
+    "uid": "805043",
+    "pos": 8269,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO2):m.8269G>A",
+    "condition": ""
+  },
+  {
+    "uid": "1807275",
+    "pos": 8302,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TK):m.8302A>G",
+    "condition": ""
+  },
+  {
+    "uid": "1684915",
+    "pos": 8326,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TK):m.8326A>G",
+    "condition": ""
+  },
+  {
+    "uid": "1684916",
+    "pos": 8328,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TK):m.8328G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911648",
+    "pos": 8376,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP8):m.8376T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3337307",
+    "pos": 8387,
+    "ref": "G",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP8):m.8387G>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911649",
+    "pos": 8389,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP8):m.8389A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3255387",
+    "pos": 8427,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP8):m.8427T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911651",
+    "pos": 8473,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP8):m.8473T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3337309",
+    "pos": 8475,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP8):m.8475C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911652",
+    "pos": 8515,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP8):m.8515C>T",
+    "condition": ""
+  },
+  {
+    "uid": "918019",
+    "pos": 8568,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP8):m.8568C>T",
+    "condition": ""
+  },
+  {
+    "uid": "1326905",
+    "pos": 8636,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.8636T>C",
+    "condition": ""
+  },
+  {
+    "uid": "4086043",
+    "pos": 8674,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.8674A>G",
+    "condition": "Leigh syndrome, mitochondrial"
+  },
+  {
+    "uid": "3911654",
+    "pos": 8697,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8697G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911655",
+    "pos": 8712,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.8712C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911656",
+    "pos": 8715,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.8715T>C",
+    "condition": ""
+  },
+  {
+    "uid": "2505068",
+    "pos": 8723,
+    "ref": "G",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.8723G>T",
+    "condition": ""
+  },
+  {
+    "uid": "692980",
+    "pos": 8767,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.8767A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "692987",
+    "pos": 8794,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.8794C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "692989",
+    "pos": 8803,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.8803A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "972939",
+    "pos": 8806,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.8806C>T",
+    "condition": ""
+  },
+  {
+    "uid": "1326901",
+    "pos": 8821,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8821T>A",
+    "condition": ""
+  },
+  {
+    "uid": "3337302",
+    "pos": 8833,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8833G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911657",
+    "pos": 8838,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8838G>A",
+    "condition": ""
+  },
+  {
+    "uid": "692998",
+    "pos": 8842,
+    "ref": "A",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.8842A>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "692999",
+    "pos": 8842,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.8842A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693000",
+    "pos": 8843,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.8843T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693004",
+    "pos": 8860,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.8860A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693006",
+    "pos": 8864,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.8864T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911658",
+    "pos": 8867,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.8867T>C",
+    "condition": ""
+  },
+  {
+    "uid": "918021",
+    "pos": 8878,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.8878C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3337303",
+    "pos": 8884,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.8884A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693014",
+    "pos": 8887,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.8887A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693015",
+    "pos": 8888,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.8888T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693016",
+    "pos": 8895,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8895T>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693017",
+    "pos": 8896,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8896G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911659",
+    "pos": 8898,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.8898C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911660",
+    "pos": 8901,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.8901A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693020",
+    "pos": 8908,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.8908T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693024",
+    "pos": 8923,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.8923A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693025",
+    "pos": 8930,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.8930C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693030",
+    "pos": 8939,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.8939T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693032",
+    "pos": 8944,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.8944A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "918025",
+    "pos": 8946,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.8946A>T",
+    "condition": ""
+  },
+  {
+    "uid": "693038",
+    "pos": 8966,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.8966T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3337304",
+    "pos": 8967,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8967C>A",
+    "condition": ""
+  },
+  {
+    "uid": "3901279",
+    "pos": 8968,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.8968A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693040",
+    "pos": 8974,
+    "ref": "C",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.8974C>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693041",
+    "pos": 8975,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.8975T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "931216",
+    "pos": 8980,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8980C>A",
+    "condition": ""
+  },
+  {
+    "uid": "693043",
+    "pos": 8981,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.8981A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693044",
+    "pos": 8986,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.8986A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693045",
+    "pos": 8987,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.8987T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693046",
+    "pos": 8989,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8989G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911661",
+    "pos": 8994,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8994G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693049",
+    "pos": 8999,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.8999T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693052",
+    "pos": 9007,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.9007A>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693053",
+    "pos": 9010,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.9010G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693055",
+    "pos": 9016,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.9016A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693062",
+    "pos": 9038,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.9038T>C",
+    "condition": "Mitochondrial disease"
+  },
+  {
+    "uid": "4526381",
+    "pos": 9040,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.9040C>T",
+    "condition": "Leigh syndrome, mitochondrial"
+  },
+  {
+    "uid": "693066",
+    "pos": 9053,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.9053G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693067",
+    "pos": 9055,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.9055G>A",
+    "condition": "Mitochondrial disease"
+  },
+  {
+    "uid": "3911662",
+    "pos": 9066,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.9066A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693073",
+    "pos": 9070,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.9070T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693075",
+    "pos": 9071,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.9071C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693077",
+    "pos": 9077,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.9077T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693078",
+    "pos": 9079,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.9079A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911663",
+    "pos": 9093,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.9093A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693086",
+    "pos": 9095,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.9095T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693093",
+    "pos": 9103,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.9103T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911664",
+    "pos": 9123,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.9123G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693103",
+    "pos": 9130,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.9130C>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911665",
+    "pos": 9132,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.9132A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693105",
+    "pos": 9134,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.9134A>G",
+    "condition": "Mitochondrial disease"
+  },
+  {
+    "uid": "3337305",
+    "pos": 9136,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.9136A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911666",
+    "pos": 9138,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.9138C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693109",
+    "pos": 9142,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.9142G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693117",
+    "pos": 9179,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.9179T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911667",
+    "pos": 9180,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.9180A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693122",
+    "pos": 9196,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.9196G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693127",
+    "pos": 9214,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO3):m.9214A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693130",
+    "pos": 9234,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO3):m.9234A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911668",
+    "pos": 9254,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO3):m.9254A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693135",
+    "pos": 9270,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO3):m.9270C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693136",
+    "pos": 9276,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO3):m.9276G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693137",
+    "pos": 9285,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO3):m.9285A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693138",
+    "pos": 9286,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO3):m.9286T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693141",
+    "pos": 9300,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO3):m.9300G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693142",
+    "pos": 9301,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO3):m.9301C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693150",
+    "pos": 9327,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO3):m.9327A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3337314",
+    "pos": 9369,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO3):m.9369T>C",
+    "condition": ""
+  },
+  {
+    "uid": "5002911",
+    "pos": 9424,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO3):m.9424C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693165",
+    "pos": 9456,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO3):m.9456A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693169",
+    "pos": 9477,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO3):m.9477G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693175",
+    "pos": 9489,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO3):m.9489G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693176",
+    "pos": 9490,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO3):m.9490C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693179",
+    "pos": 9525,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO3):m.9525G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3027421",
+    "pos": 9540,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO3):m.9540T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911670",
+    "pos": 9548,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO3):m.9548G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693183",
+    "pos": 9571,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO3):m.9571C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693189",
+    "pos": 9592,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO3):m.9592T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693193",
+    "pos": 9630,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO3):m.9630G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911671",
+    "pos": 9632,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO3):m.9632A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693195",
+    "pos": 9633,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO3):m.9633T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3337315",
+    "pos": 9655,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO3):m.9655G>A",
+    "condition": "Intellectual disability"
+  },
+  {
+    "uid": "693200",
+    "pos": 9660,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO3):m.9660A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693201",
+    "pos": 9663,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO3):m.9663G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693203",
+    "pos": 9667,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO3):m.9667A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911672",
+    "pos": 9698,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO3):m.9698T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911673",
+    "pos": 9716,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO3):m.9716T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693211",
+    "pos": 9717,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO3):m.9717C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693212",
+    "pos": 9727,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO3):m.9727C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693214",
+    "pos": 9739,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO3):m.9739C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693215",
+    "pos": 9751,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO3):m.9751T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693220",
+    "pos": 9754,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO3):m.9754A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693222",
+    "pos": 9759,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO3):m.9759C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693238",
+    "pos": 9843,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO3):m.9843A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693242",
+    "pos": 9856,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO3):m.9856T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693243",
+    "pos": 9862,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO3):m.9862T>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693249",
+    "pos": 9922,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO3):m.9922C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693255",
+    "pos": 9972,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO3):m.9972A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693259",
+    "pos": 10083,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND3):m.10083A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693260",
+    "pos": 10086,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND3):m.10086A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693261",
+    "pos": 10098,
+    "ref": "G",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND3):m.10098G>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693264",
+    "pos": 10113,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND3):m.10113A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693265",
+    "pos": 10143,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND3):m.10143G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "1328510",
+    "pos": 10172,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND3):m.10172G>A",
+    "condition": "Mitochondrial disease"
+  },
+  {
+    "uid": "3781322",
+    "pos": 10176,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND3):m.10176G>A",
+    "condition": "Juvenile myopathy, encephalopathy, lactic acidosis, stroke"
+  },
+  {
+    "uid": "693269",
+    "pos": 10188,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND3):m.10188A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693270",
+    "pos": 10192,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND3):m.10192C>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693271",
+    "pos": 10192,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND3):m.10192C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911675",
+    "pos": 10238,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND3):m.10238T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693279",
+    "pos": 10326,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND3):m.10326T>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911676",
+    "pos": 10364,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND3):m.10364G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911677",
+    "pos": 10397,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND3):m.10397A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693288",
+    "pos": 10398,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND3):m.10398A>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911678",
+    "pos": 10400,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND3):m.10400C>T",
+    "condition": ""
+  },
+  {
+    "uid": "1684922",
+    "pos": 10437,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TR):m.10437G>A",
+    "condition": ""
+  },
+  {
+    "uid": "1339835",
+    "pos": 10491,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4L):m.10491A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693293",
+    "pos": 10506,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4L):m.10506A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693294",
+    "pos": 10507,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND4L):m.10507C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911679",
+    "pos": 10550,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4L):m.10550A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693299",
+    "pos": 10599,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4L):m.10599G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693305",
+    "pos": 10635,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4L):m.10635G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693306",
+    "pos": 10639,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4L):m.10639A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693308",
+    "pos": 10654,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND4L):m.10654C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911680",
+    "pos": 10679,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4L):m.10679A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693310",
+    "pos": 10680,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4L):m.10680G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911681",
+    "pos": 10688,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4L):m.10688G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693315",
+    "pos": 10775,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4):m.10775G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911682",
+    "pos": 10873,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4):m.10873T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911683",
+    "pos": 10915,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4):m.10915T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911684",
+    "pos": 10927,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4):m.10927T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911685",
+    "pos": 10978,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4):m.10978A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693336",
+    "pos": 11039,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND4):m.11039C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911686",
+    "pos": 11089,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND4):m.11089C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693344",
+    "pos": 11129,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4):m.11129A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911687",
+    "pos": 11191,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND4):m.11191C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911690",
+    "pos": 11251,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4):m.11251A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693358",
+    "pos": 11268,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND4):m.11268C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911691",
+    "pos": 11299,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4):m.11299T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693361",
+    "pos": 11318,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4):m.11318T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911692",
+    "pos": 11332,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND4):m.11332C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693363",
+    "pos": 11361,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4):m.11361T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911693",
+    "pos": 11377,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4):m.11377G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693367",
+    "pos": 11453,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4):m.11453G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911694",
+    "pos": 11503,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4):m.11503C>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911695",
+    "pos": 11549,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND4):m.11549C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693370",
+    "pos": 11582,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4):m.11582A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911696",
+    "pos": 11665,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND4):m.11665C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911698",
+    "pos": 11674,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND4):m.11674C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693376",
+    "pos": 11708,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4):m.11708A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3027424",
+    "pos": 11719,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4):m.11719G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693381",
+    "pos": 11807,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4):m.11807A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911699",
+    "pos": 11812,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4):m.11812A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911700",
+    "pos": 11914,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4):m.11914G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693386",
+    "pos": 11930,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4):m.11930A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911701",
+    "pos": 11944,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4):m.11944T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693388",
+    "pos": 11946,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND4):m.11946C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911702",
+    "pos": 11947,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4):m.11947A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693389",
+    "pos": 11957,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4):m.11957A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693397",
+    "pos": 12011,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4):m.12011T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693398",
+    "pos": 12014,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND4):m.12014C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "805948",
+    "pos": 12015,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4):m.12015T>C",
+    "condition": "Cerebrovascular accident; Seizure"
+  },
+  {
+    "uid": "693399",
+    "pos": 12017,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4):m.12017A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693404",
+    "pos": 12033,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4):m.12033A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693407",
+    "pos": 12063,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND4):m.12063C>T",
+    "condition": "Leigh syndrome; Intellectual disability"
+  },
+  {
+    "uid": "693408",
+    "pos": 12074,
+    "ref": "A",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4):m.12074A>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911703",
+    "pos": 12127,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4):m.12127G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693417",
+    "pos": 12134,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4):m.12134T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "1684913",
+    "pos": 12146,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TH):m.12146A>G",
+    "condition": ""
+  },
+  {
+    "uid": "1684914",
+    "pos": 12187,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TH):m.12187C>A",
+    "condition": ""
+  },
+  {
+    "uid": "918020",
+    "pos": 12187,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TH):m.12187C>T",
+    "condition": ""
+  },
+  {
+    "uid": "1684925",
+    "pos": 12246,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TS2):m.12246C>A",
+    "condition": ""
+  },
+  {
+    "uid": "1684920",
+    "pos": 12317,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TL2):m.12317T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693419",
+    "pos": 12340,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.12340A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693420",
+    "pos": 12341,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.12341C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693423",
+    "pos": 12352,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.12352A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693424",
+    "pos": 12358,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.12358A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693427",
+    "pos": 12367,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.12367A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693434",
+    "pos": 12401,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.12401C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911705",
+    "pos": 12414,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.12414T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693438",
+    "pos": 12424,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.12424A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693442",
+    "pos": 12436,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.12436C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693443",
+    "pos": 12437,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.12437A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693446",
+    "pos": 12451,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.12451A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911706",
+    "pos": 12477,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.12477T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693452",
+    "pos": 12481,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.12481T>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "918027",
+    "pos": 12499,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.12499A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911707",
+    "pos": 12501,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.12501G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693456",
+    "pos": 12512,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.12512A>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693463",
+    "pos": 12557,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.12557C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3337325",
+    "pos": 12565,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.12565T>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911708",
+    "pos": 12612,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.12612A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911709",
+    "pos": 12618,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.12618G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693470",
+    "pos": 12622,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.12622G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693473",
+    "pos": 12661,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.12661A>T (p.Asn109Tyr)",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693476",
+    "pos": 12674,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.12674A>G (p.Asn113Ser)",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911710",
+    "pos": 12705,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.12705C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693479",
+    "pos": 12730,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.12730G>A (p.Val132Ile)",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911711",
+    "pos": 12879,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.12879T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693496",
+    "pos": 12890,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.12890C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693499",
+    "pos": 12906,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.12906C>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693501",
+    "pos": 12937,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.12937A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911713",
+    "pos": 13002,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13002C>A",
+    "condition": ""
+  },
+  {
+    "uid": "693519",
+    "pos": 13105,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13105A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693525",
+    "pos": 13145,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13145G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693528",
+    "pos": 13153,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13153A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693537",
+    "pos": 13225,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13225G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911714",
+    "pos": 13254,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13254T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693542",
+    "pos": 13285,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13285A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911715",
+    "pos": 13326,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13326T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911716",
+    "pos": 13368,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13368G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911717",
+    "pos": 13398,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13398A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911718",
+    "pos": 13401,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13401T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911719",
+    "pos": 13434,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13434A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693557",
+    "pos": 13466,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13466G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3337326",
+    "pos": 13521,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13521C>A",
+    "condition": ""
+  },
+  {
+    "uid": "693570",
+    "pos": 13543,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13543T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "918033",
+    "pos": 13547,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13547C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693574",
+    "pos": 13576,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13576A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693575",
+    "pos": 13579,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13579G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693578",
+    "pos": 13606,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13606A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693580",
+    "pos": 13615,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13615A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911720",
+    "pos": 13617,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13617T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693584",
+    "pos": 13649,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13649C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693586",
+    "pos": 13651,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13651A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693588",
+    "pos": 13661,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13661A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693590",
+    "pos": 13676,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13676A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693592",
+    "pos": 13681,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13681A>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911722",
+    "pos": 13755,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13755C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693600",
+    "pos": 13759,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13759G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693602",
+    "pos": 13762,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13762T>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693604",
+    "pos": 13763,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13763C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693605",
+    "pos": 13768,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13768T>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693607",
+    "pos": 13770,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13770C>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693608",
+    "pos": 13780,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13780A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693611",
+    "pos": 13790,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13790A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693612",
+    "pos": 13801,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13801A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693613",
+    "pos": 13802,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13802C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693616",
+    "pos": 13816,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13816A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693618",
+    "pos": 13820,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13820T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3337327",
+    "pos": 13873,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13873A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693624",
+    "pos": 13879,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13879T>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693623",
+    "pos": 13879,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13879T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693628",
+    "pos": 13888,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13888T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693630",
+    "pos": 13907,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13907A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693632",
+    "pos": 13919,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13919T>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693635",
+    "pos": 13928,
+    "ref": "G",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13928G>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693638",
+    "pos": 13934,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13934C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693641",
+    "pos": 13948,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13948C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693650",
+    "pos": 14029,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.14029A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693651",
+    "pos": 14035,
+    "ref": "T",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.14035T>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693652",
+    "pos": 14040,
+    "ref": "G",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.14040G>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693655",
+    "pos": 14047,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.14047A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693661",
+    "pos": 14060,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.14060T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693662",
+    "pos": 14062,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.14062A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3910044",
+    "pos": 14120,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.14120T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693674",
+    "pos": 14142,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.14142C>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693678",
+    "pos": 14153,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND6):m.14153T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911724",
+    "pos": 14167,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14167C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693684",
+    "pos": 14180,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND6):m.14180T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693685",
+    "pos": 14181,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14181A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911725",
+    "pos": 14182,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND6):m.14182T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693686",
+    "pos": 14189,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14189A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693687",
+    "pos": 14193,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14193A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3337328",
+    "pos": 14213,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14213A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911726",
+    "pos": 14233,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14233A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911727",
+    "pos": 14248,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14248C>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911728",
+    "pos": 14275,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14275C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693703",
+    "pos": 14280,
+    "ref": "A",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND6):m.14280A>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911729",
+    "pos": 14281,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14281C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693709",
+    "pos": 14318,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND6):m.14318T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693711",
+    "pos": 14334,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14334C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693713",
+    "pos": 14340,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14340C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693714",
+    "pos": 14348,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND6):m.14348T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911730",
+    "pos": 14356,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14356C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693715",
+    "pos": 14357,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14357A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911731",
+    "pos": 14365,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14365C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693718",
+    "pos": 14384,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14384G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693721",
+    "pos": 14420,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14420C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693725",
+    "pos": 14462,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14462G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693732",
+    "pos": 14529,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14529C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693737",
+    "pos": 14564,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14564A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693742",
+    "pos": 14577,
+    "ref": "T",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14577T>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693744",
+    "pos": 14582,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14582A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911732",
+    "pos": 14587,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14587A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911733",
+    "pos": 14620,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14620C>T",
+    "condition": ""
+  },
+  {
+    "uid": "1344550",
+    "pos": 14668,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14668C>T",
+    "condition": "Leber optic atrophy"
+  },
+  {
+    "uid": "1684911",
+    "pos": 14680,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TE):m.14680C>A",
+    "condition": ""
+  },
+  {
+    "uid": "693755",
+    "pos": 14750,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.14750A>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693766",
+    "pos": 14793,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.14793A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693768",
+    "pos": 14798,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.14798T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911735",
+    "pos": 14809,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.14809C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693772",
+    "pos": 14826,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.14826T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693774",
+    "pos": 14832,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.14832C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693776",
+    "pos": 14841,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.14841A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693778",
+    "pos": 14861,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.14861G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693781",
+    "pos": 14871,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.14871T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911736",
+    "pos": 14872,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.14872C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693783",
+    "pos": 14879,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.14879A>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911737",
+    "pos": 14884,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.14884C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693790",
+    "pos": 14924,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.14924T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693794",
+    "pos": 14954,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.14954A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693796",
+    "pos": 14960,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.14960G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693806",
+    "pos": 14996,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.14996G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693812",
+    "pos": 15024,
+    "ref": "G",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15024G>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693823",
+    "pos": 15090,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15090T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693824",
+    "pos": 15099,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15099T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693830",
+    "pos": 15122,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15122A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693833",
+    "pos": 15152,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15152G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "1684906",
+    "pos": 15170,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15170G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693840",
+    "pos": 15204,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15204T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693841",
+    "pos": 15212,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15212A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693842",
+    "pos": 15213,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15213T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693843",
+    "pos": 15218,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15218A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3337316",
+    "pos": 15288,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15288T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693864",
+    "pos": 15312,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15312T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693872",
+    "pos": 15377,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15377A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693873",
+    "pos": 15380,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15380A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693874",
+    "pos": 15381,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15381C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3901280",
+    "pos": 15402,
+    "ref": "C",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15402C>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911739",
+    "pos": 15412,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15412T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693883",
+    "pos": 15434,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15434C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693885",
+    "pos": 15450,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15450T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693896",
+    "pos": 15519,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15519T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693898",
+    "pos": 15521,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15521G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3911740",
+    "pos": 15529,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15529C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693903",
+    "pos": 15533,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15533A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3906237",
+    "pos": 15638,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15638A>T",
+    "condition": ""
+  },
+  {
+    "uid": "973006",
+    "pos": 15645,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15645T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693921",
+    "pos": 15650,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15650G>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693925",
+    "pos": 15654,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15654T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693926",
+    "pos": 15657,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15657T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693929",
+    "pos": 15664,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15664C>A",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693935",
+    "pos": 15693,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15693T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693939",
+    "pos": 15732,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15732C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693948",
+    "pos": 15774,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15774T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693949",
+    "pos": 15776,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15776A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693951",
+    "pos": 15779,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15779T>C",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693954",
+    "pos": 15791,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15791A>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693958",
+    "pos": 15813,
+    "ref": "T",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15813T>G",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693961",
+    "pos": 15828,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15828C>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "693969",
+    "pos": 15860,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15860A>T",
+    "condition": "Leigh syndrome"
+  },
+  {
+    "uid": "3337317",
+    "pos": 15874,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15874A>T",
+    "condition": ""
+  },
+  {
+    "uid": "972986",
+    "pos": 15917,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TT):m.15917C>T",
+    "condition": ""
+  },
+  {
+    "uid": "1684921",
+    "pos": 16023,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TP):m.16023G>A",
+    "condition": ""
+  },
+  {
+    "uid": "1525975",
+    "pos": 16230,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.16230A>G",
+    "condition": "Myoclonic epilepsy with ragged red fibers"
+  },
+  {
+    "uid": "1525974",
+    "pos": 16274,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.16274G>A",
+    "condition": "Myoclonic epilepsy with ragged red fibers"
+  },
+  {
+    "uid": "1526264",
+    "pos": 16319,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.16319G>A",
+    "condition": "Myoclonic epilepsy with ragged red fibers"
+  }
+]

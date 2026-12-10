@@ -1,0 +1,4002 @@
+[
+  {
+    "uid": "1344497",
+    "pos": 235,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1:m.235A>G",
+    "condition": ""
+  },
+  {
+    "uid": "1177637",
+    "pos": 591,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TF):m.591C>T",
+    "condition": ""
+  },
+  {
+    "uid": "1684912",
+    "pos": 636,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TF):m.636A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3901282",
+    "pos": 657,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-RNR1):m.657G>A",
+    "condition": ""
+  },
+  {
+    "uid": "805059",
+    "pos": 663,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-RNR1):m.663A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911601",
+    "pos": 709,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-RNR1):m.709G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911602",
+    "pos": 711,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-RNR1):m.711T>C",
+    "condition": ""
+  },
+  {
+    "uid": "994690",
+    "pos": 721,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-RNR1):m.721T>C",
+    "condition": ""
+  },
+  {
+    "uid": "805060",
+    "pos": 813,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-RNR1):m.813A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3906193",
+    "pos": 865,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-RNR1):m.865A>G",
+    "condition": ""
+  },
+  {
+    "uid": "805061",
+    "pos": 930,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-RNR1):m.930G>A",
+    "condition": ""
+  },
+  {
+    "uid": "929973",
+    "pos": 1117,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-RNR1):m.1117A>G",
+    "condition": ""
+  },
+  {
+    "uid": "1806837",
+    "pos": 1118,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-RNR1):m.1118A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3337330",
+    "pos": 1202,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-RNR1):m.1202G>A",
+    "condition": ""
+  },
+  {
+    "uid": "805058",
+    "pos": 1257,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-RNR1):m.1257T>C",
+    "condition": ""
+  },
+  {
+    "uid": "1684926",
+    "pos": 1642,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TV):m.1642G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911603",
+    "pos": 1719,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-RNR2):m.1719G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911604",
+    "pos": 1811,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-RNR2):m.1811A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911605",
+    "pos": 1888,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-RNR2):m.1888G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3337331",
+    "pos": 1955,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-RNR2):m.1955G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3337332",
+    "pos": 1983,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-RNR2):m.1983T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911606",
+    "pos": 2098,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-RNR2):m.2098G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911607",
+    "pos": 2158,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-RNR2):m.2158T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911608",
+    "pos": 2259,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-RNR2):m.2259C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3337333",
+    "pos": 2333,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-RNR2):m.2333G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911609",
+    "pos": 2706,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-RNR2):m.2706A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911611",
+    "pos": 2772,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-RNR2):m.2772C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3337334",
+    "pos": 3003,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-RNR2):m.3003A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911612",
+    "pos": 3197,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-RNR2):m.3197T>C",
+    "condition": ""
+  },
+  {
+    "uid": "1684918",
+    "pos": 3244,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TL1):m.3244G>A",
+    "condition": ""
+  },
+  {
+    "uid": "1684919",
+    "pos": 3264,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TL1):m.3264T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3337319",
+    "pos": 3461,
+    "ref": "C",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND1):m.3461C>G",
+    "condition": ""
+  },
+  {
+    "uid": "1684907",
+    "pos": 3472,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.3472T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911613",
+    "pos": 3480,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND1):m.3480A>G",
+    "condition": ""
+  },
+  {
+    "uid": "994648",
+    "pos": 3504,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.3504T>C",
+    "condition": ""
+  },
+  {
+    "uid": "805044",
+    "pos": 3513,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND1):m.3513C>T",
+    "condition": ""
+  },
+  {
+    "uid": "805045",
+    "pos": 3535,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.3535T>C",
+    "condition": ""
+  },
+  {
+    "uid": "805046",
+    "pos": 3552,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3552T>A",
+    "condition": ""
+  },
+  {
+    "uid": "3337320",
+    "pos": 3553,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND1):m.3553C>T",
+    "condition": ""
+  },
+  {
+    "uid": "805047",
+    "pos": 3555,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.3555T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3337321",
+    "pos": 3578,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.3578T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911614",
+    "pos": 3618,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.3618T>C",
+    "condition": ""
+  },
+  {
+    "uid": "1256442",
+    "pos": 3669,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND1):m.3669A>G",
+    "condition": ""
+  },
+  {
+    "uid": "1256467",
+    "pos": 3693,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3693G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911615",
+    "pos": 3720,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND1):m.3720A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911616",
+    "pos": 3826,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.3826T>C",
+    "condition": ""
+  },
+  {
+    "uid": "805048",
+    "pos": 3915,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3915G>A",
+    "condition": ""
+  },
+  {
+    "uid": "805049",
+    "pos": 3921,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND1):m.3921C>A",
+    "condition": ""
+  },
+  {
+    "uid": "1684908",
+    "pos": 3995,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND1):m.3995A>G",
+    "condition": ""
+  },
+  {
+    "uid": "805050",
+    "pos": 4158,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND1):m.4158A>G",
+    "condition": ""
+  },
+  {
+    "uid": "805051",
+    "pos": 4167,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND1):m.4167C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3337323",
+    "pos": 4181,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND1):m.4181A>G",
+    "condition": ""
+  },
+  {
+    "uid": "805052",
+    "pos": 4242,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND1):m.4242C>T",
+    "condition": ""
+  },
+  {
+    "uid": "805053",
+    "pos": 4248,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND1):m.4248T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911617",
+    "pos": 4529,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND2):m.4529A>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911618",
+    "pos": 4646,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND2):m.4646T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911619",
+    "pos": 4655,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND2):m.4655G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911620",
+    "pos": 4745,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND2):m.4745A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911621",
+    "pos": 4793,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND2):m.4793A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911622",
+    "pos": 4883,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND2):m.4883C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3337324",
+    "pos": 4929,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND2):m.4929C>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911623",
+    "pos": 5147,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND2):m.5147G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911624",
+    "pos": 5252,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND2):m.5252G>A",
+    "condition": ""
+  },
+  {
+    "uid": "4976774",
+    "pos": 5426,
+    "ref": "T",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND2):m.5426T>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911625",
+    "pos": 5495,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND2):m.5495T>C",
+    "condition": ""
+  },
+  {
+    "uid": "1684909",
+    "pos": 5613,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TA):m.5613T>C",
+    "condition": ""
+  },
+  {
+    "uid": "2505112",
+    "pos": 5805,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TC):m.5805A>G",
+    "condition": ""
+  },
+  {
+    "uid": "805023",
+    "pos": 5918,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.5918T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911626",
+    "pos": 5996,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.5996A>G",
+    "condition": ""
+  },
+  {
+    "uid": "994642",
+    "pos": 5999,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.5999T>C",
+    "condition": ""
+  },
+  {
+    "uid": "805024",
+    "pos": 6026,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.6026G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911627",
+    "pos": 6045,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO1):m.6045C>T",
+    "condition": ""
+  },
+  {
+    "uid": "994643",
+    "pos": 6047,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.6047A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911628",
+    "pos": 6152,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6152T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911629",
+    "pos": 6164,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO1):m.6164C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3910041",
+    "pos": 6216,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.6216T>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911630",
+    "pos": 6216,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6216T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3337310",
+    "pos": 6217,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6217T>C",
+    "condition": ""
+  },
+  {
+    "uid": "2412795",
+    "pos": 6243,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.6243G>A",
+    "condition": ""
+  },
+  {
+    "uid": "994644",
+    "pos": 6254,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.6254A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911631",
+    "pos": 6296,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO1):m.6296C>T",
+    "condition": ""
+  },
+  {
+    "uid": "805025",
+    "pos": 6353,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.6353A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3337311",
+    "pos": 6423,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO1):m.6423C>T",
+    "condition": ""
+  },
+  {
+    "uid": "805026",
+    "pos": 6446,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.6446G>A",
+    "condition": ""
+  },
+  {
+    "uid": "994645",
+    "pos": 6497,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6497T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911632",
+    "pos": 6528,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO1):m.6528C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911633",
+    "pos": 6593,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.6593A>G",
+    "condition": ""
+  },
+  {
+    "uid": "805027",
+    "pos": 6626,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6626T>C",
+    "condition": ""
+  },
+  {
+    "uid": "805028",
+    "pos": 6671,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6671T>C",
+    "condition": ""
+  },
+  {
+    "uid": "805029",
+    "pos": 6713,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO1):m.6713C>T",
+    "condition": ""
+  },
+  {
+    "uid": "805030",
+    "pos": 6776,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6776T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911634",
+    "pos": 6821,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO1):m.6821C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911635",
+    "pos": 6872,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.6872A>G",
+    "condition": ""
+  },
+  {
+    "uid": "805031",
+    "pos": 6896,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6896T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911636",
+    "pos": 6899,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.6899G>A",
+    "condition": ""
+  },
+  {
+    "uid": "805032",
+    "pos": 6899,
+    "ref": "G",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6899G>C",
+    "condition": ""
+  },
+  {
+    "uid": "805033",
+    "pos": 6911,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.6911T>C",
+    "condition": ""
+  },
+  {
+    "uid": "805034",
+    "pos": 7013,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.7013G>A",
+    "condition": ""
+  },
+  {
+    "uid": "1684904",
+    "pos": 7023,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.7023G>A",
+    "condition": ""
+  },
+  {
+    "uid": "1676315",
+    "pos": 7028,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO1):m.7028C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911637",
+    "pos": 7076,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.7076A>G",
+    "condition": ""
+  },
+  {
+    "uid": "805035",
+    "pos": 7196,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.7196C>A",
+    "condition": ""
+  },
+  {
+    "uid": "3910042",
+    "pos": 7242,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.7242T>A",
+    "condition": ""
+  },
+  {
+    "uid": "3910043",
+    "pos": 7255,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.7255A>G",
+    "condition": ""
+  },
+  {
+    "uid": "805036",
+    "pos": 7274,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO1):m.7274C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911638",
+    "pos": 7337,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO1):m.7337G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3337312",
+    "pos": 7348,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO1):m.7348T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3337313",
+    "pos": 7375,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.7375A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911639",
+    "pos": 7394,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.7394A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911640",
+    "pos": 7403,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO1):m.7403A>G",
+    "condition": ""
+  },
+  {
+    "uid": "1684923",
+    "pos": 7472,
+    "ref": "A",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TS1):m.7472A>C",
+    "condition": ""
+  },
+  {
+    "uid": "1684924",
+    "pos": 7501,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TS1):m.7501T>A",
+    "condition": ""
+  },
+  {
+    "uid": "1684910",
+    "pos": 7554,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TD):m.7554G>A",
+    "condition": ""
+  },
+  {
+    "uid": "994646",
+    "pos": 7606,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO2):m.7606A>G",
+    "condition": ""
+  },
+  {
+    "uid": "1684905",
+    "pos": 7623,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO2):m.7623C>T",
+    "condition": ""
+  },
+  {
+    "uid": "805037",
+    "pos": 7624,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO2):m.7624T>A",
+    "condition": ""
+  },
+  {
+    "uid": "994647",
+    "pos": 7645,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO2):m.7645T>C",
+    "condition": ""
+  },
+  {
+    "uid": "805038",
+    "pos": 7771,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO2):m.7771A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911641",
+    "pos": 7810,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO2):m.7810C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911642",
+    "pos": 7864,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO2):m.7864C>T",
+    "condition": ""
+  },
+  {
+    "uid": "805039",
+    "pos": 7873,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO2):m.7873C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911643",
+    "pos": 7927,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO2):m.7927C>A",
+    "condition": ""
+  },
+  {
+    "uid": "805040",
+    "pos": 7954,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO2):m.7954T>C",
+    "condition": ""
+  },
+  {
+    "uid": "805041",
+    "pos": 8080,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO2):m.8080C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911644",
+    "pos": 8155,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO2):m.8155G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911645",
+    "pos": 8164,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO2):m.8164C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911646",
+    "pos": 8167,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO2):m.8167T>A",
+    "condition": ""
+  },
+  {
+    "uid": "805042",
+    "pos": 8206,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO2):m.8206G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911647",
+    "pos": 8251,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO2):m.8251G>A",
+    "condition": ""
+  },
+  {
+    "uid": "805043",
+    "pos": 8269,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO2):m.8269G>A",
+    "condition": ""
+  },
+  {
+    "uid": "1807275",
+    "pos": 8302,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TK):m.8302A>G",
+    "condition": ""
+  },
+  {
+    "uid": "1684915",
+    "pos": 8326,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TK):m.8326A>G",
+    "condition": ""
+  },
+  {
+    "uid": "1684916",
+    "pos": 8328,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TK):m.8328G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911648",
+    "pos": 8376,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP8):m.8376T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3337307",
+    "pos": 8387,
+    "ref": "G",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP8):m.8387G>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911649",
+    "pos": 8389,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP8):m.8389A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3255387",
+    "pos": 8427,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP8):m.8427T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911651",
+    "pos": 8473,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP8):m.8473T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3337309",
+    "pos": 8475,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP8):m.8475C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911652",
+    "pos": 8515,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP8):m.8515C>T",
+    "condition": ""
+  },
+  {
+    "uid": "918019",
+    "pos": 8568,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP8):m.8568C>T",
+    "condition": ""
+  },
+  {
+    "uid": "1326905",
+    "pos": 8636,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.8636T>C",
+    "condition": ""
+  },
+  {
+    "uid": "4086043",
+    "pos": 8674,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.8674A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911654",
+    "pos": 8697,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8697G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911655",
+    "pos": 8712,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.8712C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911656",
+    "pos": 8715,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.8715T>C",
+    "condition": ""
+  },
+  {
+    "uid": "2505068",
+    "pos": 8723,
+    "ref": "G",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.8723G>T",
+    "condition": ""
+  },
+  {
+    "uid": "972939",
+    "pos": 8806,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.8806C>T",
+    "condition": ""
+  },
+  {
+    "uid": "1326901",
+    "pos": 8821,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8821T>A",
+    "condition": ""
+  },
+  {
+    "uid": "3337302",
+    "pos": 8833,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8833G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911657",
+    "pos": 8838,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8838G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911658",
+    "pos": 8867,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ATP6):m.8867T>C",
+    "condition": ""
+  },
+  {
+    "uid": "918021",
+    "pos": 8878,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.8878C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3337303",
+    "pos": 8884,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.8884A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911659",
+    "pos": 8898,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.8898C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911660",
+    "pos": 8901,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.8901A>G",
+    "condition": ""
+  },
+  {
+    "uid": "918025",
+    "pos": 8946,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.8946A>T",
+    "condition": ""
+  },
+  {
+    "uid": "3337304",
+    "pos": 8967,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8967C>A",
+    "condition": ""
+  },
+  {
+    "uid": "3901279",
+    "pos": 8968,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.8968A>G",
+    "condition": ""
+  },
+  {
+    "uid": "931216",
+    "pos": 8980,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8980C>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911661",
+    "pos": 8994,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.8994G>A",
+    "condition": ""
+  },
+  {
+    "uid": "4526381",
+    "pos": 9040,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.9040C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911662",
+    "pos": 9066,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.9066A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911663",
+    "pos": 9093,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.9093A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911664",
+    "pos": 9123,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ATP6):m.9123G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911665",
+    "pos": 9132,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.9132A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3337305",
+    "pos": 9136,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.9136A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911666",
+    "pos": 9138,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ATP6):m.9138C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911667",
+    "pos": 9180,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ATP6):m.9180A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911668",
+    "pos": 9254,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO3):m.9254A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3337314",
+    "pos": 9369,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO3):m.9369T>C",
+    "condition": ""
+  },
+  {
+    "uid": "5002911",
+    "pos": 9424,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CO3):m.9424C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3027421",
+    "pos": 9540,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO3):m.9540T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911670",
+    "pos": 9548,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO3):m.9548G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911671",
+    "pos": 9632,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CO3):m.9632A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3337315",
+    "pos": 9655,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CO3):m.9655G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911672",
+    "pos": 9698,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO3):m.9698T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911673",
+    "pos": 9716,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CO3):m.9716T>C",
+    "condition": ""
+  },
+  {
+    "uid": "1701720",
+    "pos": 10161,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND3):m.10161A>T",
+    "condition": ""
+  },
+  {
+    "uid": "1328510",
+    "pos": 10172,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND3):m.10172G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3781322",
+    "pos": 10176,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND3):m.10176G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911675",
+    "pos": 10238,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND3):m.10238T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911676",
+    "pos": 10364,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND3):m.10364G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911677",
+    "pos": 10397,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND3):m.10397A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911678",
+    "pos": 10400,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND3):m.10400C>T",
+    "condition": ""
+  },
+  {
+    "uid": "1684922",
+    "pos": 10437,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TR):m.10437G>A",
+    "condition": ""
+  },
+  {
+    "uid": "1339835",
+    "pos": 10491,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4L):m.10491A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911679",
+    "pos": 10550,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4L):m.10550A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911680",
+    "pos": 10679,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4L):m.10679A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911681",
+    "pos": 10688,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4L):m.10688G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911682",
+    "pos": 10873,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4):m.10873T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911683",
+    "pos": 10915,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4):m.10915T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911684",
+    "pos": 10927,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4):m.10927T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911685",
+    "pos": 10978,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4):m.10978A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911686",
+    "pos": 11089,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND4):m.11089C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911687",
+    "pos": 11191,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND4):m.11191C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911690",
+    "pos": 11251,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4):m.11251A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911691",
+    "pos": 11299,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4):m.11299T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911692",
+    "pos": 11332,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND4):m.11332C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911693",
+    "pos": 11377,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4):m.11377G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911694",
+    "pos": 11503,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4):m.11503C>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911695",
+    "pos": 11549,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND4):m.11549C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911696",
+    "pos": 11665,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND4):m.11665C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911698",
+    "pos": 11674,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND4):m.11674C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3027424",
+    "pos": 11719,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4):m.11719G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911699",
+    "pos": 11812,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4):m.11812A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911700",
+    "pos": 11914,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4):m.11914G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911701",
+    "pos": 11944,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4):m.11944T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911702",
+    "pos": 11947,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND4):m.11947A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3027422",
+    "pos": 12007,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4):m.12007G>A",
+    "condition": ""
+  },
+  {
+    "uid": "805948",
+    "pos": 12015,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND4):m.12015T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911703",
+    "pos": 12127,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND4):m.12127G>A",
+    "condition": ""
+  },
+  {
+    "uid": "1684913",
+    "pos": 12146,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-TH):m.12146A>G",
+    "condition": ""
+  },
+  {
+    "uid": "1684914",
+    "pos": 12187,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TH):m.12187C>A",
+    "condition": ""
+  },
+  {
+    "uid": "918020",
+    "pos": 12187,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TH):m.12187C>T",
+    "condition": ""
+  },
+  {
+    "uid": "1684925",
+    "pos": 12246,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TS2):m.12246C>A",
+    "condition": ""
+  },
+  {
+    "uid": "1684920",
+    "pos": 12317,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-TL2):m.12317T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911705",
+    "pos": 12414,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.12414T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911706",
+    "pos": 12477,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.12477T>C",
+    "condition": ""
+  },
+  {
+    "uid": "918027",
+    "pos": 12499,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.12499A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911707",
+    "pos": 12501,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.12501G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3337325",
+    "pos": 12565,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.12565T>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911708",
+    "pos": 12612,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.12612A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911709",
+    "pos": 12618,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.12618G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911710",
+    "pos": 12705,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.12705C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911711",
+    "pos": 12879,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.12879T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911713",
+    "pos": 13002,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13002C>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911714",
+    "pos": 13254,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13254T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911715",
+    "pos": 13326,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13326T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911716",
+    "pos": 13368,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13368G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911717",
+    "pos": 13398,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13398A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911718",
+    "pos": 13401,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13401T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911719",
+    "pos": 13434,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13434A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3337326",
+    "pos": 13521,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13521C>A",
+    "condition": ""
+  },
+  {
+    "uid": "918033",
+    "pos": 13547,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13547C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693572",
+    "pos": 13565,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13565C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693574",
+    "pos": 13576,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13576A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693575",
+    "pos": 13579,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13579G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693577",
+    "pos": 13594,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13594A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693578",
+    "pos": 13606,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13606A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693580",
+    "pos": 13615,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13615A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911720",
+    "pos": 13617,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13617T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693582",
+    "pos": 13630,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13630A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693584",
+    "pos": 13649,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13649C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693586",
+    "pos": 13651,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13651A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693588",
+    "pos": 13661,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13661A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693590",
+    "pos": 13676,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13676A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693591",
+    "pos": 13681,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13681A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693592",
+    "pos": 13681,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13681A>T",
+    "condition": ""
+  },
+  {
+    "uid": "693593",
+    "pos": 13711,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13711G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693596",
+    "pos": 13741,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13741A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693597",
+    "pos": 13748,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13748A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693598",
+    "pos": 13753,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13753T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693599",
+    "pos": 13754,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13754C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911722",
+    "pos": 13755,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13755C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693600",
+    "pos": 13759,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13759G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693602",
+    "pos": 13762,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13762T>A",
+    "condition": ""
+  },
+  {
+    "uid": "693603",
+    "pos": 13762,
+    "ref": "T",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13762T>G",
+    "condition": ""
+  },
+  {
+    "uid": "693604",
+    "pos": 13763,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13763C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693605",
+    "pos": 13768,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13768T>A",
+    "condition": ""
+  },
+  {
+    "uid": "693606",
+    "pos": 13768,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13768T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693607",
+    "pos": 13770,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13770C>A",
+    "condition": ""
+  },
+  {
+    "uid": "693608",
+    "pos": 13780,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13780A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693609",
+    "pos": 13781,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13781T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693610",
+    "pos": 13789,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13789T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693611",
+    "pos": 13790,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13790A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693612",
+    "pos": 13801,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13801A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693613",
+    "pos": 13802,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13802C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693614",
+    "pos": 13810,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13810G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693615",
+    "pos": 13813,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13813G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693616",
+    "pos": 13816,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13816A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693617",
+    "pos": 13819,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13819T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693618",
+    "pos": 13820,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13820T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693619",
+    "pos": 13834,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13834A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693621",
+    "pos": 13862,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13862A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3337327",
+    "pos": 13873,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13873A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693622",
+    "pos": 13874,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13874T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693624",
+    "pos": 13879,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13879T>A",
+    "condition": ""
+  },
+  {
+    "uid": "693623",
+    "pos": 13879,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13879T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693625",
+    "pos": 13880,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13880C>A",
+    "condition": ""
+  },
+  {
+    "uid": "693627",
+    "pos": 13886,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13886T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693628",
+    "pos": 13888,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13888T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693629",
+    "pos": 13889,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13889G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693630",
+    "pos": 13907,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13907A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693632",
+    "pos": 13919,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13919T>A",
+    "condition": ""
+  },
+  {
+    "uid": "693634",
+    "pos": 13924,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13924C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693636",
+    "pos": 13928,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.13928G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693635",
+    "pos": 13928,
+    "ref": "G",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13928G>C",
+    "condition": ""
+  },
+  {
+    "uid": "693637",
+    "pos": 13933,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13933A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693638",
+    "pos": 13934,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13934C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693639",
+    "pos": 13943,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13943C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693641",
+    "pos": 13948,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13948C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693642",
+    "pos": 13958,
+    "ref": "G",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.13958G>C",
+    "condition": ""
+  },
+  {
+    "uid": "693643",
+    "pos": 13966,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.13966A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693644",
+    "pos": 13967,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13967C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693645",
+    "pos": 13973,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13973A>T",
+    "condition": ""
+  },
+  {
+    "uid": "693647",
+    "pos": 13981,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.13981C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693648",
+    "pos": 14003,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.14003C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693650",
+    "pos": 14029,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.14029A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693651",
+    "pos": 14035,
+    "ref": "T",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.14035T>G",
+    "condition": ""
+  },
+  {
+    "uid": "693652",
+    "pos": 14040,
+    "ref": "G",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.14040G>C",
+    "condition": ""
+  },
+  {
+    "uid": "693653",
+    "pos": 14041,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.14041C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693655",
+    "pos": 14047,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.14047A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693658",
+    "pos": 14053,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.14053A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693660",
+    "pos": 14059,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.14059A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693661",
+    "pos": 14060,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.14060T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693662",
+    "pos": 14062,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.14062A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693663",
+    "pos": 14063,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.14063T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693664",
+    "pos": 14071,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.14071A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693666",
+    "pos": 14110,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.14110T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3910044",
+    "pos": 14120,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND5):m.14120T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693669",
+    "pos": 14122,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.14122A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693670",
+    "pos": 14128,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.14128A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693671",
+    "pos": 14129,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND5):m.14129C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693674",
+    "pos": 14142,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND5):m.14142C>A",
+    "condition": ""
+  },
+  {
+    "uid": "693675",
+    "pos": 14142,
+    "ref": "C",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND5):m.14142C>G",
+    "condition": ""
+  },
+  {
+    "uid": "693678",
+    "pos": 14153,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND6):m.14153T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693680",
+    "pos": 14162,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14162G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693681",
+    "pos": 14163,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14163C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911724",
+    "pos": 14167,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14167C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693682",
+    "pos": 14178,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND6):m.14178T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693684",
+    "pos": 14180,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND6):m.14180T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693685",
+    "pos": 14181,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14181A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911725",
+    "pos": 14182,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND6):m.14182T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693686",
+    "pos": 14189,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14189A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693687",
+    "pos": 14193,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14193A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693688",
+    "pos": 14198,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14198G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693690",
+    "pos": 14207,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14207G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693692",
+    "pos": 14211,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14211C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3337328",
+    "pos": 14213,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14213A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693694",
+    "pos": 14226,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14226G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911726",
+    "pos": 14233,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14233A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911727",
+    "pos": 14248,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14248C>A",
+    "condition": ""
+  },
+  {
+    "uid": "693697",
+    "pos": 14249,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14249G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693698",
+    "pos": 14256,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND6):m.14256T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693699",
+    "pos": 14258,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14258G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693700",
+    "pos": 14259,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14259G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3911728",
+    "pos": 14275,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14275C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693703",
+    "pos": 14280,
+    "ref": "A",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND6):m.14280A>C",
+    "condition": ""
+  },
+  {
+    "uid": "693702",
+    "pos": 14280,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14280A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911729",
+    "pos": 14281,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14281C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693707",
+    "pos": 14312,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14312A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693708",
+    "pos": 14315,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14315C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693709",
+    "pos": 14318,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND6):m.14318T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693711",
+    "pos": 14334,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14334C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693713",
+    "pos": 14340,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14340C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693714",
+    "pos": 14348,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND6):m.14348T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911730",
+    "pos": 14356,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14356C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693715",
+    "pos": 14357,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14357A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911731",
+    "pos": 14365,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14365C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693718",
+    "pos": 14384,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14384G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693719",
+    "pos": 14405,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14405A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693720",
+    "pos": 14417,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14417A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693721",
+    "pos": 14420,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14420C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693723",
+    "pos": 14433,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14433C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693725",
+    "pos": 14462,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14462G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693730",
+    "pos": 14514,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND6):m.14514T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693732",
+    "pos": 14529,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14529C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693734",
+    "pos": 14552,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14552A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693735",
+    "pos": 14553,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14553C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693736",
+    "pos": 14562,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14562C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693737",
+    "pos": 14564,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14564A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693738",
+    "pos": 14571,
+    "ref": "T",
+    "alt": "A",
+    "title": "NC_012920.1(MT-ND6):m.14571T>A",
+    "condition": ""
+  },
+  {
+    "uid": "693740",
+    "pos": 14574,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14574C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693743",
+    "pos": 14577,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND6):m.14577T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693742",
+    "pos": 14577,
+    "ref": "T",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14577T>G",
+    "condition": ""
+  },
+  {
+    "uid": "693744",
+    "pos": 14582,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14582A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911732",
+    "pos": 14587,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-ND6):m.14587A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911733",
+    "pos": 14620,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14620C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693749",
+    "pos": 14634,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-ND6):m.14634T>C",
+    "condition": ""
+  },
+  {
+    "uid": "1344550",
+    "pos": 14668,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-ND6):m.14668C>T",
+    "condition": ""
+  },
+  {
+    "uid": "1684911",
+    "pos": 14680,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TE):m.14680C>A",
+    "condition": ""
+  },
+  {
+    "uid": "693754",
+    "pos": 14750,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.14750A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693755",
+    "pos": 14750,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.14750A>T",
+    "condition": ""
+  },
+  {
+    "uid": "693756",
+    "pos": 14751,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.14751C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693757",
+    "pos": 14757,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.14757T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693761",
+    "pos": 14769,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.14769A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693764",
+    "pos": 14790,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.14790A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693766",
+    "pos": 14793,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.14793A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693768",
+    "pos": 14798,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.14798T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911735",
+    "pos": 14809,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.14809C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693772",
+    "pos": 14826,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.14826T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693774",
+    "pos": 14832,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.14832C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693776",
+    "pos": 14841,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.14841A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693778",
+    "pos": 14861,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.14861G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693779",
+    "pos": 14862,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.14862C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693780",
+    "pos": 14870,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.14870A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693781",
+    "pos": 14871,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.14871T>C",
+    "condition": ""
+  },
+  {
+    "uid": "3911736",
+    "pos": 14872,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.14872C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693783",
+    "pos": 14879,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.14879A>T",
+    "condition": ""
+  },
+  {
+    "uid": "693785",
+    "pos": 14883,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.14883C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911737",
+    "pos": 14884,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.14884C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693790",
+    "pos": 14924,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.14924T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693791",
+    "pos": 14927,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.14927A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693794",
+    "pos": 14954,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.14954A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693796",
+    "pos": 14960,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.14960G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693798",
+    "pos": 14970,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.14970A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693801",
+    "pos": 14978,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.14978A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693802",
+    "pos": 14979,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.14979T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693805",
+    "pos": 14990,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.14990C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693806",
+    "pos": 14996,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.14996G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693807",
+    "pos": 15002,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15002G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693810",
+    "pos": 15014,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15014T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693812",
+    "pos": 15024,
+    "ref": "G",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15024G>C",
+    "condition": ""
+  },
+  {
+    "uid": "693815",
+    "pos": 15047,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15047G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693819",
+    "pos": 15074,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15074T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693820",
+    "pos": 15077,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15077G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693822",
+    "pos": 15080,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15080A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693823",
+    "pos": 15090,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15090T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693824",
+    "pos": 15099,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15099T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693826",
+    "pos": 15110,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15110G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693827",
+    "pos": 15113,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15113A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693829",
+    "pos": 15119,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15119G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693830",
+    "pos": 15122,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15122A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693833",
+    "pos": 15152,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15152G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693836",
+    "pos": 15164,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15164T>C",
+    "condition": ""
+  },
+  {
+    "uid": "1684906",
+    "pos": 15170,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15170G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693839",
+    "pos": 15203,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15203A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693840",
+    "pos": 15204,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15204T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693841",
+    "pos": 15212,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15212A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693842",
+    "pos": 15213,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15213T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693843",
+    "pos": 15218,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15218A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693844",
+    "pos": 15221,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15221G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693849",
+    "pos": 15236,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15236A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693855",
+    "pos": 15261,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15261G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693856",
+    "pos": 15263,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15263C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693858",
+    "pos": 15272,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15272A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3337316",
+    "pos": 15288,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15288T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693861",
+    "pos": 15300,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15300T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693863",
+    "pos": 15311,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15311A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693864",
+    "pos": 15312,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15312T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693865",
+    "pos": 15315,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15315C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693866",
+    "pos": 15317,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15317G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693870",
+    "pos": 15341,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15341T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693872",
+    "pos": 15377,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15377A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693873",
+    "pos": 15380,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15380A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693874",
+    "pos": 15381,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15381C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693875",
+    "pos": 15383,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15383T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693876",
+    "pos": 15386,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15386C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693877",
+    "pos": 15401,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15401A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3901280",
+    "pos": 15402,
+    "ref": "C",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15402C>G",
+    "condition": ""
+  },
+  {
+    "uid": "693878",
+    "pos": 15402,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15402C>T",
+    "condition": ""
+  },
+  {
+    "uid": "3911739",
+    "pos": 15412,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15412T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693883",
+    "pos": 15434,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15434C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693884",
+    "pos": 15449,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15449T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693885",
+    "pos": 15450,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15450T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693890",
+    "pos": 15479,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15479T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693895",
+    "pos": 15512,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15512T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693896",
+    "pos": 15519,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15519T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693898",
+    "pos": 15521,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15521G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693900",
+    "pos": 15524,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15524A>G",
+    "condition": ""
+  },
+  {
+    "uid": "3911740",
+    "pos": 15529,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15529C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693903",
+    "pos": 15533,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15533A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693911",
+    "pos": 15596,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15596G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693915",
+    "pos": 15617,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15617G>A",
+    "condition": ""
+  },
+  {
+    "uid": "3906237",
+    "pos": 15638,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15638A>T",
+    "condition": ""
+  },
+  {
+    "uid": "693920",
+    "pos": 15644,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15644A>G",
+    "condition": ""
+  },
+  {
+    "uid": "973006",
+    "pos": 15645,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15645T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693921",
+    "pos": 15650,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15650G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693922",
+    "pos": 15651,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15651C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693925",
+    "pos": 15654,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15654T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693926",
+    "pos": 15657,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15657T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693927",
+    "pos": 15662,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15662A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693928",
+    "pos": 15663,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15663T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693929",
+    "pos": 15664,
+    "ref": "C",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15664C>A",
+    "condition": ""
+  },
+  {
+    "uid": "693930",
+    "pos": 15672,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15672T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693931",
+    "pos": 15674,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15674T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693934",
+    "pos": 15692,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15692A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693935",
+    "pos": 15693,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15693T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693937",
+    "pos": 15725,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15725C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693938",
+    "pos": 15731,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15731G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693939",
+    "pos": 15732,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15732C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693940",
+    "pos": 15734,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15734G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693941",
+    "pos": 15735,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15735C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693945",
+    "pos": 15747,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15747T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693947",
+    "pos": 15773,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15773G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693948",
+    "pos": 15774,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15774T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693949",
+    "pos": 15776,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15776A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693950",
+    "pos": 15777,
+    "ref": "G",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15777G>C",
+    "condition": ""
+  },
+  {
+    "uid": "693951",
+    "pos": 15779,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15779T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693953",
+    "pos": 15789,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15789C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693954",
+    "pos": 15791,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15791A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693956",
+    "pos": 15803,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.15803G>A",
+    "condition": ""
+  },
+  {
+    "uid": "693957",
+    "pos": 15804,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15804T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693959",
+    "pos": 15813,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15813T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693958",
+    "pos": 15813,
+    "ref": "T",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15813T>G",
+    "condition": ""
+  },
+  {
+    "uid": "693960",
+    "pos": 15824,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15824A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693961",
+    "pos": 15828,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15828C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693965",
+    "pos": 15849,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15849C>T",
+    "condition": ""
+  },
+  {
+    "uid": "693966",
+    "pos": 15851,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15851A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693967",
+    "pos": 15852,
+    "ref": "T",
+    "alt": "C",
+    "title": "NC_012920.1(MT-CYB):m.15852T>C",
+    "condition": ""
+  },
+  {
+    "uid": "693970",
+    "pos": 15860,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.15860A>G",
+    "condition": ""
+  },
+  {
+    "uid": "693969",
+    "pos": 15860,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15860A>T",
+    "condition": ""
+  },
+  {
+    "uid": "3337317",
+    "pos": 15874,
+    "ref": "A",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15874A>T",
+    "condition": ""
+  },
+  {
+    "uid": "693973",
+    "pos": 15885,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-CYB):m.15885C>T",
+    "condition": ""
+  },
+  {
+    "uid": "972986",
+    "pos": 15917,
+    "ref": "C",
+    "alt": "T",
+    "title": "NC_012920.1(MT-TT):m.15917C>T",
+    "condition": ""
+  },
+  {
+    "uid": "1684921",
+    "pos": 16023,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-TP):m.16023G>A",
+    "condition": ""
+  },
+  {
+    "uid": "1525975",
+    "pos": 16230,
+    "ref": "A",
+    "alt": "G",
+    "title": "NC_012920.1(MT-CYB):m.16230A>G",
+    "condition": ""
+  },
+  {
+    "uid": "1525974",
+    "pos": 16274,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.16274G>A",
+    "condition": ""
+  },
+  {
+    "uid": "1526264",
+    "pos": 16319,
+    "ref": "G",
+    "alt": "A",
+    "title": "NC_012920.1(MT-CYB):m.16319G>A",
+    "condition": ""
+  }
+]

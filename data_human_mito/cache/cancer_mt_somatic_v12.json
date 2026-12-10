@@ -1,0 +1,1120 @@
+{
+  "sources": {
+    "NCI_GDC": 0,
+    "Ensembl_COSMIC": 0,
+    "ClinVar_Neoplasm": 74
+  },
+  "gdc_projects": {},
+  "snvs": [
+    {
+      "pos": 1555,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:9628"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.1555A>G"
+    },
+    {
+      "pos": 3242,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:9600"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.3242G>A"
+    },
+    {
+      "pos": 3243,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:9589"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.3243A>G"
+    },
+    {
+      "pos": 3308,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:9728"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.3308T>C"
+    },
+    {
+      "pos": 3887,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:692405"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.3887A>G"
+    },
+    {
+      "pos": 4216,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:9724"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.4216T>C"
+    },
+    {
+      "pos": 6264,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:9667"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.6264G>A"
+    },
+    {
+      "pos": 6277,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:9672"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.6277G>A"
+    },
+    {
+      "pos": 7275,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:9673"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.7275T>C"
+    },
+    {
+      "pos": 8009,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:9659"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.8009G>A"
+    },
+    {
+      "pos": 8993,
+      "ref": "T",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:9641"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.8993T>G"
+    },
+    {
+      "pos": 9152,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:235698"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.9152T>C"
+    },
+    {
+      "pos": 10563,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:9706"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.10563T>C"
+    },
+    {
+      "pos": 14372,
+      "ref": "C",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:218344"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.14372C>A"
+    },
+    {
+      "pos": 14732,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143918"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.14732A>G"
+    },
+    {
+      "pos": 14743,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143864"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.14743A>G"
+    },
+    {
+      "pos": 14753,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143865"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.14753C>T"
+    },
+    {
+      "pos": 14766,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:140587"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.14766C>T"
+    },
+    {
+      "pos": 14783,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:140588"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.14783T>C"
+    },
+    {
+      "pos": 14784,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143866"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.14784T>C"
+    },
+    {
+      "pos": 14800,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143867"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.14800C>T"
+    },
+    {
+      "pos": 14891,
+      "ref": "C",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143868"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.14891C>G"
+    },
+    {
+      "pos": 14905,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143919"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.14905G>A"
+    },
+    {
+      "pos": 14935,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143920"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.14935T>C"
+    },
+    {
+      "pos": 14950,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143869"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.14950C>T"
+    },
+    {
+      "pos": 14968,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143870"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.14968T>C"
+    },
+    {
+      "pos": 14974,
+      "ref": "C",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143871"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.14974C>G"
+    },
+    {
+      "pos": 14985,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:9676"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.14985G>A"
+    },
+    {
+      "pos": 15001,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143872"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15001T>C"
+    },
+    {
+      "pos": 15043,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:140589"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15043G>A"
+    },
+    {
+      "pos": 15049,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143873"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15049C>T"
+    },
+    {
+      "pos": 15058,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143874"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15058C>T"
+    },
+    {
+      "pos": 15061,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143921"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15061A>G"
+    },
+    {
+      "pos": 15098,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143875"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15098A>G"
+    },
+    {
+      "pos": 15148,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143922"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15148G>A"
+    },
+    {
+      "pos": 15214,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143876"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15214T>C"
+    },
+    {
+      "pos": 15226,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143877"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15226A>G"
+    },
+    {
+      "pos": 15259,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143923"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15259C>T"
+    },
+    {
+      "pos": 15287,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:140590"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15287T>C"
+    },
+    {
+      "pos": 15289,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143878"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15289T>C"
+    },
+    {
+      "pos": 15301,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:140591"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15301G>A"
+    },
+    {
+      "pos": 15314,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143879"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15314G>A"
+    },
+    {
+      "pos": 15323,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143880"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15323G>A"
+    },
+    {
+      "pos": 15326,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:140592"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15326A>G"
+    },
+    {
+      "pos": 15328,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143881"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15328A>G"
+    },
+    {
+      "pos": 15334,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143882"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15334C>T"
+    },
+    {
+      "pos": 15346,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143883"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15346G>A"
+    },
+    {
+      "pos": 15349,
+      "ref": "C",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143884"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15349C>A"
+    },
+    {
+      "pos": 15349,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143885"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15349C>T"
+    },
+    {
+      "pos": 15355,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143886"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15355G>A"
+    },
+    {
+      "pos": 15363,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143887"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15363A>G"
+    },
+    {
+      "pos": 15385,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143888"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15385C>T"
+    },
+    {
+      "pos": 15431,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143924"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15431G>A"
+    },
+    {
+      "pos": 15452,
+      "ref": "C",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143925"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15452C>A"
+    },
+    {
+      "pos": 15453,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143889"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15453T>C"
+    },
+    {
+      "pos": 15458,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143890"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15458T>C"
+    },
+    {
+      "pos": 15459,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143891"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15459C>T"
+    },
+    {
+      "pos": 15470,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143892"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15470T>C"
+    },
+    {
+      "pos": 15511,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143893"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15511T>C"
+    },
+    {
+      "pos": 15553,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143894"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15553G>A"
+    },
+    {
+      "pos": 15572,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:9677"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15572T>C"
+    },
+    {
+      "pos": 15607,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143926"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15607A>G"
+    },
+    {
+      "pos": 15637,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143895"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15637C>T"
+    },
+    {
+      "pos": 15649,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143896"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15649A>G"
+    },
+    {
+      "pos": 15670,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143927"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15670T>C"
+    },
+    {
+      "pos": 15682,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143897"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15682A>G"
+    },
+    {
+      "pos": 15758,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143898"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15758A>G"
+    },
+    {
+      "pos": 15784,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143899"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15784T>C"
+    },
+    {
+      "pos": 15884,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143900"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15884G>A"
+    },
+    {
+      "pos": 15890,
+      "ref": "C",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143901"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15890C>A"
+    },
+    {
+      "pos": 15927,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143902"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15927G>A"
+    },
+    {
+      "pos": 15928,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143903"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15928G>A"
+    },
+    {
+      "pos": 15932,
+      "ref": "T",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143904"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15932T>G"
+    },
+    {
+      "pos": 15943,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {},
+      "ids": [
+        "CV:143905"
+      ],
+      "condition": "Cancer_Somatic",
+      "title": "m.15943T>C"
+    }
+  ]
+}

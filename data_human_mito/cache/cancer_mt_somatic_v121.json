@@ -1,0 +1,4442 @@
+{
+  "sources": {
+    "NCBI_Tumor_Genomes_Private": 174,
+    "ClinVar_Neoplasm": 83,
+    "Tumor_Rings_Audited": 40
+  },
+  "gdc_projects": {
+    "ClinVar_Neoplasm": 83,
+    "Oncocytoma_Thyroid_Renal": 67,
+    "Leukemia_Glioma_Cancer": 55,
+    "Carcinoma_SolidTumor": 52
+  },
+  "tumor_genomes_meta": [
+    {
+      "acc": "EF661011.1",
+      "tumor_group": "Oncocytoma_Thyroid_Renal",
+      "n_total_snps": 35,
+      "n_private_snps": 13,
+      "title": "Homo sapiens isolate PA_EU_IT_0097 mitochondrion, complete genome"
+    },
+    {
+      "acc": "EF661010.1",
+      "tumor_group": "Oncocytoma_Thyroid_Renal",
+      "n_total_snps": 19,
+      "n_private_snps": 4,
+      "title": "Homo sapiens isolate PA_EU_IT_0096 mitochondrion, complete genome"
+    },
+    {
+      "acc": "EF661009.1",
+      "tumor_group": "Oncocytoma_Thyroid_Renal",
+      "n_total_snps": 10,
+      "n_private_snps": 4,
+      "title": "Homo sapiens isolate PA_EU_IT_0095 mitochondrion, complete genome"
+    },
+    {
+      "acc": "EF661008.1",
+      "tumor_group": "Oncocytoma_Thyroid_Renal",
+      "n_total_snps": 33,
+      "n_private_snps": 9,
+      "title": "Homo sapiens isolate PA_EU_IT_0094 mitochondrion, complete genome"
+    },
+    {
+      "acc": "EF661007.1",
+      "tumor_group": "Oncocytoma_Thyroid_Renal",
+      "n_total_snps": 14,
+      "n_private_snps": 2,
+      "title": "Homo sapiens isolate PA_EU_IT_0093 mitochondrion, complete genome"
+    },
+    {
+      "acc": "EF661006.1",
+      "tumor_group": "Oncocytoma_Thyroid_Renal",
+      "n_total_snps": 41,
+      "n_private_snps": 17,
+      "title": "Homo sapiens isolate PA_EU_IT_0092 mitochondrion, complete genome"
+    },
+    {
+      "acc": "EF661005.1",
+      "tumor_group": "Oncocytoma_Thyroid_Renal",
+      "n_total_snps": 18,
+      "n_private_snps": 6,
+      "title": "Homo sapiens isolate PA_EU_IT_0091 mitochondrion, complete genome"
+    },
+    {
+      "acc": "EF661004.1",
+      "tumor_group": "Oncocytoma_Thyroid_Renal",
+      "n_total_snps": 34,
+      "n_private_snps": 4,
+      "title": "Homo sapiens isolate PA_EU_IT_0090 mitochondrion, complete genome"
+    },
+    {
+      "acc": "EF661003.1",
+      "tumor_group": "Oncocytoma_Thyroid_Renal",
+      "n_total_snps": 13,
+      "n_private_snps": 3,
+      "title": "Homo sapiens isolate PA_EU_IT_0089 mitochondrion, complete genome"
+    },
+    {
+      "acc": "EF661000.1",
+      "tumor_group": "Oncocytoma_Thyroid_Renal",
+      "n_total_snps": 37,
+      "n_private_snps": 5,
+      "title": "Homo sapiens isolate PA_EU_IT_0086 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MH550165.1",
+      "tumor_group": "Carcinoma_SolidTumor",
+      "n_total_snps": 13,
+      "n_private_snps": 4,
+      "title": "Homo sapiens cell line SKBR-3 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MH550164.1",
+      "tumor_group": "Carcinoma_SolidTumor",
+      "n_total_snps": 20,
+      "n_private_snps": 4,
+      "title": "Homo sapiens cell line T47D mitochondrion, complete genome"
+    },
+    {
+      "acc": "MH550163.1",
+      "tumor_group": "Carcinoma_SolidTumor",
+      "n_total_snps": 29,
+      "n_private_snps": 5,
+      "title": "Homo sapiens cell line MDA-MD-231 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MH550161.1",
+      "tumor_group": "Carcinoma_SolidTumor",
+      "n_total_snps": 32,
+      "n_private_snps": 2,
+      "title": "Homo sapiens cell line MCF10A mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF177183.1",
+      "tumor_group": "Carcinoma_SolidTumor",
+      "n_total_snps": 35,
+      "n_private_snps": 4,
+      "title": "Homo sapiens isolate N130 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF177182.1",
+      "tumor_group": "Carcinoma_SolidTumor",
+      "n_total_snps": 26,
+      "n_private_snps": 4,
+      "title": "Homo sapiens isolate N122 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF177181.1",
+      "tumor_group": "Carcinoma_SolidTumor",
+      "n_total_snps": 27,
+      "n_private_snps": 2,
+      "title": "Homo sapiens isolate N118 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF177180.1",
+      "tumor_group": "Carcinoma_SolidTumor",
+      "n_total_snps": 30,
+      "n_private_snps": 2,
+      "title": "Homo sapiens isolate N115 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF177179.1",
+      "tumor_group": "Carcinoma_SolidTumor",
+      "n_total_snps": 13,
+      "n_private_snps": 2,
+      "title": "Homo sapiens isolate N114 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF177178.1",
+      "tumor_group": "Carcinoma_SolidTumor",
+      "n_total_snps": 12,
+      "n_private_snps": 5,
+      "title": "Homo sapiens isolate N113 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF177177.1",
+      "tumor_group": "Carcinoma_SolidTumor",
+      "n_total_snps": 32,
+      "n_private_snps": 6,
+      "title": "Homo sapiens isolate N111 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF177176.1",
+      "tumor_group": "Carcinoma_SolidTumor",
+      "n_total_snps": 35,
+      "n_private_snps": 2,
+      "title": "Homo sapiens isolate N110 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF177175.1",
+      "tumor_group": "Carcinoma_SolidTumor",
+      "n_total_snps": 12,
+      "n_private_snps": 3,
+      "title": "Homo sapiens isolate N109 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF177174.1",
+      "tumor_group": "Carcinoma_SolidTumor",
+      "n_total_snps": 15,
+      "n_private_snps": 3,
+      "title": "Homo sapiens isolate N108 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF177173.1",
+      "tumor_group": "Carcinoma_SolidTumor",
+      "n_total_snps": 16,
+      "n_private_snps": 4,
+      "title": "Homo sapiens isolate N107 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MN150713.1",
+      "tumor_group": "Leukemia_Glioma_Cancer",
+      "n_total_snps": 8,
+      "n_private_snps": 1,
+      "title": "Homo sapiens mitochondrion, complete genome"
+    },
+    {
+      "acc": "MN150712.1",
+      "tumor_group": "Leukemia_Glioma_Cancer",
+      "n_total_snps": 40,
+      "n_private_snps": 10,
+      "title": "Homo sapiens mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF497493.1",
+      "tumor_group": "Leukemia_Glioma_Cancer",
+      "n_total_snps": 13,
+      "n_private_snps": 3,
+      "title": "Homo sapiens isolate patient-16A-Dg mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF497522.1",
+      "tumor_group": "Leukemia_Glioma_Cancer",
+      "n_total_snps": 34,
+      "n_private_snps": 4,
+      "title": "Homo sapiens isolate patient-23B-Dg mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF497521.1",
+      "tumor_group": "Leukemia_Glioma_Cancer",
+      "n_total_snps": 9,
+      "n_private_snps": 2,
+      "title": "Homo sapiens isolate patient-20B-Dg mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF497520.1",
+      "tumor_group": "Leukemia_Glioma_Cancer",
+      "n_total_snps": 31,
+      "n_private_snps": 4,
+      "title": "Homo sapiens isolate patient-28B mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF497519.1",
+      "tumor_group": "Leukemia_Glioma_Cancer",
+      "n_total_snps": 12,
+      "n_private_snps": 3,
+      "title": "Homo sapiens isolate patient-30B mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF497518.1",
+      "tumor_group": "Leukemia_Glioma_Cancer",
+      "n_total_snps": 11,
+      "n_private_snps": 3,
+      "title": "Homo sapiens isolate patient-24B-DgB mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF497517.1",
+      "tumor_group": "Leukemia_Glioma_Cancer",
+      "n_total_snps": 14,
+      "n_private_snps": 2,
+      "title": "Homo sapiens isolate patient-14B mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF497516.1",
+      "tumor_group": "Leukemia_Glioma_Cancer",
+      "n_total_snps": 11,
+      "n_private_snps": 6,
+      "title": "Homo sapiens isolate patient-26B-FuBDay71 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF497515.1",
+      "tumor_group": "Leukemia_Glioma_Cancer",
+      "n_total_snps": 11,
+      "n_private_snps": 6,
+      "title": "Homo sapiens isolate patient-26B-Dg mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF497514.1",
+      "tumor_group": "Leukemia_Glioma_Cancer",
+      "n_total_snps": 41,
+      "n_private_snps": 3,
+      "title": "Homo sapiens isolate patient-25B mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF497513.1",
+      "tumor_group": "Leukemia_Glioma_Cancer",
+      "n_total_snps": 37,
+      "n_private_snps": 1,
+      "title": "Homo sapiens isolate patient-17B-FuBDay115 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF497512.1",
+      "tumor_group": "Leukemia_Glioma_Cancer",
+      "n_total_snps": 34,
+      "n_private_snps": 4,
+      "title": "Homo sapiens isolate patient-18B-FuDay696 mitochondrion, complete genome"
+    },
+    {
+      "acc": "MF497511.1",
+      "tumor_group": "Leukemia_Glioma_Cancer",
+      "n_total_snps": 26,
+      "n_private_snps": 3,
+      "title": "Homo sapiens isolate patient-19B-Fu mitochondrion, complete genome"
+    }
+  ],
+  "snvs": [
+    {
+      "pos": 217,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 2,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1,
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "EF661006.1",
+        "MF497511.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.217T>C"
+    },
+    {
+      "pos": 242,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177176.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.242C>T"
+    },
+    {
+      "pos": 285,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661008.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.285C>T"
+    },
+    {
+      "pos": 340,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661006.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.340C>T"
+    },
+    {
+      "pos": 411,
+      "ref": "C",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661010.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.411C>A"
+    },
+    {
+      "pos": 477,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177175.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.477T>C"
+    },
+    {
+      "pos": 508,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661006.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.508A>G"
+    },
+    {
+      "pos": 629,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MF497520.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.629T>C"
+    },
+    {
+      "pos": 740,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MF497514.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.740G>A"
+    },
+    {
+      "pos": 951,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 3,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1,
+        "Leukemia_Glioma_Cancer": 2
+      },
+      "ids": [
+        "EF661009.1",
+        "MF497516.1",
+        "MF497515.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.951G>A"
+    },
+    {
+      "pos": 988,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661006.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.988G>A"
+    },
+    {
+      "pos": 1041,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MN150712.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.1041A>G"
+    },
+    {
+      "pos": 1555,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:9628"
+      ],
+      "clinsig": "Pathogenic; drug response",
+      "condition": "Cancer_Somatic",
+      "title": "m.1555A>G"
+    },
+    {
+      "pos": 1598,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661011.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.1598G>A"
+    },
+    {
+      "pos": 1703,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661011.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.1703C>T"
+    },
+    {
+      "pos": 2334,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MH550165.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.2334C>T"
+    },
+    {
+      "pos": 2355,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MH550164.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.2355A>G"
+    },
+    {
+      "pos": 2387,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661008.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.2387T>C"
+    },
+    {
+      "pos": 2445,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MH550164.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.2445T>C"
+    },
+    {
+      "pos": 2639,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661011.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.2639C>T"
+    },
+    {
+      "pos": 2833,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177174.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.2833A>G"
+    },
+    {
+      "pos": 3242,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:9600"
+      ],
+      "clinsig": "Likely pathogenic",
+      "condition": "Cancer_Somatic",
+      "title": "m.3242G>A"
+    },
+    {
+      "pos": 3243,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:9589"
+      ],
+      "clinsig": "Pathogenic",
+      "condition": "Cancer_Somatic",
+      "title": "m.3243A>G"
+    },
+    {
+      "pos": 3249,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:9599"
+      ],
+      "clinsig": "Uncertain significance",
+      "condition": "Cancer_Somatic",
+      "title": "m.3249G>A"
+    },
+    {
+      "pos": 3308,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:9728"
+      ],
+      "clinsig": "Benign/Likely benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.3308T>C"
+    },
+    {
+      "pos": 3355,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177179.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.3355A>G"
+    },
+    {
+      "pos": 3392,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661006.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.3392G>A"
+    },
+    {
+      "pos": 3397,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:9726"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.3397A>G"
+    },
+    {
+      "pos": 3540,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177174.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.3540T>C"
+    },
+    {
+      "pos": 3887,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:692405"
+      ],
+      "clinsig": "Uncertain significance",
+      "condition": "Cancer_Somatic",
+      "title": "m.3887A>G"
+    },
+    {
+      "pos": 3949,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661004.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.3949T>C"
+    },
+    {
+      "pos": 3992,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177178.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.3992C>T"
+    },
+    {
+      "pos": 4216,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:9724"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.4216T>C"
+    },
+    {
+      "pos": 4222,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661010.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.4222T>C"
+    },
+    {
+      "pos": 4315,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:235013"
+      ],
+      "clinsig": "Uncertain significance",
+      "condition": "Cancer_Somatic",
+      "title": "m.4315A>G"
+    },
+    {
+      "pos": 4336,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MF497518.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.4336T>C"
+    },
+    {
+      "pos": 4452,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 2,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 2
+      },
+      "ids": [
+        "MF497493.1",
+        "MF497517.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.4452T>C"
+    },
+    {
+      "pos": 4580,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 2,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 2
+      },
+      "ids": [
+        "EF661007.1",
+        "EF661005.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.4580G>A"
+    },
+    {
+      "pos": 4639,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661005.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.4639T>C"
+    },
+    {
+      "pos": 4720,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661000.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.4720G>A"
+    },
+    {
+      "pos": 4767,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MH550164.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.4767A>G"
+    },
+    {
+      "pos": 4859,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MF497519.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.4859T>C"
+    },
+    {
+      "pos": 4904,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661011.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.4904C>T"
+    },
+    {
+      "pos": 4960,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661011.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.4960C>T"
+    },
+    {
+      "pos": 4985,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MF497519.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.4985A>G"
+    },
+    {
+      "pos": 4996,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661000.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.4996G>A"
+    },
+    {
+      "pos": 5004,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177178.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.5004T>C"
+    },
+    {
+      "pos": 5390,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661006.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.5390A>G"
+    },
+    {
+      "pos": 5426,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661006.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.5426T>C"
+    },
+    {
+      "pos": 5447,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661003.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.5447C>T"
+    },
+    {
+      "pos": 5471,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661011.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.5471G>A"
+    },
+    {
+      "pos": 5605,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177177.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.5605A>G"
+    },
+    {
+      "pos": 5633,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177177.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.5633C>T"
+    },
+    {
+      "pos": 5656,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 2,
+      "projects": {
+        "Carcinoma_SolidTumor": 1,
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MF177182.1",
+        "MF497511.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.5656A>G"
+    },
+    {
+      "pos": 5874,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:9550"
+      ],
+      "clinsig": "Uncertain significance",
+      "condition": "Cancer_Somatic",
+      "title": "m.5874T>C"
+    },
+    {
+      "pos": 5877,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:9552"
+      ],
+      "clinsig": "Uncertain significance",
+      "condition": "Cancer_Somatic",
+      "title": "m.5877C>T"
+    },
+    {
+      "pos": 5900,
+      "ref": "A",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661006.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.5900A>C"
+    },
+    {
+      "pos": 5913,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 3,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 3
+      },
+      "ids": [
+        "MN150712.1",
+        "MF497522.1",
+        "MF497512.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.5913G>A"
+    },
+    {
+      "pos": 5960,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661010.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.5960C>T"
+    },
+    {
+      "pos": 5964,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 2,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 2
+      },
+      "ids": [
+        "MF497516.1",
+        "MF497515.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.5964T>C"
+    },
+    {
+      "pos": 5984,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MF497520.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.5984A>G"
+    },
+    {
+      "pos": 6018,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177173.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.6018G>A"
+    },
+    {
+      "pos": 6173,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 2,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 2
+      },
+      "ids": [
+        "MF497516.1",
+        "MF497515.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.6173C>T"
+    },
+    {
+      "pos": 6264,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:9667"
+      ],
+      "clinsig": "Uncertain significance",
+      "condition": "Cancer_Somatic",
+      "title": "m.6264G>A"
+    },
+    {
+      "pos": 6277,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:9672"
+      ],
+      "clinsig": "Pathogenic",
+      "condition": "Cancer_Somatic",
+      "title": "m.6277G>A"
+    },
+    {
+      "pos": 6371,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MH550163.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.6371C>T"
+    },
+    {
+      "pos": 6620,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661006.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.6620T>C"
+    },
+    {
+      "pos": 6723,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177173.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.6723G>A"
+    },
+    {
+      "pos": 7148,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177179.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.7148T>C"
+    },
+    {
+      "pos": 7275,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:9673"
+      ],
+      "clinsig": "Pathogenic",
+      "condition": "Cancer_Somatic",
+      "title": "m.7275T>C"
+    },
+    {
+      "pos": 7309,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 2,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 2
+      },
+      "ids": [
+        "MF497493.1",
+        "MF497517.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.7309T>C"
+    },
+    {
+      "pos": 7476,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177177.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.7476C>T"
+    },
+    {
+      "pos": 7768,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 2,
+      "projects": {
+        "Carcinoma_SolidTumor": 1,
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MF177182.1",
+        "MF497511.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.7768A>G"
+    },
+    {
+      "pos": 8009,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:9659"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.8009G>A"
+    },
+    {
+      "pos": 8319,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:690070"
+      ],
+      "clinsig": "Uncertain significance",
+      "condition": "Cancer_Somatic",
+      "title": "m.8319A>G"
+    },
+    {
+      "pos": 8395,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661008.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.8395C>T"
+    },
+    {
+      "pos": 8448,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177173.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.8448T>C"
+    },
+    {
+      "pos": 8472,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661011.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.8472C>T"
+    },
+    {
+      "pos": 8506,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MH550163.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.8506T>C"
+    },
+    {
+      "pos": 8545,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MF497520.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.8545G>A"
+    },
+    {
+      "pos": 8555,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661004.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.8555T>C"
+    },
+    {
+      "pos": 8557,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177176.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.8557G>A"
+    },
+    {
+      "pos": 8836,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661011.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.8836A>G"
+    },
+    {
+      "pos": 8869,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661005.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.8869A>G"
+    },
+    {
+      "pos": 8993,
+      "ref": "T",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:9641"
+      ],
+      "clinsig": "Pathogenic",
+      "condition": "Cancer_Somatic",
+      "title": "m.8993T>G"
+    },
+    {
+      "pos": 9055,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 5,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1,
+        "Carcinoma_SolidTumor": 1,
+        "Leukemia_Glioma_Cancer": 3
+      },
+      "ids": [
+        "EF661004.1",
+        "MF177180.1",
+        "MN150712.1",
+        "MF497522.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.9055G>A"
+    },
+    {
+      "pos": 9150,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177175.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.9150A>G"
+    },
+    {
+      "pos": 9152,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:235698"
+      ],
+      "clinsig": "Uncertain significance",
+      "condition": "Cancer_Somatic",
+      "title": "m.9152T>C"
+    },
+    {
+      "pos": 9182,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 3,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1,
+        "Leukemia_Glioma_Cancer": 2
+      },
+      "ids": [
+        "EF661006.1",
+        "MF497516.1",
+        "MF497515.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.9182G>A"
+    },
+    {
+      "pos": 9276,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177178.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.9276G>A"
+    },
+    {
+      "pos": 9335,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661011.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.9335C>T"
+    },
+    {
+      "pos": 9494,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MF497514.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.9494A>G"
+    },
+    {
+      "pos": 9629,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177178.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.9629A>G"
+    },
+    {
+      "pos": 9899,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661000.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.9899T>C"
+    },
+    {
+      "pos": 9962,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MN150712.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.9962G>A"
+    },
+    {
+      "pos": 10084,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MH550161.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.10084T>C"
+    },
+    {
+      "pos": 10143,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661004.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.10143G>A"
+    },
+    {
+      "pos": 10235,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661009.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.10235T>C"
+    },
+    {
+      "pos": 10289,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 2,
+      "projects": {
+        "Carcinoma_SolidTumor": 1,
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MF177183.1",
+        "MN150712.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.10289A>G"
+    },
+    {
+      "pos": 10373,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177182.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.10373G>A"
+    },
+    {
+      "pos": 10563,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:9706"
+      ],
+      "clinsig": "Uncertain significance",
+      "condition": "Cancer_Somatic",
+      "title": "m.10563T>C"
+    },
+    {
+      "pos": 10578,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MF497493.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.10578A>G"
+    },
+    {
+      "pos": 10822,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177183.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.10822C>T"
+    },
+    {
+      "pos": 10876,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661006.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.10876A>G"
+    },
+    {
+      "pos": 10885,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661008.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.10885T>C"
+    },
+    {
+      "pos": 11362,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661011.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.11362A>G"
+    },
+    {
+      "pos": 11395,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177173.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.11395C>T"
+    },
+    {
+      "pos": 11403,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661005.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.11403G>A"
+    },
+    {
+      "pos": 11475,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661003.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.11475G>A"
+    },
+    {
+      "pos": 11566,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661008.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.11566A>G"
+    },
+    {
+      "pos": 11581,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661003.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.11581C>T"
+    },
+    {
+      "pos": 11893,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177181.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.11893A>G"
+    },
+    {
+      "pos": 11923,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MN150712.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.11923A>G"
+    },
+    {
+      "pos": 12084,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MH550163.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.12084C>T"
+    },
+    {
+      "pos": 12121,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MH550165.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.12121T>C"
+    },
+    {
+      "pos": 12338,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177180.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.12338T>C"
+    },
+    {
+      "pos": 12366,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 2,
+      "projects": {
+        "Carcinoma_SolidTumor": 1,
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MH550165.1",
+        "MF497519.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.12366A>G"
+    },
+    {
+      "pos": 12490,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661005.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.12490A>G"
+    },
+    {
+      "pos": 12738,
+      "ref": "T",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 2,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 2
+      },
+      "ids": [
+        "MF497522.1",
+        "MF497512.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.12738T>G"
+    },
+    {
+      "pos": 12771,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 2,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 2
+      },
+      "ids": [
+        "MF497522.1",
+        "MF497512.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.12771G>A"
+    },
+    {
+      "pos": 12797,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661011.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.12797T>C"
+    },
+    {
+      "pos": 12822,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661011.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.12822A>G"
+    },
+    {
+      "pos": 12930,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MF497514.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.12930A>G"
+    },
+    {
+      "pos": 13020,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661006.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.13020T>C"
+    },
+    {
+      "pos": 13036,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177177.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.13036C>T"
+    },
+    {
+      "pos": 13095,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 2,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 2
+      },
+      "ids": [
+        "MF497516.1",
+        "MF497515.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.13095T>C"
+    },
+    {
+      "pos": 13104,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661008.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.13104A>G"
+    },
+    {
+      "pos": 13362,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MF497521.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.13362C>T"
+    },
+    {
+      "pos": 13481,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MH550164.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.13481G>A"
+    },
+    {
+      "pos": 13547,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:918033"
+      ],
+      "clinsig": "not provided",
+      "condition": "Cancer_Somatic",
+      "title": "m.13547C>T"
+    },
+    {
+      "pos": 13572,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661006.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.13572T>C"
+    },
+    {
+      "pos": 13602,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MN150712.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.13602T>C"
+    },
+    {
+      "pos": 13734,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661006.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.13734T>C"
+    },
+    {
+      "pos": 14070,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661008.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.14070A>G"
+    },
+    {
+      "pos": 14266,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661009.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.14266C>T"
+    },
+    {
+      "pos": 14274,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661000.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.14274A>G"
+    },
+    {
+      "pos": 14372,
+      "ref": "C",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:218344"
+      ],
+      "clinsig": "Uncertain significance",
+      "condition": "Cancer_Somatic",
+      "title": "m.14372C>A"
+    },
+    {
+      "pos": 14539,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177178.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.14539A>G"
+    },
+    {
+      "pos": 14732,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143918"
+      ],
+      "clinsig": "Uncertain significance",
+      "condition": "Cancer_Somatic",
+      "title": "m.14732A>G"
+    },
+    {
+      "pos": 14743,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143864"
+      ],
+      "clinsig": "Uncertain significance",
+      "condition": "Cancer_Somatic",
+      "title": "m.14743A>G"
+    },
+    {
+      "pos": 14753,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143865"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.14753C>T"
+    },
+    {
+      "pos": 14766,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:140587"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.14766C>T"
+    },
+    {
+      "pos": 14783,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:140588"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.14783T>C"
+    },
+    {
+      "pos": 14784,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143866"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.14784T>C"
+    },
+    {
+      "pos": 14800,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143867"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.14800C>T"
+    },
+    {
+      "pos": 14891,
+      "ref": "C",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143868"
+      ],
+      "clinsig": "Uncertain significance",
+      "condition": "Cancer_Somatic",
+      "title": "m.14891C>G"
+    },
+    {
+      "pos": 14905,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143919"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.14905G>A"
+    },
+    {
+      "pos": 14935,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143920"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.14935T>C"
+    },
+    {
+      "pos": 14950,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143869"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.14950C>T"
+    },
+    {
+      "pos": 14968,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143870"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.14968T>C"
+    },
+    {
+      "pos": 14974,
+      "ref": "C",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143871"
+      ],
+      "clinsig": "Uncertain significance",
+      "condition": "Cancer_Somatic",
+      "title": "m.14974C>G"
+    },
+    {
+      "pos": 14985,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:9676"
+      ],
+      "clinsig": "Uncertain significance",
+      "condition": "Cancer_Somatic",
+      "title": "m.14985G>A"
+    },
+    {
+      "pos": 15001,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143872"
+      ],
+      "clinsig": "Likely benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15001T>C"
+    },
+    {
+      "pos": 15043,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:140589"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15043G>A"
+    },
+    {
+      "pos": 15049,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143873"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15049C>T"
+    },
+    {
+      "pos": 15058,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143874"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15058C>T"
+    },
+    {
+      "pos": 15061,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143921"
+      ],
+      "clinsig": "Likely benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15061A>G"
+    },
+    {
+      "pos": 15097,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177182.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.15097T>C"
+    },
+    {
+      "pos": 15098,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143875"
+      ],
+      "clinsig": "Likely benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15098A>G"
+    },
+    {
+      "pos": 15148,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143922"
+      ],
+      "clinsig": "Likely benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15148G>A"
+    },
+    {
+      "pos": 15214,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143876"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15214T>C"
+    },
+    {
+      "pos": 15226,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143877"
+      ],
+      "clinsig": "Likely benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15226A>G"
+    },
+    {
+      "pos": 15257,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 2,
+      "projects": {
+        "Carcinoma_SolidTumor": 1,
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MF177177.1",
+        "MN150712.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.15257G>A"
+    },
+    {
+      "pos": 15259,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143923"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15259C>T"
+    },
+    {
+      "pos": 15287,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:140590"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15287T>C"
+    },
+    {
+      "pos": 15289,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143878"
+      ],
+      "clinsig": "Likely benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15289T>C"
+    },
+    {
+      "pos": 15301,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:140591"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15301G>A"
+    },
+    {
+      "pos": 15314,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143879"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15314G>A"
+    },
+    {
+      "pos": 15323,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143880"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15323G>A"
+    },
+    {
+      "pos": 15326,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:140592"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15326A>G"
+    },
+    {
+      "pos": 15328,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143881"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15328A>G"
+    },
+    {
+      "pos": 15334,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143882"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15334C>T"
+    },
+    {
+      "pos": 15346,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143883"
+      ],
+      "clinsig": "Likely benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15346G>A"
+    },
+    {
+      "pos": 15349,
+      "ref": "C",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143884"
+      ],
+      "clinsig": "Uncertain significance",
+      "condition": "Cancer_Somatic",
+      "title": "m.15349C>A"
+    },
+    {
+      "pos": 15349,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143885"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15349C>T"
+    },
+    {
+      "pos": 15355,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143886"
+      ],
+      "clinsig": "Likely benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15355G>A"
+    },
+    {
+      "pos": 15363,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143887"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15363A>G"
+    },
+    {
+      "pos": 15385,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143888"
+      ],
+      "clinsig": "Likely benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15385C>T"
+    },
+    {
+      "pos": 15431,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143924"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15431G>A"
+    },
+    {
+      "pos": 15451,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177181.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.15451C>T"
+    },
+    {
+      "pos": 15452,
+      "ref": "C",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143925"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15452C>A"
+    },
+    {
+      "pos": 15453,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143889"
+      ],
+      "clinsig": "Uncertain significance",
+      "condition": "Cancer_Somatic",
+      "title": "m.15453T>C"
+    },
+    {
+      "pos": 15458,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143890"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15458T>C"
+    },
+    {
+      "pos": 15459,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143891"
+      ],
+      "clinsig": "Likely benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15459C>T"
+    },
+    {
+      "pos": 15470,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143892"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15470T>C"
+    },
+    {
+      "pos": 15485,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:2501808"
+      ],
+      "clinsig": "not provided",
+      "condition": "Cancer_Somatic",
+      "title": "m.15485C>T"
+    },
+    {
+      "pos": 15511,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143893"
+      ],
+      "clinsig": "Likely benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15511T>C"
+    },
+    {
+      "pos": 15553,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143894"
+      ],
+      "clinsig": "Likely benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15553G>A"
+    },
+    {
+      "pos": 15572,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:9677"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15572T>C"
+    },
+    {
+      "pos": 15607,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143926"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15607A>G"
+    },
+    {
+      "pos": 15637,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143895"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15637C>T"
+    },
+    {
+      "pos": 15649,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143896"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15649A>G"
+    },
+    {
+      "pos": 15661,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661006.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.15661C>T"
+    },
+    {
+      "pos": 15670,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143927"
+      ],
+      "clinsig": "Likely benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15670T>C"
+    },
+    {
+      "pos": 15682,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143897"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15682A>G"
+    },
+    {
+      "pos": 15758,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143898"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15758A>G"
+    },
+    {
+      "pos": 15763,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661008.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.15763A>G"
+    },
+    {
+      "pos": 15766,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MH550161.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.15766A>G"
+    },
+    {
+      "pos": 15784,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143899"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15784T>C"
+    },
+    {
+      "pos": 15823,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661010.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.15823C>T"
+    },
+    {
+      "pos": 15833,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MF497518.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.15833C>T"
+    },
+    {
+      "pos": 15884,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143900"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15884G>A"
+    },
+    {
+      "pos": 15890,
+      "ref": "C",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143901"
+      ],
+      "clinsig": "Uncertain significance",
+      "condition": "Cancer_Somatic",
+      "title": "m.15890C>A"
+    },
+    {
+      "pos": 15904,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 3,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 2,
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "EF661007.1",
+        "EF661005.1",
+        "MF177174.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.15904C>T"
+    },
+    {
+      "pos": 15907,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661006.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.15907A>G"
+    },
+    {
+      "pos": 15917,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:972986"
+      ],
+      "clinsig": "not provided",
+      "condition": "Cancer_Somatic",
+      "title": "m.15917C>T"
+    },
+    {
+      "pos": 15927,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143902"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15927G>A"
+    },
+    {
+      "pos": 15928,
+      "ref": "G",
+      "alt": "A",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143903"
+      ],
+      "clinsig": "Benign/Likely benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15928G>A"
+    },
+    {
+      "pos": 15932,
+      "ref": "T",
+      "alt": "G",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143904"
+      ],
+      "clinsig": "Uncertain significance",
+      "condition": "Cancer_Somatic",
+      "title": "m.15932T>G"
+    },
+    {
+      "pos": 15943,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "ClinVar_Neoplasm"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "ClinVar_Neoplasm": 1
+      },
+      "ids": [
+        "CV:143905"
+      ],
+      "clinsig": "Benign",
+      "condition": "Cancer_Somatic",
+      "title": "m.15943T>C"
+    },
+    {
+      "pos": 15946,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MN150712.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.15946C>T"
+    },
+    {
+      "pos": 15954,
+      "ref": "A",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661008.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.15954A>C"
+    },
+    {
+      "pos": 16023,
+      "ref": "G",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661000.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.16023G>T"
+    },
+    {
+      "pos": 16129,
+      "ref": "G",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661006.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.16129G>C"
+    },
+    {
+      "pos": 16166,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MF497518.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.16166A>G"
+    },
+    {
+      "pos": 16176,
+      "ref": "C",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1
+      },
+      "ids": [
+        "EF661011.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.16176C>G"
+    },
+    {
+      "pos": 16184,
+      "ref": "C",
+      "alt": "A",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MH550163.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.16184C>A"
+    },
+    {
+      "pos": 16193,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177177.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.16193C>T"
+    },
+    {
+      "pos": 16235,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MN150713.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.16235A>G"
+    },
+    {
+      "pos": 16239,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MH550165.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.16239C>T"
+    },
+    {
+      "pos": 16263,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177175.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.16263T>C"
+    },
+    {
+      "pos": 16265,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MH550163.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.16265A>G"
+    },
+    {
+      "pos": 16292,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Carcinoma_SolidTumor": 1
+      },
+      "ids": [
+        "MF177183.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.16292C>T"
+    },
+    {
+      "pos": 16296,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 2,
+      "projects": {
+        "Carcinoma_SolidTumor": 1,
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MF177183.1",
+        "MF497513.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.16296C>T"
+    },
+    {
+      "pos": 16299,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MF497521.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.16299A>G"
+    },
+    {
+      "pos": 16354,
+      "ref": "C",
+      "alt": "T",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 3,
+      "projects": {
+        "Oncocytoma_Thyroid_Renal": 1,
+        "Leukemia_Glioma_Cancer": 2
+      },
+      "ids": [
+        "EF661009.1",
+        "MF497516.1",
+        "MF497515.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.16354C>T"
+    },
+    {
+      "pos": 16356,
+      "ref": "T",
+      "alt": "C",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MF497520.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.16356T>C"
+    },
+    {
+      "pos": 16463,
+      "ref": "A",
+      "alt": "G",
+      "sources": [
+        "NCBI_Tumor_Genomes_Private"
+      ],
+      "n_occ": 1,
+      "projects": {
+        "Leukemia_Glioma_Cancer": 1
+      },
+      "ids": [
+        "MN150712.1"
+      ],
+      "clinsig": "",
+      "condition": "Cancer_Somatic",
+      "title": "m.16463A>G"
+    }
+  ]
+}
