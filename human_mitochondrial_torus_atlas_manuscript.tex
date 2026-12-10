@@ -1,0 +1,888 @@
+\documentclass[10pt, a4paper]{article}
+\usepackage[a4paper, margin=2.0cm]{geometry}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{array}
+\usepackage{caption}
+\usepackage{hyperref}
+
+\definecolor{accentblue}{RGB}{24, 68, 122}
+\definecolor{slategray}{RGB}{71, 85, 105}
+\definecolor{passgreen}{RGB}{21, 115, 71}
+\definecolor{warnamber}{RGB}{168, 98, 0}
+\definecolor{failred}{RGB}{176, 42, 55}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=accentblue,
+    citecolor=accentblue,
+    urlcolor=accentblue,
+    pdftitle={The Human Mitochondrial Torus Atlas (v1.7.2)},
+    pdfauthor={Victor Logvinovich and Jean-Claude Perez}
+}
+
+\captionsetup{font=small, labelfont=bf}
+\setlength{\tabcolsep}{4.2pt}
+\renewcommand{\arraystretch}{1.12}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\newtheorem{remark}{Remark}
+
+% Helper macro: cleanly scales wide tables to exact text width without margin overflow
+\newcommand{\fittable}[1]{\resizebox{\textwidth}{!}{#1}}
+
+% Helper macro: loads image from Overleaf figures/, repo results_human_mito_atlas/figures/, or root
+\newcommand{\atlasfigure}[3]{%
+\begin{figure}[htbp]
+\centering
+\IfFileExists{figures/#1}{%
+    \includegraphics[width=\textwidth]{figures/#1}%
+}{%
+    \IfFileExists{results_human_mito_atlas/figures/#1}{%
+        \includegraphics[width=\textwidth]{results_human_mito_atlas/figures/#1}%
+    }{%
+        \IfFileExists{../results_human_mito_atlas/figures/#1}{%
+            \includegraphics[width=\textwidth]{../results_human_mito_atlas/figures/#1}%
+        }{%
+            \IfFileExists{#1}{%
+                \includegraphics[width=\textwidth]{#1}%
+            }{%
+                \fbox{\parbox{0.94\textwidth}{\centering\vspace{1.0cm}\small\texttt{Upload figure file: #1}\vspace{1.0cm}}}%
+            }%
+        }%
+    }%
+}
+\caption{#2}
+\label{#3}
+\end{figure}
+}
+
+\title{\textbf{\Large The Human Mitochondrial Torus Atlas:}\\[0.25em]
+\textbf{\large Zero-Parameter Algebraic, Evolutionary, Clinical, Onco-Viral,}\\
+\textbf{\large Pharmacological, and Central Dogma Audit of the 25th Human Chromosome (\texttt{chrM})}}
+
+\author{%
+\textbf{Victor Logvinovich}$^{1}$ and \textbf{Jean-Claude Perez}$^{2}$\\[0.7em]
+\small $^{1}$Master of Physical and Mathematical Sciences, Researcher in Pedagogical Sciences (Mathematics),\\
+\small Kobrin, Belarus. \texttt{lomakez@icloud.com}, ORCID: \href{https://orcid.org/0009-0007-2040-6955}{0009-0007-2040-6955}\\[0.4em]
+\small $^{2}$PhD in Mathematics and Computer Science, Retired IBM AI European Research Centre, Montpellier;\\
+\small Luc Montagnier Foundation. \texttt{jeanclaudeperez2@gmail.com}, ORCID: \href{https://orcid.org/0000-0001-6446-2042}{0000-0001-6446-2042}%
+}
+
+\date{\small December 10, 2026 (Preprint v1.7.2)}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+The human mitochondrial genome (\texttt{chrM}, \texttt{NC\_012920.1}, $L = 16,569\;\mathrm{bp}$) operates in a physical, informational, and biochemical regime fundamentally distinct from the 24 linear nuclear chromosomes: it is a circular, histone-free, asynchronously replicated ring decoded by the vertebrate mitochondrial genetic code (Translation Table~2). Standard genomic pipelines routinely apply nuclear heuristics---assuming Chargaff's second parity rule (PR2), linear chromatin, Table~1 translation, and alignment-dependent seed matching---producing systematic blind spots in clinical variant interpretation, base-editing safety, and viral--mitochondrial pathology. Here we present the \textbf{Human Mitochondrial Torus Atlas (v1.7.2)}, a fully deterministic, zero-random-number-generator (Zero-RNG), zero-NMF, zero-free-parameter ($p = 0$) computational framework verified by $142/142$ mandatory algebraic and algorithmic startup self-tests ($69.82\;\mathrm{s}$ total runtime; cryptographic SHA-256 receipt sealed across all outputs). Across 14 integrated audit tracks (H0--H13) governed by an explicit anti-overclaim, zero-numerology, and Benjamini--Hochberg FDR firewall, we unify:
+(i)~circular Klein four-group ($V_4$) spectral invariants of \texttt{chrM} versus nuclear T2T-CHM13v2.0 ($2.67\times$ higher CpG O/E, shattered PR2 at $53.8\%$ raw / $76.7\%$ unbiased vs.\ $99.95\%$, and absent $10.3\;\mathrm{nt}$ nucleosome wrap, $\mathrm{SNR}=1.48$);
+(ii)~an alignment-free global human haplogroup atlas ($n = 73$ deduplicated complete genomes, L0$\to$Z, $547$ neutral SNPs; Africa vs.\ West Eurasia $r_{\mathrm{rb}}=+0.768$, $q_{\mathrm{BH}}=1.45\times 10^{-4}$; M-vs-N macro-branch CpG firewall $r_{\mathrm{rb}}=-0.981$, $p=2.02\times 10^{-12}$), a $430,000$-year paleo-hominin chronology ($n = 17$ rings; TV-shielded hominin clock $\rho_S = +0.670$, $p = 0.0171$), and $23$ nuclear mitochondrial fossils (NUMTs; $|\mathrm{GC\text{-}skew}|$ relaxation in $23/23$, $p = 2.38\times 10^{-7}$; nuclear fossilization clock $\rho_S = -0.954$, $p = 2.05\times 10^{-12}$);
+(iii)~a three-way clinical audit (ClinVar Pathogenic $n=32$, Pathogenic+LP $n=118$, Benign $n=1,001$, H2 Neutral $n=547$) unmasking severe ClinVar Benign missense ascertainment ($85.1\%$ vs.\ $29.9\%$ neutral), confirming zero ROS $\mathrm{G>T}$ NNLS attribution, and mapping $\pm 5\;\mathrm{bp}$ Table~2 TALED/DdCBE base-editing safety;
+(iv)~a dual-layer mito-nuclear anti-cancer shield audit ($228$ live somatic mtDNA SNVs plus $1,659$ paired NCI GDC somatic SNVs across $18$ nuclear mitochondrial/antiviral gatekeepers, peaking at $7.22\%$ premature stops in MOMP apoptosis and $8.60\%$ in \texttt{CGAS});
+(v)~a strictly parameter-free Toric Pathogenicity Index ($\mathrm{TPI}_{p0}$) achieving non-circular out-of-sample ROC-AUC $0.819$ on blind Likely Pathogenic vs.\ Likely Benign holdout ($p=1.03\times 10^{-21}$) and $0.821$ on FDA-recognized ClinGen VCEP expert-curated variants ($p=4.10\times 10^{-6}$; $0.974$--$0.976$ against neutral haplogroups where $c_{\mathrm{pop}}$ contributes $1.000$), triaging $1,234$ disjoint ClinVar VUS and uncovering an $81.0\%$ ($17/21$) dual-branch Table~1 vs.\ Table~2 hidden stop-codon trap;
+(vi)~the BLAST-blind horizon ($0.36\%$ 11-mer survival vs.\ $77.4\%$ chiral $\cos(W_{--})$ retention at $40\%$ divergence), non-canonical MDPs (whose internal Table~2 \texttt{AGA}/\texttt{AGG} stops require cytosolic Table~1 translation), and a $1.5$-Gyr endosymbiont bridge;
+(vii)~exact $37/37$ strand bipartition ($p = 8.04\times 10^{-9}$), $22$-tRNA anticodon position-2 hydropathy inversion ($p = 0.0094$), double-stranded $R$-duality annihilation generalizing Perez (2017)'s circular concatenation from mononucleotides to $\mathbb{R}^{64\times 64}$, and a strict modular-wrap control firewall isolating the true disease signal strictly to directional $\Delta\chi_{\mathrm{KM}}$; and
+(viii)~wet-lab human RNA-seq validation (\texttt{GSE147507}, $n = 78$ samples, $21,797$ genes, pooled and within-series residualized) demonstrating coordinated viral OXPHOS shutdown ($22/23$ subunits down in SARS-CoV-2, $p = 5.72\times 10^{-6}$), mito-to-nucleus DNA fueling coupling (\texttt{DHODH} $\rho_S=+0.676$, \texttt{OGG1} $+0.627$, \texttt{TET2} $-0.827$), in-vivo COVID-19 lung \texttt{UCP2} inversion ($+3.36\;\log_2\mathrm{FC}$ vs.\ $-2.15$ at $37^\circ\mathrm{C}$), antipyretic Henderson--Hasselbalch matrix trapping ($10.0\times$ acidic NSAIDs vs.\ $1.04\times$ paracetamol) paired with viral GSH/Reye detox collapse and a direct Ruxolitinib JAK1/2 trial proving OXPHOS shutdown operates upstream of IFN signaling, and central dogma causal closure from $7.0\times$ $\mathrm{G}_{3+}$ hole-sink asymmetry ($p = 1.66\times 10^{-64}$) and $16.6\times$ \texttt{ND6} taurine \texttt{UUG} enrichment ($p = 4.98\times 10^{-7}$) to selective SARS-CoV-2 mitoribosome suppression (within-series $\rho_S^{\mathrm{ws}} = +0.916$, $q_{\mathrm{BH}} = 6.4\times 10^{-31}$; Calu-3 $\Delta = -0.30\;\log_2\mathrm{FC}$ vs.\ cytosolic ribosomes, $p = 3.83\times 10^{-6}$).
+\end{abstract}
+
+\noindent\textbf{Keywords:} human mitochondrial genome (\texttt{chrM}); Klein four-group ($V_4$); Translation Table~2; alignment-free phylogenomics; NUMTs; TALED/DdCBE base editing; zero-parameter pathogenicity index ($\mathrm{TPI}_{p0}$); NCI GDC onco-mitochondrial shield; viral OXPHOS shutdown (\texttt{GSE147507}); antipyretic protonophore trapping; mitoribosome selectivity.
+
+\vspace{0.35em}
+\noindent\textbf{Code \& Data Availability:} \url{https://github.com/Dr-Logvinovich/mito-torus-atlas}
+
+\vspace{0.6em}
+\noindent\fbox{\parbox{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}{\small
+\textbf{Significance Statement.}
+Although the $16.6\;\mathrm{kb}$ human mitochondrial ring (\texttt{chrM}) encodes only 37 genes, its circular topology, asynchronous strand-displacement replication, non-histone TFAM packaging, and vertebrate mitochondrial Translation Table~2 violate nearly every assumption embedded in nuclear genomics tools. By replacing black-box machine learning, NMF, and stochastic heuristics with a single zero-RNG, zero-free-parameter Klein $V_4$ and biophysical engine audited across 142 algebraic self-tests, live NCBI/ClinVar/ClinGen/NCI-GDC cohorts, and 78 wet-lab human RNA-seq samples, we show that one unified physical-chemical geometry connects 430,000 years of hominin evolution, nuclear NUMT fossilization, $81\%$ nuclear-blind truncating VUS in ClinVar, $\pm 5\;\mathrm{bp}$ mitochondrial base-editing safety, viral metabolic collapse, antipyretic mitochondrial toxicity, and selective mitoribosome shutdown in COVID-19. Equally importantly, automated adversarial firewalls explicitly separate genuine biological laws from ascertainment, lineage, tissue-composition, and geometric artifacts.}}
+
+\vspace{0.6em}
+\tableofcontents
+\vspace{0.5em}
+\hrule
+\vspace{0.8em}
+
+% ============================================================================
+% SECTION 1: INTRODUCTION & MATHEMATICAL ARCHITECTURE (TRACK H0)
+% ============================================================================
+\section{Introduction and Mathematical Architecture (Track H0)}
+\label{sec:intro}
+
+The human nuclear genome comprises 22 autosomes and two sex chromosomes (X and Y) spanning $3.12\;\mathrm{Gb}$ in the complete T2T-CHM13v2.0 assembly~\cite{Nurk2022}. Yet cellular bioenergetics, intrinsic apoptosis, innate antiviral sensing, and \textit{de novo} nucleotide biosynthesis depend critically on a 25th chromosome: the circular mitochondrial genome (\texttt{chrM}, revised Cambridge Reference Sequence \texttt{NC\_012920.1}, $L = 16,569\;\mathrm{bp}$)~\cite{Anderson1981,Andrews1999,Wallace1999}. Unlike nuclear euchromatin, \texttt{chrM} is compacted into nucleoids by the high-mobility-group protein TFAM rather than histone octamers, lacks canonical nuclear DNMT1-mediated CpG methylation and its associated 5-methylcytosine deamination signature (SBS1), replicates asynchronously via a strand-displacement mechanism that leaves the parental heavy (H) strand single-stranded for extended intervals~\cite{Tanaka1994}, and is translated by a dedicated 22-tRNA apparatus obeying Vertebrate Mitochondrial Translation Table~2~\cite{Ojala1981}.
+
+Despite these fundamental biophysical separations, clinical variant annotators, somatic cancer callers, and comparative genomics pipelines routinely apply nuclear heuristics to \texttt{chrM}. Four systematic failure modes follow: (1)~nuclear Translation Table~1 annotators misclassify mitochondrial \texttt{AGA}/\texttt{AGG} stop codons as arginine and \texttt{TGA$\to$TAA} tryptophan-to-stop truncations as synonymous stop-retained calls; (2)~alignment-dependent seed heuristics (e.g., BLAST 11-mer matching) suffer exponential signal collapse at deep divergence; (3)~supervised pathogenicity classifiers trained on ClinVar inherit severe clinical laboratory ascertainment biases; and (4)~transcriptomic and pharmacological analyses frequently overlook how viral OXPHOS suppression co-collapses mitochondrial detoxification and nucleotide-supply circuits. Moreover, earlier exploratory circular studies of \texttt{chrM}~\cite{Perez2017} noted striking $(\mathrm{A}+\mathrm{C})$ vs.\ $(\mathrm{T}+\mathrm{G})$ asymmetries, double-stranded parity restoration, guanine hole transport~\cite{Ratner1999}, somatic mtDNA-to-nucleus transfer in tumors~\cite{Ju2015}, and unintended editing risks~\cite{Fogleman2016,Mok2020,Cho2022}, but mixed these physical questions with uncontrolled Fibonacci/Lucas window counts. A rigorous, zero-numerology, control-firewalled synthesis across all scales of human mitochondrial biology is therefore needed.
+
+\subsection{Architectural Invariants: Zero-RNG, Zero-NMF, and Zero Free Parameters (\texorpdfstring{$p = 0$}{p = 0})}
+To eliminate stochasticity, overfitting, and \textit{post hoc} tuning, the \textbf{Human Mitochondrial Torus Atlas} (\texttt{human\_mito\_atlas\_v172.py}) enforces four machine-verified mathematical invariants:
+\begin{enumerate}
+    \item \textbf{Static AST Zero-RNG Firewall:} Prior to ingesting any biological data, an abstract-syntax-tree (AST) verifier scans the entire script and certifies zero imports or invocations of pseudorandom number generators (\texttt{random}, \texttt{secrets}, \texttt{numpy.random}). Every hypothesis test is exact and deterministic: exact dynamic-programming Mann--Whitney $U$ (with rank-biserial effect size $r_{\mathrm{rb}} = 2U/(n_1 n_2) - 1$), exact two-sided binomial, exact two-sided Fisher $2\times 2$, and exact incomplete-beta Spearman rank correlation, controlled across multi-test families via Benjamini--Hochberg FDR ($q_{\mathrm{BH}}$)~\cite{Benjamini1995}.
+    \item \textbf{Zero-NMF Global NNLS Attribution:} Mutational spectra are projected onto five fixed first-principles circular degree-6 mutagenesis basis operators ($\mathrm{C\to T}$, $\mathrm{G\to A}$, $\mathrm{A\to G}$, $\mathrm{T\to C}$, and oxidative ROS $\mathrm{G\to T}$) via exact exhaustive active-set non-negative least squares (NNLS), eliminating NMF initialization non-identifiability.
+    \item \textbf{Zero-Parameter ($p = 0$) Clinical and Biophysical Scoring:} Clinical pathogenicity ($\mathrm{TPI}_{p0}$), nearest-neighbor DNA melting ($T_m$), Arrhenius deamination kinetics, and Henderson--Hasselbalch/Nernst inner-membrane drug trapping contain zero dataset-fitted weights and zero arbitrary constants.
+    \item \textbf{Mandatory 142/142 Startup Self-Test Gate (Track H0):} Before biological execution, Track~H0 verifies 142 exact algebraic, combinatorial, thermodynamic, and statistical identities. All $142/142$ tests pass, sealing a cryptographic SHA-256 receipt across the engine, JSON output, Markdown report, and all 14 companion 300-DPI figures (Section~\ref{sec:data}).
+\end{enumerate}
+
+\subsection{Klein Four-Group (\texorpdfstring{$V_4$}{V4}) Circular Algebra and Exact Track H0 Gate}
+Identifying the DNA alphabet $\mathcal{B}=\{\mathrm{A},\mathrm{C},\mathrm{G},\mathrm{T}\}$ with the Klein four-group $V_4 \cong \mathbb{Z}_2 \times \mathbb{Z}_2$ decomposes every base orthogonally into three chemical binary characters: hydrogen-bond strength ($\mathrm{SW}$), purine--pyrimidine steric class ($\mathrm{RY}$), and keto--amino proton-donor polarity ($\mathrm{KM}$)~\cite{JimenezMontano1996,Sanchez2005,Logvinovich2026a}:
+\begin{equation}
+\chi_{\mathrm{SW}}(b) = \begin{cases} +1 & b \in \{\mathrm{G},\mathrm{C}\} \\ -1 & b \in \{\mathrm{A},\mathrm{T}\} \end{cases}, \qquad
+\chi_{\mathrm{RY}}(b) = \begin{cases} +1 & b \in \{\mathrm{A},\mathrm{G}\} \\ -1 & b \in \{\mathrm{C},\mathrm{T}\} \end{cases}, \qquad
+\chi_{\mathrm{KM}}(b) = \chi_{\mathrm{SW}}(b)\chi_{\mathrm{RY}}(b) = \begin{cases} +1 & b \in \{\mathrm{G},\mathrm{T}\} \\ -1 & b \in \{\mathrm{A},\mathrm{C}\} \end{cases}.
+\label{eq:v4}
+\end{equation}
+For any circular sequence $S \in \mathcal{B}^{\mathbb{Z}/L\mathbb{Z}}$, the global keto--amino polarity is $\chi_{\mathrm{KM}}(S) = \frac{1}{L}\sum_{i=1}^L \chi_{\mathrm{KM}}(S_i) = 1 - 2 f_{\mathrm{A+C}}$. For a single-nucleotide substitution $b_{\mathrm{ref}}\to b_{\mathrm{alt}}$ on a feature of transcriptional strand $s\in\{+1,-1\}$, the strand-oriented $V_4$ shift vector is
+\begin{equation}
+\Delta\mathbf{v}_{\mathrm{ori}} = \bigl(\Delta\chi_{\mathrm{SW}},\; \Delta\chi_{\mathrm{RY}},\; \Delta\chi_{\mathrm{KM}}\bigr) = \frac{s}{2}\bigl(\chi(b_{\mathrm{alt}}) - \chi(b_{\mathrm{ref}})\bigr) \in \{-1, 0, +1\}^3.
+\label{eq:dv4}
+\end{equation}
+Notice that the kernel $\ker(\Delta\chi_{\mathrm{KM}}) = \{\mathrm{A}\leftrightarrow\mathrm{C},\; \mathrm{T}\leftrightarrow\mathrm{G}\}$ consists precisely of the four transversions that conserve the $(\mathrm{A}+\mathrm{C})$ vs.\ $(\mathrm{T}+\mathrm{G})$ partition---providing the exact group-theoretic origin of the neutral-transversion invariance empirically noted on \texttt{chrM} in~\cite{Perez2017}.
+
+Tabulating adjacent triplet pairs $(u,v) \in \{0,\dots,63\}^2$ at circular lag $d$ (default $d=3$) produces the $64\times 64$ empirical matrix $M = B/N$. The commuting involutions $T(M)_{uv}=M_{vu}$ (reversal), $S(M)_{uv}=M_{\bar{u}\bar{v}}$ (strand complement), and $R=TS$ ($R(M)_{uv}=M_{\bar{v}\bar{u}}$, reverse complement) decompose $\mathbb{R}^{64\times 64}$ orthogonally into four $V_4$ eigenspaces:
+\begin{equation}
+M = W_{++} \oplus W_{+-} \oplus W_{-+} \oplus W_{--}, \qquad
+W_{-\pm} = \frac{1}{4}\bigl(M - T(M) \pm R(M) \mp S(M)\bigr),
+\label{eq:klein_mat}
+\end{equation}
+where $W_{-+}$ ($\dim=1,024$) captures directional, Chargaff PR2-compliant syntax and $W_{--}$ captures PR2-violating chiral asymmetry. Exact U-statistic diagonal and palindromic self-energy subtraction yields finite-sample unbiased energies $\widehat{\|W_{-\pm}\|}_F^2$, unbiased PR2 share $\mathrm{PR2\text{-}ok}_{\mathrm{unb}}$, and via the 2-base boundary-envelope projector $\Pi_{\mathrm{env}}$ ($\dim = 496 + 3,600 = 4,096$), the unbiased non-envelope share $\mathrm{3600D}$ and Markov-2 residual tensor $W_{\perp M2} = W_{-+} - W_{M2,-+}$~\cite{Logvinovich2026b}.
+
+\begin{theorem}[Track H0 Exact Algebraic Gate on Translation Table~2 and $\mathbb{R}^{64\times 64}$]
+\label{thm:h0}
+Verified deterministically to machine precision across all 142 startup checks before biological execution:
+\begin{enumerate}
+    \item \textbf{Table~2 Even-Fiber Parity and Duplex Channels:} Every amino-acid and stop fiber of Vertebrate Mitochondrial Table~2 has even cardinality (histogram $\{2:12,\; 4:7,\; 6:2\}$), yielding $60$ sense codons and $F_{\mathrm{duplex}}=60$ distinct sense--antisense duplex channels, with exact rational commutator invariants $S_2 = 181/24$, $\mathrm{comm}_{F^2} = 323/12$, $\mathrm{HS}^2 = 221,255/288$, and $G^2$ degrees of freedom $361 + 760 + 2183 + 177 = 3481$ (versus nuclear Table~1 $S_2 = 569/72$, $\mathrm{comm}_{F^2} = 943/36$).
+    \item \textbf{Breakage of the Nuclear Stop-Gain/Loss Ratchet:} In nuclear Table~1, $\mathrm{T>C/A>G}$ has strictly zero stop-gains and $\mathrm{C>T/G>A}$ has zero stop-losses; in mitochondrial Table~2, reassigning \texttt{AGA}/\texttt{AGG} to stop and \texttt{TGA} to Trp eliminates both zero-stop channels completely.
+    \item \textbf{Orthogonality, Circular Equivariance, and Self-Bias Traces:} The $12\times 3$ substitution-step matrix satisfies $M_{12}^\top M_{12} = 8 I_3$ ($<10^{-14}$); circular counting satisfies $B(R(S)) = R(B(S))$ with exact $0.0$ error, $W_{-+}$ invariance and $W_{--}/W_{+-}$ sign-flip ($<10^{-15}$), and exact $W_{--} = W_{+-} = 0$ annihilation on duplex concatenation $S \Vert R(S)$ ($<10^{-15}$); the unbiased $W_{-+}$ self-bias traces split identically as $130 + 894 = 1,024$ ($<10^{-11}$); and delayed-pruning LRV-PELT~$L^2$ matches exact $O(n^2)$ dynamic programming across 15 trials with max error $0.00\times 10^0$.
+\end{enumerate}
+\end{theorem}
+
+% ============================================================================
+% SECTION 2: TRACK H1
+% ============================================================================
+\section{The 25th Human Chromosome: Ring Topology vs.\ Nuclear T2T-24 (Track H1)}
+\label{sec:h1}
+
+Auditing human rCRS (\texttt{NC\_012920.1}, $16,569\;\mathrm{bp}$, $38$ features: $13$ OXPHOS CDS, $22$ tRNAs, $2$ rRNAs, D-loop) against the 24 nuclear chromosomes of T2T-CHM13v2.0 ($3.12\;\mathrm{Gb}$) establishes six orthogonal physical regime separations (Table~\ref{tab:h1}, Figure~\ref{fig:H1}).
+
+\begin{table}[htbp]
+\centering
+\caption{Track H1: Physical, Compositional, and Spectral Invariants of Human \texttt{chrM} (\texttt{NC\_012920.1}) vs.\ Nuclear T2T-CHM13v2.0 (24 Chromosomes).}
+\label{tab:h1}
+\footnotesize
+\begin{tabularx}{\textwidth}{l r r X}
+\toprule
+\textbf{Invariant} & \textbf{Human \texttt{chrM}} & \textbf{Nuclear T2T-24} & \textbf{Physical Regime Separation} \\
+\midrule
+GC Content (\%) & $44.36\%$ & $40.9\%$ & Higher GC in compact coding ring \\
+CpG O/E & $0.641$ & $0.240$ & $2.67\times$ higher CpG (no nuclear DNMT1 SBS1 decay) \\
+PR2-ok (raw / unbiased) & $53.8\%$ / $76.7\%$ & $99.95\%$ & Asynchronous H/L replication shatters PR2 \\
+3600-D Non-Envelope Share & $14.2\%$ & $33.4\%$ & Dense 3-bp coding syntax ($I_{\mathrm{nonbr}}^{\mathrm{MM}}=0.0356$) \\
+CpG-Free Arrow Share & $83.4\%$ & $54.0\%$ & Strong directional strand-asymmetric syntax \\
+WW 10-bp Nucleosome SNR & $1.48$ ($9.7\;\mathrm{nt}$) & High ($10.3\;\mathrm{nt}$, $175^\circ$) & TFAM nucleoids lack histone 10.3-bp wrap ($68.8^\circ$ phase) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Three structural phenomena define the \texttt{chrM} baseline:
+\begin{itemize}
+    \item \textbf{Absence of Nuclear CpG Depletion:} Without nuclear DNMT1 5-methylcytosine deamination, \texttt{chrM} maintains a $2.67\times$ higher CpG O/E ($0.641$) than nuclear euchromatin ($0.240$).
+    \item \textbf{Shattered PR2 and Blind LRV-PELT Ring Segmentation:} Asynchronous replication induces strong L-strand bias ($\chi_{\mathrm{KM}} = -0.2440$, $\mathrm{GC\text{-}skew} = -0.4098$, $\mathrm{AT\text{-}skew} = +0.1117$), depressing raw PR2 parity to $53.8\%$ (unbiased $76.7\%$). Contiguous $100\;\mathrm{bp}$ Schwarz-BIC long-run-variance PELT segmentation~\cite{Killick2012} across all $165$ sectors detects $K = 2$ regimes in $\mathrm{GC\text{-}skew}$ ($R^2 = 0.170$, changepoint at $3,315\;\mathrm{bp}$, directly at the $12\mathrm{S}/16\mathrm{S}$ rRNA--\texttt{ND1} boundary; segment means $-0.231$ vs.\ $-0.457$) and $K = 2$ in $\chi_{\mathrm{KM}}$ ($R^2 = 0.078$, changepoint at $10,746\;\mathrm{bp}$; means $-0.217$ vs.\ $-0.293$), while $\mathrm{GC}\%$ remains unimodal ($K = 1$).
+    \item \textbf{Histone-Free TFAM Nucleoid FFT Falsification and 3-bp Multi-Lag Harmonic Extinction:} Circular WW/SS dinucleotide autocorrelation exhibits a sharp $3\;\mathrm{bp}$ coding beat ($+0.0103$) but no nucleosomal $10.3\;\mathrm{nt}$ antiphase peak ($\mathrm{WW\;SNR} = 1.48$ at $9.7\;\mathrm{nt}$; WW--SS phase difference $68.8^\circ$ vs.\ nuclear $175^\circ$), confirming TFAM compaction rather than nucleosomal wrapping. Multi-lag circular scanning ($d \in \{1,\dots,16,30,90,147,171\}$) reveals strong unbiased $W_{-+}$ syntax at non-multiple-of-3 lags ($d=1$--$5,7,8,10,11,13,14,16$; $z_{\mathrm{iid}}(W_{-+}) \ge 3.99$, peaking at $998.4$ for $d=1$), whereas every multiple of $3$ beyond $d=3$ ($d=6,9,12,15,30,90,147,171$) collapses to the i.i.d.\ noise floor ($z_{\mathrm{iid}}(W_{-+}) < 0$ and $|z_{\mathrm{iid}}(W_{--})| < 2$ or negative, all flagged below the reliability threshold), reflecting tight 3-bp coding periodicity across the ring.
+\end{itemize}
+
+\atlasfigure{fig_H1_chrM_25th_chromosome_ring.png}{Track H1 --- The 25th Human Chromosome (\texttt{chrM}, \texttt{NC\_012920.1}). \textbf{A:} Circular ring polarity ($\chi_{\mathrm{KM}}$ and $\mathrm{GC\text{-}skew}$) across $165$ contiguous $100\;\mathrm{bp}$ sectors highlighting the D-loop and antipodal \texttt{ND6} (H-strand, $-$). \textbf{B:} Blind $100\;\mathrm{bp}$ BIC LRV-PELT segmentation of $\mathrm{GC\text{-}skew}$ ($K = 2$, $R^2 = 0.170$, changepoint at $3,315\;\mathrm{bp}$). \textbf{C:} Circular WW/SS dinucleotide ACF confirming the $3\;\mathrm{bp}$ coding beat ($+0.0103$) and absence of $10.3\;\mathrm{nt}$ nuclear histone wrapping ($\mathrm{SNR} = 1.48$).}{fig:H1}
+
+% ============================================================================
+% SECTION 3: EVOLUTIONARY SCALES (TRACKS H2-H4)
+% ============================================================================
+\section{Evolutionary Scales: Global Haplogroups, 430-kyr Paleo-mtDNA, and Nuclear NUMTs (Tracks H2--H4)}
+\label{sec:evo}
+
+\subsection{Track H2: Alignment-Free Global Human Haplogroup Atlas (\texorpdfstring{L0 $\to$ Z}{L0 to Z})}
+We harvested and SHA-256-deduplicated complete human mtDNA rings from NCBI GenBank across all 21 major macro-haplogroups ($82$ valid accessions fetched; $9$ exact sequence duplicates removed), yielding $n = 73$ unique complete genomes ($15$ Africa Root, $31$ Eurasia West, $10$ Asia Pacific, $17$ Arctic Americas---where macro-haplogroup \texttt{R} splits phylogenetically into two West Eurasian/Arabian \texttt{R0a} genomes and one Asia-Pacific \texttt{R9} genome; deep branches: $15$ L-Africa, $15$ M-Branch, $43$ N-Branch) and $547$ unique unbiased neutral SNPs extracted via deterministic 15-mer anchor chains (Table~\ref{tab:h2}, Figure~\ref{fig:H2}).
+
+\begin{table}[htbp]
+\centering
+\caption{Track H2: Alignment-Free Global Human Haplogroup Centroids ($n = 73$ Unique Genomes, L0$\to$Z) and Anti-Overclaim Regional vs.\ Deep-Lineage Contrasts.}
+\label{tab:h2}
+\fittable{%
+\footnotesize
+\begin{tabular}{l l r r r r r}
+\toprule
+\textbf{Macro / Contrast} & \textbf{Supergroup / Metric} & \textbf{$n$} & \textbf{Med SNPs} & \textbf{BM2 Dist / $r_{\mathrm{rb}}$} & \textbf{Med CpG O/E} & \textbf{Exact $p$ ($q_{\mathrm{BH}}$)} \\
+\midrule
+\textbf{L0} (Root) & Africa Root & $4$ & $90.5$ & $27,950.9\;\mathrm{ppm}$ & $0.641$ & --- \\
+\textbf{L1} / \textbf{L2} / \textbf{L3} & Africa Root & $3$/$4$/$4$ & $78.0$/$57.5$/$32.5$ & $23,123$/$18,177$/$10,723$ & $0.642$--$0.644$ & --- \\
+\textbf{H} / \textbf{HV} & Eurasia West & $2$/$4$ & $13.0$/$13.0$ & $4,359.2$/$4,555.1\;\mathrm{ppm}$ & $0.641$--$0.642$ & --- \\
+\textbf{M} / \textbf{C} / \textbf{D} / \textbf{G} / \textbf{Z} & M-Branch OOA & $15$ & $35.5$--$40.0$ & $11,679$--$14,790\;\mathrm{ppm}$ & $0.636$--$0.638$ & --- \\
+\midrule
+Africa vs.\ Eurasia West & \texttt{dist\_BM2\_rCRS} & $15$ vs.\ $31$ & $64$ vs.\ $29$ & $r_{\mathrm{rb}}=+0.768$ & --- & $6.88\times 10^{-6}$ ($1.45\times 10^{-4}$) \\
+DeepBranch M vs.\ N & \texttt{CpG\_OE} & $15$ vs.\ $43$ & $40$ vs.\ $31$ & $r_{\mathrm{rb}}=-0.981$ & $0.637$ vs.\ $0.642$ & $2.02\times 10^{-12}$ ($9.68\times 10^{-11}$) \\
+Arctic M (CDGZ) vs.\ N (A) & \texttt{CpG\_OE} & $13$ vs.\ $4$ & $40$ vs.\ $35$ & $r_{\mathrm{rb}}=-1.000$ & $0.637$ vs.\ $0.643$ & $8.40\times 10^{-4}$ ($3.10\times 10^{-3}$) \\
+Arctic vs.\ Eurasia West & \texttt{PR2\_ok\_raw\_pct} & $17$ vs.\ $31$ & $39$ vs.\ $29$ & $r_{\mathrm{rb}}=-0.674$ & --- & $6.00\times 10^{-5}$ ($5.59\times 10^{-4}$) \\
+Arctic N (A) vs.\ Eurasia N & \texttt{chi\_KM} & $4$ vs.\ $31$ & $35$ vs.\ $29$ & $r_{\mathrm{rb}}=+0.984$ & --- & $7.64\times 10^{-5}$ ($5.59\times 10^{-4}$) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Alignment-free Beyond-M2 toric distance from rCRS recovers the Out-of-Africa gradient without multiple sequence alignment: Africa Root vs.\ Eurasia West yields $r_{\mathrm{rb}} = +0.768$ ($p = 6.88\times 10^{-6}$, $q_{\mathrm{BH}} = 1.45\times 10^{-4}$; anchor SNPs $r_{\mathrm{rb}}=+0.802$, $p=1.21\times 10^{-5}$), falling monotonically from L0 ($27,951\;\mathrm{ppm}$) to H ($4,359\;\mathrm{ppm}$). Crucially, our deep-lineage phylogenetic firewall catches a classic climatic overclaim: the apparent CpG O/E drop in Arctic Americas vs.\ Eurasia West ($r_{\mathrm{rb}}=-0.613$, $p=3.13\times 10^{-4}$) is completely explained by deep Out-of-Africa macro-branch ancestry, as M-branch ($n=15$) vs.\ N-branch ($n=43$) separates nearly disjointly ($0.637$ vs.\ $0.642$, $r_{\mathrm{rb}}=-0.981$, $p=2.02\times 10^{-12}$), and within Arctic Americas itself M-lineages (C/D/G/Z) separate $100\%$ from N-lineage A ($r_{\mathrm{rb}}=-1.000$, $p=8.40\times 10^{-4}$). By contrast, a branch-controlled rank shift in $\chi_{\mathrm{KM}}$ persists within N-branch lineages (Arctic A vs.\ West Eurasia N, $r_{\mathrm{rb}}=+0.984$, $q_{\mathrm{BH}}=5.59\times 10^{-4}$), although its absolute magnitude is tiny ($\Delta\chi_{\mathrm{KM}} \approx +0.0009$: $-0.2426$ vs.\ $-0.2435$, reflecting $\sim 7$--$8$ bases across $16.6\;\mathrm{kb}$ in $n=4$ Peruvian \texttt{A2} rings) and therefore warrants replication in broader circumpolar cohorts before claiming thermal adaptation.
+
+\atlasfigure{fig_H2_global_haplogroup_atlas.png}{Track H2 --- Global Human Mitochondrial Haplogroup Torus Atlas ($n = 73$ unique complete genomes, L0$\to$Z). \textbf{A:} Alignment-free Beyond-M2 toric distance vs.\ exact 15-mer anchor SNPs across all 21 macro-haplogroup centroids. \textbf{B:} Supergroup toric distance distributions separating Africa Root from Out-of-Africa lineages.}{fig:H2}
+
+\subsection{Track H3: 430,000-Year Paleo-mtDNA Chronology and TV-Shielded Firewall}
+Extending alignment-free toric distances across $17$ complete paleo-hominin and great ape mtDNA rings---modern rCRS, $4$ ancient \textit{Homo sapiens} ($5.3\mathrm{k}$--$40\mathrm{k}$~BP: \"Otzi, Loschbour WHG, Kostenki~14, Tianyuan), $4$ Neanderthals ($38\mathrm{k}$--$122\mathrm{k}$~BP: Vindija~33.16, Mezmaiskaya~1, Chagyrskaya, Altai), $3$ Denisovans ($72\mathrm{k}$--$110\mathrm{k}$~BP: Denisova~3, 4, 8), Sima de los Huesos ($430\mathrm{k}$~BP), and $4$ great apes ($6$--$14\;\mathrm{Myr}$: Chimpanzee, Bonobo, Gorilla, Orangutan; full specimen ledger in Appendix Table~\ref{tab:a1})---yields a strong monotonic toric molecular clock across all $16$ non-rCRS rings ($\rho_S = +0.822$, $p = 9.42\times 10^{-5}$; Figure~\ref{fig:H3}A).
+
+Direct transition diagnostics confirm why ancient DNA (aDNA) requires a taphonomic firewall: the anchor-extracted $(\mathrm{C\to T}+\mathrm{G\to A})/(\mathrm{T\to C}+\mathrm{A\to G})$ ratio sits at $0.33$--$0.50$ in Holocene/Upper Paleolithic \textit{H.~sapiens} ($5.3\mathrm{k}$--$40\mathrm{k}$~BP) but surges to $0.95$--$1.11$ across Neanderthals, Denisovans, and Sima de los Huesos ($38\mathrm{k}$--$430\mathrm{k}$~BP). Modeling this effect with an exact degree-6 circular mutagenesis polynomial on rCRS (Figure~\ref{fig:H3}B) and applying our symmetric Transition-Shielded firewall (TV-Shield, masking all $\mathrm{C\leftrightarrow T}$ and $\mathrm{G\leftrightarrow A}$ transitions identically in reference and query arrays) sharpens the $5.3\mathrm{k}$--$430\mathrm{k}$~BP hominin clock from raw $\rho_S = +0.578$ ($p=0.0490$) to $\rho_S = +0.670$ ($p = 0.0171$), cleanly resolving ancient \textit{H.~sapiens} ($0$--$314\;\mathrm{ppm}$), Neanderthals ($2,149$--$2,695\;\mathrm{ppm}$), Sima de los Huesos ($3,652\;\mathrm{ppm}$), and Denisovans ($7,375$--$8,794\;\mathrm{ppm}$).
+
+\atlasfigure{fig_H3_paleo_430kyr_chronology.png}{Track H3 --- 430,000-Year Paleo-mtDNA Toric Clock and Circular Degree-6 aDNA Deamination Firewall. \textbf{A:} Beyond-M2 toric distance (raw circles and TV-shielded crosses) vs.\ specimen age from $5.3\mathrm{k}$~BP to $14\;\mathrm{Myr}$ ($\rho_S = +0.822$, $p = 9.42\times 10^{-5}$). \textbf{B:} Exact degree-6 circular calibration of post-mortem deamination dose $\varepsilon$ (\%) on human rCRS PR2-ok share.}{fig:H3}
+
+\subsection{Track H4: Nuclear Mitochondrial Fossils (NUMTs) as a Natural Experiment}
+Fragments of \texttt{chrM} transfer into nuclear chromosomes both germlinely over evolutionary time and somatically in human tumors~\cite{Ju2015}. Nuclear mitochondrial DNA segments (NUMTs) therefore provide a direct natural experiment measuring how \texttt{chrM} syntax evolves once transplanted into the symmetrical, DNMT1-methylated nuclear genome. Auditing $n=23$ verified homologous human NUMTs ($16$ Ancient Fixed RefSeq pseudogenes with $\cos_{\mathrm{BM2}} < 0.80$ and $7$ Young Polymorphic insertions with $\cos_{\mathrm{BM2}} \ge 0.80$) against their exact coordinate-matched live rCRS slices reveals universal directional nuclearization (Table~\ref{tab:h4}, Figure~\ref{fig:H4}). Every single fossil ($23/23$, $p=2.38\times 10^{-7}$) relaxes $|\mathrm{GC\text{-}skew}|$; ancient fixed NUMTs lose $-0.299$ CpG O/E ($0.282$ vs.\ $0.619$, $p=4.18\times 10^{-3}$), $-4.55\%$ GC ($p=4.18\times 10^{-3}$), and $-0.089$ $|\mathrm{GC\text{-}skew}|$ ($16/16$, $p=3.05\times 10^{-5}$); and alignment-free toric divergence ($1-\cos_{\mathrm{BM2}}$) forms a precision nuclear fossilization clock against both $|\mathrm{GC\text{-}skew}|$ relaxation ($\rho_S = -0.954$, $p = 2.05\times 10^{-12}$) and CpG erosion ($\rho_S = -0.865$, $p = 1.04\times 10^{-7}$).
+
+\begin{table}[htbp]
+\centering
+\caption{Track H4: Paired Nuclearization Shifts of Human NUMTs ($n = 23$: $16$ Ancient Fixed, $7$ Young Polymorphic) vs.\ Coordinate-Matched Live rCRS Slices.}
+\label{tab:h4}
+\footnotesize
+\begin{tabular}{l r r r c r r}
+\toprule
+\textbf{Observable} & \textbf{Med NUMT} & \textbf{Med rCRS} & \textbf{Med Shift} & \textbf{Dec:Inc} & \textbf{Sign $p$} & \textbf{Clock $\rho_S$ ($p$)} \\
+\midrule
+\texttt{CpG\_OE} (All, $n=23$) & $0.475$ & $0.631$ & $-0.147$ & $18:5$ & $1.06\times 10^{-2}$ & $-0.865$ ($1.04\times 10^{-7}$) \\
+\texttt{|GC\_skew|} (All, $n=23$) & $0.295$ & $0.354$ & $-0.054$ & $23:0$ & $2.38\times 10^{-7}$ & $-0.954$ ($2.05\times 10^{-12}$) \\
+\texttt{GC\_pct} (All, $n=23$) & $40.19\%$ & $44.24\%$ & $-3.75\%$ & $17:6$ & $3.47\times 10^{-2}$ & $-0.688$ ($2.87\times 10^{-4}$) \\
+\texttt{PR2\_raw\_pct} (All, $n=23$) & $51.35\%$ & $51.30\%$ & $-0.47\%$ & $16:7$ & $9.31\times 10^{-2}$ & $-0.193$ ($3.78\times 10^{-1}$) \\
+\texttt{CpG\_OE} (Ancient, $n=16$) & $0.282$ & $0.619$ & $-0.299$ & $14:2$ & $4.18\times 10^{-3}$ & --- \\
+\texttt{|GC\_skew|} (Ancient, $n=16$) & $0.170$ & $0.206$ & $-0.089$ & $16:0$ & $3.05\times 10^{-5}$ & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\atlasfigure{fig_H4_numt_nuclear_fossils.png}{Track H4 --- Human Nuclear Mitochondrial Fossils ($n = 23$: $16$ Ancient Fixed vs.\ $7$ Young Polymorphic) paired against coordinate-matched live rCRS slices. \textbf{A:} Nuclear SBS1 methylation erodes ancient NUMT CpG O/E. \textbf{B:} Symmetrical nuclear replication relaxes $|\mathrm{GC\text{-}skew}|$ in $23/23$ fossils ($p = 2.38\times 10^{-7}$). \textbf{C:} Nuclear fossilization clock linking toric divergence ($1-\cos_{\mathrm{BM2}}$) to CpG erosion ($\rho_S = -0.865$, $p = 1.04\times 10^{-7}$).}{fig:H4}
+
+% ============================================================================
+% SECTION 4: CLINICAL & BASE-EDITING SAFETY ATLAS (TRACK H5)
+% ============================================================================
+\section{Clinical Variant Audit, Ascertainment Bias, and TALED/DdCBE Base-Editing Safety (Track H5)}
+\label{sec:h5}
+
+Paginated harvesting of all NCBI ClinVar mitochondrial single-nucleotide variants (disjoint local classification eliminating query-truncation artifacts) yields four benchmark cohorts: strict ClinVar Pathogenic ($n=32$), combined Pathogenic + Likely Pathogenic (P+LP, $n=118$), ClinVar Benign ($n=1,001$), and our unbiased Track~H2 Neutral Haplogroup panel ($n=547$; Table~\ref{tab:h5}, Figure~\ref{fig:H5}).
+
+\begin{table}[htbp]
+\centering
+\caption{Track H5: Three-Way Clinical Control (ClinVar Pathogenic, P+LP, ClinVar Benign, and Unbiased H2 Neutral Haplogroups) in Oriented 3-Bit $V_4$, Grantham Distance, and Zero-NMF Global NNLS.}
+\label{tab:h5}
+\fittable{%
+\footnotesize
+\begin{tabular}{l r r r r r r r r}
+\toprule
+\textbf{Cohort} & \textbf{$n$} & \textbf{Ti/Tv} & \textbf{Mean $\Delta\chi_{\mathrm{SW}}$} & \textbf{Mean $\Delta\chi_{\mathrm{RY}}$} & \textbf{Mean $\Delta\chi_{\mathrm{KM}}$} & \textbf{Grantham} & \textbf{NNLS G$>$A} & \textbf{ROS G$>$T} \\
+\midrule
+\textbf{Pathogenic (Strict)} & $32$ & $9.67$ & $+0.125$ & $+0.031$ & $-0.281$ & $63.0$ & $26.6\%$ & $0.0\%$ \\
+\quad CDS H12 ($+$ strand) & $16$ & $15.00$ & $+0.125$ & $+0.063$ & $-0.813$ & $68.9$ & --- & --- \\
+\quad CDS ND6 ($-$ strand) & $3$ & $3:0^{\ast}$ & $+0.333$ & $0.000$ & $+1.000$ & $35.8$ & --- & --- \\
+\textbf{Pathogenic + LP} & $118$ & $8.83$ & $-0.119$ & $+0.017$ & $-0.271$ & $65.1$ & $45.4\%$ & $0.0\%$ \\
+\textbf{ClinVar Benign} & $1,001$ & $17.20$ & $+0.184$ & $+0.013$ & $-0.027$ & $58.7$ & $23.0\%$ & $0.0\%$ \\
+\textbf{H2 Neutral Haplogroups} & $547$ & $15.09$ & $+0.060$ & $-0.004$ & $-0.049$ & $55.9$ & $14.8\%$ & $2.6\%$ \\
+\bottomrule
+\multicolumn{9}{l}{\scriptsize $^{\ast}$All $3$ strict Pathogenic \texttt{ND6} variants are transitions ($0$ transversions; regularized ratio $= 3.00$).}
+\end{tabular}}
+\end{table}
+
+Four clinical-genomic findings emerge from Track~H5:
+\begin{enumerate}
+    \item \textbf{Antipodal Strand Flip and Syndrome Stratification of the Keto--Amino Diode:} In the 12 L-strand OXPHOS genes (\texttt{CDS\_H12}), strict pathogenic mutations drive a sharp keto-to-amino collapse ($\Delta\chi_{\mathrm{KM}} = -0.813$, mean Kyte--Doolittle hydropathy drop $\Delta\mathrm{KD} = -2.58$; across all missense variants, Pathogenic vs.\ Benign $\Delta\mathrm{KD}$ yields $r_{\mathrm{rb}} = -0.342$, nominal $p = 0.0158$, $q_{\mathrm{BH}} = 0.0949$), whereas on the antipodal H-strand gene \texttt{ND6} the polarity inverts identically ($\Delta\chi_{\mathrm{KM}} = +1.000$, $\Delta\mathrm{KD} = +2.33$), reflecting opposite strand base-composition constraints. Stratifying P+LP ($n=118$) by explicit ClinVar trait strings shows uniform $\Delta\chi_{\mathrm{KM}} = -1.000$ across named respiratory syndromes (\texttt{LHON} $n=2$, \texttt{MELAS} $n=2$, \texttt{Leigh\_NARP} $n=2$, \texttt{MERRF} $n=1$; descriptive given small named subsets while $98/118$ carry broader \texttt{Mito\_OXPHOS\_Other} annotations with mean $\Delta\chi_{\mathrm{KM}} = -0.255$), whereas \texttt{Hearing\_Loss} (\texttt{MT-RNR1} drug-hypersensitivity loci, $n=2$) exhibits the inverse polarity ($\Delta\chi_{\mathrm{KM}} = +1.000$).
+    \item \textbf{ClinVar Benign Ascertainment Diagnostic:} Comparing ClinVar Benign directly against unbiased H2 global haplogroups exposes a massive reporting distortion: ClinVar Benign CDS variants are $85.1\%$ missense ($627/737$) versus only $29.9\%$ missense ($102/341$) in unbiased H2 neutral polymorphisms (Pathogenic vs.\ H2 Neutral missense/synonymous Fisher $p = 4.03\times 10^{-8}$, $q_{\mathrm{BH}} = 4.84\times 10^{-7}$; Pathogenic vs.\ Benign $p = 0.497$). Clinical laboratories routinely submit benign missense variants while filtering benign synonymous polymorphisms, explaining why ClinVar-only benchmarks systematically underestimate coding-severity discriminators.
+    \item \textbf{Zero-NMF NNLS Refutation of Oxidative $\mathrm{G>T}$ Dominance:} Across strict Pathogenic, P+LP, and Benign cohorts, deterministic global NNLS attributes exactly $0.0\%$ of mutational flux to oxidative 8-oxoG $\mathrm{G>T}$ transversions (vs.\ $2.6\%$ in H2 Neutral), confirming that replication-coupled strand-asymmetric transitions ($\mathrm{G>A}$, $\mathrm{T>C}$, $\mathrm{C>T}$, $\mathrm{A>G}$) dominate human mtDNA mutagenesis.
+    \item \textbf{16,569-bp Table~2 TALED and DdCBE Therapeutic Base-Editing Safety Map:} Addressing the bystander and off-target hazards of mitochondrial gene therapy~\cite{Fogleman2016,Mok2020,Cho2022}, we audited DdCBE ($\mathrm{C\to T}$ / $\mathrm{G\to A}$, canonically preferring $5'\text{-}\mathrm{TC}\text{-}3'$)~\cite{Mok2020} and TALED ($\mathrm{A\to G}$ / $\mathrm{T\to C}$)~\cite{Cho2022} across a $\pm 5\;\mathrm{bp}$ window, checking every overlapping CDS (\texttt{ATP8/ATP6}, \texttt{ND4L/ND4}), compound multi-edit codon, and tRNA/rRNA bystander under Table~2 across all $32$ strict Pathogenic SNVs ($118$ P+LP; Figure~\ref{fig:H6}): \textbf{TALED} actionable $= 13/32$ ($59/118$ P+LP), of which only $2$ ($12$ P+LP) have clean safe windows, $3$ ($22$) trigger RNA bystanders, $7$ ($24$) trigger missense bystanders, and $1$ (\texttt{m.13513G>A} in \texttt{ND5}) triggers a \textit{lethal Table~2 stop-gain bystander}; \textbf{DdCBE} actionable $= 16/32$ ($47/118$ P+LP; canonical $5'\text{-TC-}3'$ motif in $0/16$ strict and $12/47$ P+LP), yielding $1$ ($7$ P+LP) clean window, $6$ ($22$) RNA bystanders, $8$ ($17$) missense bystanders, and $1$ (\texttt{m.14487T>C} in \texttt{ND6}) lethal Table~2 stop bystander; and $3/32$ ($12/118$) non-editable transversions.
+\end{enumerate}
+
+\atlasfigure{fig_H5_clinvar_3bit_v4_and_nnls.png}{Track H5 --- Three-Way Clinical Control (ClinVar Pathogenic vs.\ Benign vs.\ H2 Neutral Haplogroups). \textbf{A:} Mean oriented 3-bit Klein $V_4$ shifts highlighting the antipodal \texttt{CDS\_H12} vs.\ \texttt{ND6} polarity flip. \textbf{B:} Zero-NMF global NNLS mutational attribution confirming $0.0\%$ ROS $\mathrm{G>T}$ in clinical cohorts. \textbf{C:} Mean missense Grantham severity across cohorts.}{fig:H5}
+
+\atlasfigure{fig_H6_taled_ddcbe_editing_safety_map.png}{Track H5 --- Therapeutic Base-Editing Safety Atlas across all $32$ strict ClinVar Pathogenic human mtDNA SNVs ($\pm 5\;\mathrm{bp}$ Table~2 window, auditing overlapping CDS and tRNA/rRNA bystanders). \textbf{A:} Actionability breakdown by editor and bystander severity. \textbf{B:} Positional $16,569\;\mathrm{bp}$ map distinguishing clean safe windows from missense, RNA, and lethal Table~2 stop-bystander traps.}{fig:H6}
+
+% ============================================================================
+% SECTION 5: ONCO-MITOCHONDRIAL SHIELD (TRACK H6)
+% ============================================================================
+\section{Dual-Layer Mito-Nuclear Anti-Cancer Shield Audit (Track H6)}
+\label{sec:h6}
+
+Cancer cells frequently decouple oxidative phosphorylation and suppress mitochondrial outer membrane permeabilization (MOMP) to evade apoptosis. Motivated by joint nuclear--mitochondrial tumor evolution~\cite{Ju2015,Perez2017}, Track~H6 audits both genomic layers of this defense simultaneously (Table~\ref{tab:h6}, Figure~\ref{fig:H7}): Layer~1 compiles $n = 228$ unique live somatic cancer mtDNA SNVs---decomposed into $145$ private SNVs from $40$ unique complete NCBI human tumor mtDNA rings across oncocytomas, carcinomas, leukemias, and gliomas after subtracting all neutral/benign haplogroup SNPs ($34.7\%$ missense, $2.04\%$ stops, $\Delta\chi_{\mathrm{KM}}=+0.034$) and $83$ ClinVar Neoplasm MT SNVs ($49.2\%$ missense, $1.49\%$ stops, $\Delta\chi_{\mathrm{KM}}=-0.084$; $5$ overlap strict ClinVar Pathogenic, and $18$ retained ClinVar Neoplasm variants also occur in H2 Neutral); Layer~2 queries the live NCI GDC Pan-Cancer paired tumor--normal API per gene across $18$ nuclear-encoded mitochondrial tumor-suppressor, MOMP apoptotic, and antiviral shield gatekeepers ($1,950$ paired somatic occurrences $\to n = 1,659$ unique GRCh38-flank-verified SNVs; per-gene breakdown in Appendix Table~\ref{tab:a2}).
+
+\begin{table}[htbp]
+\centering
+\caption{Track H6: Dual-Layer Mito-Nuclear Anti-Cancer Shield Somatic Mutation Audit (Layer~1: $n=228$ Live \texttt{chrM} Cancer SNVs; Layer~2: $n=1,659$ NCI GDC Nuclear Gatekeeper SNVs).}
+\label{tab:h6}
+\fittable{%
+\footnotesize
+\begin{tabular}{l r r r r r r r}
+\toprule
+\textbf{Genomic Layer / Module} & \textbf{$n$} & \textbf{CDS $n$} & \textbf{Stop-Gained} & \textbf{Stop \%} & \textbf{Mis \%} & \textbf{Mean $\Delta\chi_{\mathrm{KM}}$} & \textbf{Mean $\Delta\chi_{\mathrm{SW}}$} \\
+\midrule
+\textbf{Layer 1: \texttt{chrM} Cancer All} & $228$ & $165$ & $3$ & $1.82\%$ & $40.6\%$ & $-0.009$ & $+0.079$ \\
+\quad Complex I (\texttt{ND1--ND6}) & $67$ & $67$ & $2$ & $2.99\%$ & $38.1\%$ & $-0.075$ & $+0.284$ \\
+\quad Complex III (\texttt{CYTB}) & $62$ & $62$ & $0$ & $0.00\%$ & $35.5\%$ & $+0.032$ & $-0.065$ \\
+\quad Complex IV (\texttt{COX1--3}) & $22$ & $22$ & $1$ & $4.55\%$ & $38.1\%$ & $-0.273$ & $-0.091$ \\
+\quad Complex V (\texttt{ATP6/8}) & $14$ & $14$ & $0$ & $0.00\%$ & $78.6\%$ & $-0.214$ & $+0.143$ \\
+\midrule
+\textbf{Layer 2: Nuclear Shield (18 Genes)} & $1,659$ & $1,509$ & $70$ & $4.64\%$ & $74.5\%$ & $+0.002$ & $-0.527$ \\
+\quad TCA Oncometabolite (\texttt{IDH1/2, FH}) & $253$ & $238$ & $8$ & $3.36\%$ & $77.4\%$ & $-0.051$ & $-0.395$ \\
+\quad Complex II ETC (\texttt{SDHA--D}) & $273$ & $239$ & $8$ & $3.35\%$ & $78.8\%$ & $+0.022$ & $-0.542$ \\
+\quad mtDNA Maint.\ (\texttt{POLG, TFAM}) & $207$ & $184$ & $9$ & $4.89\%$ & $77.7\%$ & $+0.014$ & $-0.623$ \\
+\quad MOMP Apoptosis (\texttt{BAX, BAK1, VDAC1}) & $214$ & $194$ & $14$ & $7.22\%$ & $71.1\%$ & $+0.019$ & $-0.570$ \\
+\quad Antiviral (\texttt{MAVS/TOMM70/STING1/CGAS/PINK1/PRKN}) & $712$ & $654$ & $31$ & $4.74\%$ & $71.9\%$ & $+0.006$ & $-0.527$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Three key results stand out under BH-FDR control:
+\begin{itemize}
+    \item \textbf{Zero ROS $\mathrm{G>T}$ in Somatic Cancer mtDNA:} Global NNLS attributes $0.0\%$ of tumor mtDNA mutation flux to ROS $\mathrm{G>T}$ ($\mathrm{A>G}=31.9\%$, $\mathrm{T>C}=24.8\%$, $\mathrm{C>T}=23.5\%$, $\mathrm{G>A}=19.7\%$), directly refuting the common hypothesis that oxidative $\mathrm{G>T}$ damage drives somatic cancer mtDNA spectra. Meanwhile, premature Table~2 stop-gained truncations are enriched in cancer mtDNA ($3/165 = 1.82\%$: \texttt{m.4720G>A} \texttt{ND2}, \texttt{m.6264G>A} \texttt{COX1}, \texttt{m.11403G>A} \texttt{ND4}) relative to ClinVar Benign ($0/740$, Fisher $p = 5.97\times 10^{-3}$, $q_{\mathrm{BH}} = 0.0338$) and nominally relative to H2 Neutral ($0/343$, $p = 0.0338$, $q_{\mathrm{BH}} = 0.115$), while missense share ($40.6\%$) exceeds unbiased H2 Neutral ($29.9\%$, nominal $p = 0.0196$, $q_{\mathrm{BH}} = 0.0832$); the lower missense share relative to ClinVar Benign ($85.1\%$, $p = 2.53\times 10^{-29}$) directly reflects the ClinVar Benign missense ascertainment bias established in Track~H5.
+    \item \textbf{Severe Truncating and Missense Disruption of Nuclear Mitochondrial Gatekeepers:} Across the $18$ nuclear shield genes, somatic mutations exhibit strong $\mathrm{G/C\to A/T}$ loss ($\Delta\chi_{\mathrm{SW}} = -0.527$, $\mathrm{Ti/Tv}=1.68$), dramatically elevated missense selection ($74.5\%$ vs.\ \texttt{chrM} Cancer $40.6\%$, $p = 3.27\times 10^{-17}$; vs.\ H2 Neutral $p = 1.85\times 10^{-52}$), and $70/1,509$ ($4.64\%$, $p = 8.01\times 10^{-7}$ vs.\ H2 Neutral) premature stop-gained lesions, peaking in \textbf{MOMP Apoptosis} ($7.22\%$; \texttt{BAX} $8.45\%$, \texttt{BAK1} $6.78\%$, \texttt{VDAC1} $6.25\%$) and cytosolic DNA sensor \texttt{CGAS} ($8.60\%$), alongside recurrent canonical gain-of-function hotspots (\texttt{IDH1} R132H, $92$ cases; \texttt{IDH2} R172K, $19$ cases; \texttt{CGAS} R339H, $13$ cases).
+    \item \textbf{Explicit Anti-Overclaim Control on Viral-Associated TCGA Tumors:} Testing whether viral-associated TCGA projects (\texttt{CESC}, \texttt{HNSC}, \texttt{LIHC}, \texttt{STAD}; $n=179$ shield SNVs) exhibit higher APOBEC3 $\mathrm{TCW}$ editing than non-viral core TCGA tumors ($n=726$) yields a \textbf{null} difference ($26/179 = 14.5\%$ vs.\ $81/726 = 11.2\%$, Fisher $p = 0.244$; excluding \texttt{UCEC}/\texttt{SKCM} hypermutators, non-viral rises to $17.9\%$, $p = 0.387$). Thus, nuclear mitochondrial shield inactivation is a pan-cancer phenomenon rather than restricted to viral oncogenesis.
+\end{itemize}
+
+\atlasfigure{fig_H7_onco_mito_gatekeeper_audit.png}{Track H6 --- Dual-Layer Mito-Nuclear Anti-Cancer Shield Audit (\texttt{chrM} $n=228$ + NCI GDC Nuclear Shield $n=1,659$). \textbf{A:} Premature STOP truncation rates across OXPHOS complexes vs.\ the 18-gene Nuclear Shield ($4.64\%$). \textbf{B:} Zero-NMF NNLS attribution confirming $0.0\%$ ROS $\mathrm{G>T}$ in cancer mtDNA. \textbf{C:} Oriented Klein $V_4$ shift comparison across cancer mtDNA, Nuclear Shield, ClinVar Pathogenic, and H2 Neutral cohorts.}{fig:H7}
+
+% ============================================================================
+% SECTION 6: ZERO-PARAMETER TPI_p0, VUS TRIAGE & STOP TRAP (TRACK H7)
+% ============================================================================
+\section{Zero-Parameter Clinical Pathogenicity (\texorpdfstring{$\mathrm{TPI}_{p0}$}{TPI\_p0}), VUS Triage, and the Table~1 vs.\ Table~2 Stop Trap (Track H7)}
+\label{sec:h7}
+
+To avoid ClinVar ascertainment overfitting, we formulated a strictly parameter-free ($p = 0$), zero-ML, zero-magic-constant \textbf{Toric Pathogenicity Index} ($\mathrm{TPI}_{p0} \in [0,1]$) as the exact unweighted average of four orthogonal first-principles physical channels:
+\begin{equation}
+\mathrm{TPI}_{p0}(v) = \frac{1}{4}\Bigl(c_{\mathrm{pop}}(v) + c_{\mathrm{evo}}(v) + c_{V_4}(v) + c_{\mathrm{bio}}(v)\Bigr),
+\label{eq:tpi}
+\end{equation}
+where: (1)~$c_{\mathrm{pop}} \in \{0,1\}$ flags absence from the $547$ unbiased Track~H2 neutral haplogroup SNPs; (2)~$c_{\mathrm{evo}} \in [0,1]$ is the exact per-base evolutionary conservation ratio across the $16$ cached Track~H3 paleo-hominin ($12$) and great ape ($4$) rings spanning $14\;\mathrm{Myr}$; (3)~$c_{V_4} = \frac{1}{2}(1 - \Delta\chi_{\mathrm{KM}})$ on L-strand CDS/tRNA/rRNA (inverted symmetrically to $\frac{1}{2}(1 + \Delta\chi_{\mathrm{KM}})$ on H-strand \texttt{ND6} and minus-strand tRNAs; $0.5$ in D-loop); and (4)~$c_{\mathrm{bio}} \in [0,1]$ is bounded strictly by exact biochemical ceilings: $1.0$ for Table~2 stop-gain/start-loss/stop-loss, $0.0$ for synonymous/D-loop, $\frac{1}{2}\min(\mathrm{Grantham}/215, 1) + \frac{1}{2}\min(\mathrm{KD}_{\mathrm{pen}}/9.0, 1)$ for missense (since $\max\mathrm{Grantham} = 215$ for Cys$\leftrightarrow$Trp and $\mathrm{KD}$ span $= 9.0$ from Ile $+4.5$ to Arg $-4.5$), and $\min(-\Delta n_{\mathrm{HB}}/3.0, 1)$ for Nussinov-paired tRNA/local-rRNA stem hydrogen-bond breakage.
+
+\begin{table}[htbp]
+\centering
+\caption{Track H7: Exact Zero-RNG ROC-AUC Validation and Channel Ablation of $\mathrm{TPI}_{p0}$ Across Five Clinical, Blind Holdout, and Wet-Lab Expert-Panel Benchmarks.}
+\label{tab:h7}
+\fittable{%
+\footnotesize
+\begin{tabular}{l r r r r r r}
+\toprule
+\textbf{Validation Benchmark ($n_{\mathrm{pos}}$ vs.\ $n_{\mathrm{neg}}$)} & \textbf{$\mathrm{TPI}_{p0}$ AUC ($p$)} & \textbf{$c_{\mathrm{bio}}$} & \textbf{$c_{\mathrm{evo}}$} & \textbf{$c_{V_4}$} & \textbf{$c_{\mathrm{pop}}$} & \textbf{3600D} \\
+\midrule
+\textbf{Pathogenic vs.\ Benign} ($32$ vs.\ $1,001$) & $\mathbf{0.760}$ ($5.51\times 10^{-7}$) & $0.582$ & $0.723$ & $0.656$ & $0.583$ & $0.508$ \\
+\textbf{Blind Holdout LP vs.\ LB} ($86$ vs.\ $599$) & $\mathbf{0.819}$ ($1.03\times 10^{-21}$) & $0.785$ & $0.721$ & $0.668$ & $0.538$ & $0.535$ \\
+\textbf{ClinGen VCEP Path vs.\ Ben} ($95$ vs.\ $21$) & $\mathbf{0.821}$ ($4.10\times 10^{-6}$) & $0.726$ & $0.824$ & $0.595$ & $0.714$ & $0.557$ \\
+\midrule
+\textbf{Pathogenic vs.\ H2 Neutral}$^{\dagger}$ ($32$ vs.\ $547$) & $\mathbf{0.976}$ ($1.21\times 10^{-19}$) & $0.749$ & $0.832$ & $0.674$ & $1.000^{\dagger}$ & $0.539$ \\
+\textbf{ClinGen VCEP vs.\ H2 Neutral}$^{\dagger}$ ($95$ vs.\ $547$) & $\mathbf{0.974}$ ($1.71\times 10^{-49}$) & $0.826$ & $0.853$ & $0.614$ & $1.000^{\dagger}$ & $0.534$ \\
+\bottomrule
+\multicolumn{7}{l}{\scriptsize $^{\dagger}$In H2 Neutral contrasts, $c_{\mathrm{pop}}$ equals $0$ identically on H2 by construction ($c_{\mathrm{pop}}$ AUC $= 1.000$); the top three rows are strictly non-circular.}
+\end{tabular}}
+\end{table}
+
+With zero fitted parameters, $\mathrm{TPI}_{p0}$ achieves strictly non-circular out-of-sample ROC-AUC $0.819$ on the blind Likely Pathogenic vs.\ Likely Benign holdout ($p = 1.03\times 10^{-21}$), $0.821$ on FDA-recognized ClinGen Mitochondrial Disease VCEP expert-curated variants ($p = 4.10\times 10^{-6}$), and $0.760$ on strict Pathogenic vs.\ Benign ($p = 5.51\times 10^{-7}$; Table~\ref{tab:h7}, Figure~\ref{fig:H8}). Against H2 Neutral haplogroups, even the three non-population channels individually achieve strong discrimination ($c_{\mathrm{evo}}=0.832$--$0.853$, $c_{\mathrm{bio}}=0.749$--$0.826$, $c_{V_4}=0.614$--$0.674$), while combined $\mathrm{TPI}_{p0}$ reaches $0.974$--$0.976$ (noting transparently that $c_{\mathrm{pop}}$ contributes $1.000$ by definition against H2). Local single-SNV 3600D perturbation alone stays near chance ($0.508$--$0.557$). Importantly, our anti-overclaim firewall also reports two honest limitations: (i)~standalone Nussinov tRNA stem-breaking does not reach significance on the small strict Pathogenic tRNA set ($1/8 = 12.5\%$ vs.\ Benign $68/228 = 29.8\%$, $p = 0.443$; VCEP $17/44$ vs.\ $68/228$, $p = 0.287$), and (ii)~five strict ClinVar ``pathogenic'' mtDNA entries are actually non-OXPHOS or drug-resistance artifacts (\texttt{m.1621A>C} \texttt{CHST3} skeletal dysplasia; \texttt{m.2939C>A}, \texttt{m.2991T>C} chloramphenicol resistance; \texttt{m.6277G>A}, \texttt{m.7275T>C} familial colorectal cancer).
+
+\paragraph{Triage of 1,234 Disjoint ClinVar VUS and the 81.0\% Table~1 vs.\ Table~2 Stop Trap.}
+Scoring all $1,234$ disjoint ClinVar VUS identifies $665$ high-risk candidates ($\mathrm{TPI}_{p0} \ge 0.75$, absent from H2), $23$ hidden stop-gain/start-loss truncations, $21$ variants overlapping live somatic cancer mtDNA rings (led by \texttt{m.6264G>A} \texttt{COX1} stop-gain and \texttt{m.3249G>A} \texttt{TRNL1}, both $\mathrm{TPI}_{p0}=1.000$), and $115$ high-risk VUS with clean safe base-editing windows---including five $\mathrm{TPI}_{p0}=1.000$ TALED-clean truncating variants (\texttt{m.4974G>A} \texttt{ND2}, \texttt{m.8782G>A} \texttt{ATP6}, \texttt{m.9379G>A} \texttt{COX3}, \texttt{m.15170G>A} \texttt{CYTB}, \texttt{m.9984G>A} \texttt{COX3}; full Top-15 ledger in Appendix Table~\ref{tab:a3}). Crucially, auditing all $21$ \texttt{stop\_gained} variants present in the non-Pathogenic ClinVar VUS/Benign buckets (all $21$ residing in \texttt{ClinVar\_VUS}) uncovers a \textbf{dual-branch Table~1 vs.\ Table~2 hidden stop-codon trap}: exactly \textbf{$17/21$ ($81.0\%$)} are invisible to nuclear Table~1 pipelines (vs.\ $0/1$ in strict Pathogenic, Fisher $p = 0.227$ given $n_{\mathrm{path}}=1$)---$13$ \texttt{GGA/GGG/ATG$\to$AGA/AGG} mutations miscalled as Arg missense plus $4$ \texttt{TGA$\to$TAA} mutations (\texttt{m.6145G>A} \texttt{COX1}, \texttt{m.8529G>A} \texttt{ATP8}, \texttt{m.14838G>A} \texttt{CYTB}, \texttt{m.14976G>A} \texttt{CYTB}) miscalled as synonymous stop-retained (\texttt{*$\to$*})---alongside four \texttt{start\_loss} entries in Benign/Likely Benign (\texttt{m.3308T>C} \texttt{ND1}, \texttt{m.8527A>G} \texttt{ATP6}, \texttt{m.12338T>C} \texttt{ND5}, and Likely Benign \texttt{m.3308T>G} \texttt{ATA$\to$AGA}, Met$\to$STOP in \texttt{ND1}, itself miscalled as Ile$\to$Arg under Table~1).
+
+\atlasfigure{fig_H8_vus_triage_and_roc.png}{Track H7 --- Zero-Parameter ($\mathrm{TPI}_{p0}$) Pathogenicity Validation and Live ClinVar VUS Triage ($n = 1,234$). \textbf{A:} Exact ROC-AUC channel ablation across ClinGen VCEP, blind holdout, and neutral benchmarks. \textbf{B:} Bimodal separation of ClinVar Benign, Pathogenic, and VUS distributions. \textbf{C:} Top-15 highest-risk VUS ($\mathrm{TPI}_{p0}=1.000$) color-coded by somatic cancer overlap (red), clean TALED/DdCBE window (green), and bystander/transversion status (orange).}{fig:H8}
+
+% ============================================================================
+% SECTION 7: BLAST-BLIND HORIZON, MDPs & ENDOSYMBIONT BRIDGE (TRACK H8)
+% ============================================================================
+\section{BLAST-Blind Horizon, Non-Canonical MDPs, and the 1.5-Gyr Endosymbiont Bridge (Track H8)}
+\label{sec:h8}
+
+Applying the exact Jukes--Cantor substitution operator to the circular rCRS matrix $B_0$ across neutral divergence $\varepsilon \in [0\%, 50\%]$ reveals a dramatic gap between alignment-based seeds and alignment-free Klein $V_4$ invariants (Figure~\ref{fig:H9}A): at $\varepsilon = 40\%$ divergence, BLAST 11-mer seed survival collapses exponentially to $0.36\%$ (15-mer to $0.047\%$), whereas chiral $\cos(W_{--})$ retains $77.4\%$, $\cos(W_{-+})$ retains $73.3\%$, and $|\mathrm{GC\text{-}skew}|$ retains $46.7\%$. Furthermore, deterministic block-scrambling of \texttt{chrM} preserves alignment-free identity with $\cos_{\mathrm{BM2}} = 0.9591$ ($100\;\mathrm{bp}$ blocks) and $0.9844$ ($300\;\mathrm{bp}$ blocks), demonstrating complete invariance to large-scale genomic rearrangements.
+
+Auditing five known non-canonical mitochondrial-derived peptides (MDPs)---\texttt{MOTS-c} (12S rRNA, 16~aa), \texttt{SHLP2} (16S, 26~aa), \texttt{Humanin} (16S, 24~aa, BAX-binding anti-apoptotic; 1 somatic tumor hit, $1.3/100\;\mathrm{bp}$), \texttt{SHLP6} (16S, 20~aa, pro-apoptotic), and \texttt{SHMOOSE} (published 174-bp \texttt{ND5}-overlapping locus \texttt{12339..12512}, 58~aa, $90.4\%$ conservation; 2 tumor hits, $1.1/100\;\mathrm{bp}$)---reveals two structural insights. First, dual Table~1 vs.\ Table~2 translation directly proves why \texttt{MOTS-c} (\texttt{M*WQEMGYIFYP*KLR*} in Table~2 vs.\ \texttt{MRWQEMGYIFYPRKLR*} in Table~1), \texttt{SHLP2}, and \texttt{Humanin} (\texttt{...PVK*RA*} vs.\ \texttt{...PVKRRA*}) carry internal \texttt{AGA}/\texttt{AGG} stop codons under mitochondrial Table~2, requiring export to cytosolic Table~1 ribosomes to synthesize full-length bioactive peptides. Second, a blind 6-frame scan yielding $55$ cryptic ORFs ($\ge 16\;\mathrm{aa}$) triggers our \textbf{rRNA Background Conservation Firewall}: while rRNA-embedded MDPs average $98.6\%$ 14-Myr conservation, the host 12S/16S rRNA background itself averages $97.4\%$ ($\Delta = +1.25\%$), demonstrating that raw nucleotide conservation alone cannot prove peptide-level selection without host-rRNA structural controls (Figure~\ref{fig:H9}B).
+
+Finally, extending the circular FFT and CpG O/E invariants across $1.5$ billion years of endosymbiotic evolution---human \texttt{chrM} (\texttt{NC\_012920.1}, CpG O/E $0.641$, WW 10-bp SNR $1.48$), the ancestral jakobid protist \textit{Reclinomonas americana} mtDNA (\texttt{NC\_001823.1}, $69.0\;\mathrm{kb}$, CpG O/E $0.771$, SNR $2.41$), \textit{Saccharomyces cerevisiae} mtDNA (\texttt{NC\_001224.1}, $85.8\;\mathrm{kb}$, CpG O/E $1.606$, SNR $1.59$), and the $\alpha$-proteobacterial relative \textit{Rickettsia prowazekii} (\texttt{NC\_000963.1}, $100\;\mathrm{kb}$ slice, CpG O/E $0.727$, SNR $1.82$)---confirms that while exact human dicodon syntax turns over completely across $1.5\;\mathrm{Gyr}$ ($\cos_{\mathrm{BM2}} \in [-0.049, +0.088]$), all four lineages preserve the shared non-histone, non-DNMT1 bacterial physical regime opposite to human nuclear T2T-24 (CpG O/E $0.240$, $10.3\;\mathrm{nt}$ histone pitch; Figure~\ref{fig:H9}C).
+
+\atlasfigure{fig_H9_blast_blind_cryptic_mdps.png}{Track H8 --- BLAST-Blind Horizon, Non-Canonical MDPs, and 1.5-Gyr Endosymbiont Bridge. \textbf{A:} Exact divergence decay showing BLAST 11-mer collapse ($0.36\%$ at $40\%$) vs.\ Klein $V_4$ $\cos(W_{--})$ persistence ($77.4\%$). \textbf{B:} Known MDPs (\texttt{MOTS-c}, \texttt{SHLP2}, \texttt{Humanin}, \texttt{SHLP6}, \texttt{SHMOOSE}) benchmarked against host 12S/16S rRNA background conservation ($97.4\%$) and cancer somatic density. \textbf{C:} Shared non-histone, high-CpG endosymbiont regime across human \texttt{chrM}, \textit{Reclinomonas}, yeast, and \textit{Rickettsia} vs.\ nuclear T2T-24.}{fig:H9}
+
+% ============================================================================
+% SECTION 8: VIRAL SHUTDOWN & WET-LAB RNA-SEQ (TRACK H9)
+% ============================================================================
+\section{Viral--Mitochondrial Hijacking and Wet-Lab Transcriptomic Shutdown (Track H9)}
+\label{sec:h9}
+
+To test whether human respiratory viruses directly suppress the mitochondrial bioenergetic shield \textit{in vitro} and \textit{in vivo}, we audited the official NCBI GEO wet-lab RNA-seq count matrix \texttt{GSE147507} ($n = 78$ human samples, $21,797$ genes; Blanco-Melo et al., \textit{Cell} 2020~\cite{BlancoMelo2020}) using exact CPM normalization across $7$ matched virus-vs-mock/healthy contrasts (Table~\ref{tab:h9}, Figure~\ref{fig:H10}A). Because \texttt{chrM}-encoded transcripts were excluded upstream from the published GEO matrix ($n_{\mathrm{chrM}} = 0$), our pipeline evaluates all $23$ nuclear-encoded OXPHOS core subunits (Complexes~I--V) together with all $18$ nuclear mitochondrial shield gatekeepers, Warburg glycolysis, \texttt{APOBEC3A/B}, and interferon (IFN) markers.
+
+\begin{table}[htbp]
+\centering
+\caption{Track H9: Live Wet-Lab Human RNA-Seq Differential Expression ($\log_2\mathrm{FC}$, \texttt{GSE147507}, $n=78$ Samples) Across Seven Matched Viral Contrasts.}
+\label{tab:h9}
+\fittable{%
+\footnotesize
+\begin{tabular}{l r c r r r r r r r}
+\toprule
+\textbf{Contrast} & \textbf{OXPHOS (23)} & \textbf{Down:Up ($p$)} & \textbf{CI (10)} & \textbf{TCA/CII} & \textbf{POLG/TFAM} & \textbf{BAX/BAK} & \textbf{MAVS/cGAS} & \textbf{Warburg} & \textbf{IFN} \\
+\midrule
+\textbf{Calu3\_SARS2} & $\mathbf{-0.64}$ & $22:1$ ($5.7\times 10^{-6}$) & $-0.68$ & $-0.62$ & $-0.08$ & $-0.49$ & $+0.02$ & $-0.12$ & $+3.41$ \\
+\textbf{A549ACE2\_SARS2} & $\mathbf{-0.83}$ & $22:1$ ($5.7\times 10^{-6}$) & $-1.08$ & $-0.90$ & $+0.03$ & $-0.23$ & $-0.50$ & $+0.51$ & $+4.79$ \\
+\textbf{COVID19\_Lung} & $\mathbf{-1.73}$ & $22:1$ ($5.7\times 10^{-6}$) & $-1.78$ & $-1.69$ & $-2.15$ & $-0.19$ & $-2.57$ & $-0.48$ & $+5.30$ \\
+\textbf{A549\_RSV} & $\mathbf{-0.54}$ & $19:4$ ($2.6\times 10^{-3}$) & $-0.75$ & $-0.23$ & $+0.28$ & $+0.44$ & $+0.21$ & $+1.12$ & $+5.14$ \\
+\textbf{A549\_HPIV3} & $\mathbf{-0.43}$ & $17:6$ ($3.5\times 10^{-2}$) & $-0.97$ & $-0.12$ & $+0.35$ & $-0.15$ & $-0.24$ & $+0.31$ & $+6.16$ \\
+\textbf{NHBE\_SARS2} & $+0.06$ & $9:14$ ($4.0\times 10^{-1}$) & $+0.08$ & $-0.06$ & $-0.05$ & $+0.05$ & $-0.02$ & $+0.14$ & $+1.10$ \\
+\textbf{A549\_IAV} & $-0.04$ & $13:10$ ($6.8\times 10^{-1}$) & $-0.13$ & $+0.05$ & $-0.21$ & $-1.03$ & $-0.70$ & $+0.10$ & $-0.43$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+Productive SARS-CoV-2 infection drives near-unanimous collapse of nuclear OXPHOS across all three permissive systems ($22/23$ subunits downregulated in each, exact binomial $p = 5.72\times 10^{-6}$): Calu-3 ($-0.64\;\log_2\mathrm{FC}$), A549-ACE2 ($-0.83$, Complex~I $-1.08$, Warburg $+0.51$), and post-mortem COVID-19 human lung biopsies ($-1.73$, accompanied by deep collapse of \texttt{POLG/TFAM} $-2.15$ and \texttt{MAVS/cGAS} $-2.57$ alongside \texttt{APOBEC3A/B} $+1.15$ and IFN $+5.30$). RSV ($-0.54$, $p=2.6\times 10^{-3}$, Warburg $+1.12$) and HPIV3 ($-0.43$, $p=0.035$) trigger milder Complex~I-skewed suppression, whereas low-MOI NHBE ($+0.06$) and IAV ($-0.04$, selectively targeting \texttt{BAX/BAK1} $-1.03$) provide built-in specificity controls.
+
+In parallel, auditing $10$ canonical mitochondria-hijacking human RefSeq viruses (SARS-CoV-2, EBV, KSHV, HCMV, HBV, HCV, HPV-16, HPV-18, HIV-1, HTLV-1; Figure~\ref{fig:H10}B, Appendix Table~\ref{tab:a4}) spans the full CpG-stealth and strand-symmetry plane (from CpG-depleted HIV-1 $0.206$ and SARS-CoV-2 $0.408$ to high-CpG HCMV $1.193$), while paired testing of viral mitochondrial-hijacker CDS (\texttt{ORF3a/M}, \texttt{BHRF1}, \texttt{ORF16/K7}, \texttt{UL37}, \texttt{HBx}, \texttt{E6/E7}, \texttt{Vpr}, \texttt{Tax}) against rest-of-virus CDS honestly finds no universal single nucleotide-composition shift across all 10 viral families ($p \ge 0.18$).
+
+\atlasfigure{fig_H10_viral_mito_shutdown_wetlab.png}{Track H9 --- Viral Shutdown of the Mitochondrial Shield. \textbf{A:} Wet-lab \texttt{GSE147507} $\log_2\mathrm{FC}$ heatmap confirming $22/23$ OXPHOS subunit collapse across permissive SARS-CoV-2 models and human COVID-19 lungs ($p = 5.72\times 10^{-6}$). \textbf{B:} Ten mitochondria-hijacking human viruses mapped in $(\mathrm{CpG\;O/E}, \mathrm{PR2\text{-}ok})$ space relative to \texttt{chrM} and T2T-24. \textbf{C:} Anti-overclaim viral vs.\ non-viral TCGA shield audit confirming null APOBEC3 enrichment ($p = 0.244$).}{fig:H10}
+
+% ============================================================================
+% SECTION 9: DUAL-STRAND ARCHITECTURE, PEREZ FIREWALL & DNA FUELING (TRACK H10)
+% ============================================================================
+\section{Dual-Strand Complementarity, Perez (2017) Firewall, and Mito-to-Nucleus DNA Fueling (Track H10)}
+\label{sec:h10}
+
+\begin{theorem}[Dual-Strand $R$-Duality, 37/37 Zero-Exception Gene Bipartition, and Anticodon Pos-2 Inversion]
+\label{thm:h10}
+On circular human \texttt{chrM} (\texttt{NC\_012920.1}):
+\begin{enumerate}
+    \item \textbf{Exact $R$-Duality and Double-Stranded Tensor Annihilation:} Under reverse complementation $H = R(L)$, L-strand and H-strand polarities invert identically ($\chi_{\mathrm{KM}} = -0.2440 \leftrightarrow +0.2440$, $\mathrm{GC\text{-}skew} = -0.4098 \leftrightarrow +0.4098$), $W_{-+}$ is conserved while $W_{--}$ and $W_{+-}$ flip sign to machine precision, and the closed double-stranded concatenation $S \Vert R(S)$ ($33,136\;\mathrm{bp}$) annihilates $\|W_{--}\|_F = 0$ identically---rigorously elevating Perez (2017)'s mononucleotide M\"obius-loop parity ($T=A=9,218$, $C=G=7,350$~\cite{Perez2017}) to the full $64\times 64$ dicodon tensor space.
+    \item \textbf{37/37 Zero-Exception Strand Bipartition:} Every L-strand ($+$) gene ($28/28$: 12 CDS, 14 tRNAs, 2 rRNAs) is strictly Amino-polarized ($\chi_{\mathrm{KM}} < 0$), whereas every H-strand ($-$) gene ($9/9$: \texttt{ND6} and 8 tRNAs) is strictly Keto-polarized ($\chi_{\mathrm{KM}} > 0$), yielding an exact two-sided Fisher $p = 8.04\times 10^{-9}$ (and $p = 3.13\times 10^{-6}$ across the 22 tRNA bodies alone).
+    \item \textbf{Anticodon Position-2 Hydropathy Inversion Law:} Across all 22 mt-tRNAs, the central anticodon base (position~2, which pairs with codon position~2 governing amino-acid hydropathy) is Keto (\texttt{G/T}) in $7/8$ minus-strand tRNAs (mean $\chi_{\mathrm{KM}} = +0.750$) versus $4/14$ plus-strand tRNAs (mean $-0.429$; exact Mann--Whitney $p = 0.0094$, Fisher $p = 0.0237$), placing $6/6$ ($100\%$) hydrophobic \texttt{NUN}-codon tRNAs on the $(+)$ strand.
+    \item \textbf{Asynchronous Replication Wave and Shadow-Strand Stop Barrier:} Across $n = 101$ Major-Arc $100\;\mathrm{bp}$ sectors ($5.8$--$16.0\;\mathrm{kb}$), the Tanaka--Ozawa single-stranded H-strand exposure time $D_{\mathrm{ssH}}(x)$ correlates strongly with both $\mathrm{GC\text{-}skew}$ ($\rho_S = -0.361$, $p = 2.12\times 10^{-4}$) and $\chi_{\mathrm{KM}}$ ($\rho_S = -0.425$, $p = 9.63\times 10^{-6}$). Meanwhile, antisense shadow frames carry dense Table~2 stop barriers ($11.61\%$ in H12 vs.\ $8.57\%$ in \texttt{ND6}).
+\end{enumerate}
+\end{theorem}
+
+\begin{proposition}[Non-Numerological Modular-Wrap Identity and Control Firewall for Perez (2017)]
+\label{prop:perez}
+Let $S \in \mathcal{B}^{\mathbb{Z}/L\mathbb{Z}}$ be the clean $L=16,568\;\mathrm{bp}$ rCRS ring (skipping placeholder \texttt{N} at position~3107), with global count $N_{\mathrm{A+C}} = 10,305$ ($f_{\mathrm{A+C}} = 0.62198$). For any multi-turn circular window of length $W = qL + r$ ($0 \le r < L$), the circular $(\mathrm{A+C})$ sum obeys the exact arithmetic identity
+\begin{equation}
+S_{qL+r}(x) = q\,N_{\mathrm{A+C}} + S_r(x) \qquad \forall x \in \mathbb{Z}/L\mathbb{Z},
+\label{eq:modwrap}
+\end{equation}
+verified with $\max|\mathrm{err}| = 0$ for $W \in \{17711, 28657, 46368\}$~\cite{Perez2017}. On the single-turn window $W_0 = 6,765\;\mathrm{bp}$ (covering $40.8\%$ of the ring; baseline hits start at positions $14,753$--$14,759$ and wrap through the D-loop to position $4,950$), the exact joint-constraint hits ($\#(\mathrm{A+C}) = 4,181$ and $\#\mathrm{G} = 987$; $n_{\mathrm{base}} = 7$) decrease under single-base substitutions in $28.1\%$ of ClinVar Pathogenic SNVs versus $32.2\%$ of ClinVar Benign SNVs (exact Fisher $p = 0.704$) and $47.5\%$ of H2 Neutral SNPs ($p = 0.0436$). Thus, raw $6,765\;\mathrm{bp}$ hit collapse reflects non-specific integer perturbation over a $40.8\%$ circular arc rather than disease specificity; the genuine biological signal resides strictly in the directional Klein $V_4$ hydropathy shift $\Delta\chi_{\mathrm{KM}}$.
+\end{proposition}
+
+\paragraph{Wet-Lab Mito-to-Nucleus Nucleotide and Chromatin Fueling Circuit (\texttt{GSE147507}).}
+To guard against cell-type Simpson's paradox across the $78$ human RNA-seq samples of \texttt{GSE147507}, we computed both pooled Spearman $\rho_S$ and \textbf{within-series residualized Spearman} $\rho_S^{\mathrm{ws}}$ (subtracting each experimental series mean prior to ranking) between the 23-gene Nuclear OXPHOS Core and six nuclear DNA-supply and chromatin modules (Table~\ref{tab:h10}, Figure~\ref{fig:H11}B,C). ETC-coupled pyrimidine synthesis (\texttt{DHODH} $\rho_S=+0.676$, $q=1.1\times 10^{-10}$; module $\rho_S^{\mathrm{ws}}=+0.693$, $q=1.2\times 10^{-11}$), nuclear DNA replication/BER/HR repair (\texttt{OGG1} $+0.627$, \texttt{POLE} $+0.550$, \texttt{TK2} $+0.546$, \texttt{MUTYH} $+0.523$, \texttt{RRM2} $+0.490$, \texttt{RAD51} $+0.468$; module $\rho_S^{\mathrm{ws}}=+0.644$), and mitochondrial 1C purine supply (\texttt{SHMT2} $+0.441$; module $\rho_S^{\mathrm{ws}}=+0.352$) co-collapse tightly with OXPHOS, whereas antiviral dNTP weaponry (\texttt{CMPK2}, module $\rho_S^{\mathrm{ws}}=-0.320$) and the $\alpha$-ketoglutarate demethylase \texttt{TET2} ($\rho_S=-0.827$, $q=2.0\times 10^{-19}$; open-chromatin module $\rho_S^{\mathrm{ws}}=-0.451$, opposite to \texttt{DNMT1} $+0.393$) move in strict opposition.
+
+\begin{table}[htbp]
+\centering
+\caption{Track H10: Wet-Lab Coupling Between the 23-Gene Nuclear OXPHOS Core and Mito-to-Nucleus DNA Fueling / Chromatin Modules Across All $n = 78$ Human Samples (\texttt{GSE147507}).}
+\label{tab:h10}
+\fittable{%
+\footnotesize
+\begin{tabular}{l r r r l}
+\toprule
+\textbf{DNA Fueling / Chromatin Module} & \textbf{Genes} & \textbf{Pooled $\rho_S$ ($q_{\mathrm{BH}}$)} & \textbf{Within-Series $\rho_S^{\mathrm{ws}}$ ($q_{\mathrm{BH}}$)} & \textbf{Key Gatekeeper Genes (Pooled $\rho_S$)} \\
+\midrule
+\textbf{Pyrimidine\_ETC\_Mito} & $8$ & $+0.656$ ($4.1\times 10^{-10}$) & $\mathbf{+0.693}$ ($1.2\times 10^{-11}$) & \texttt{DHODH} ($+0.68$), \texttt{TK2} ($+0.55$), \texttt{RRM2} ($+0.49$) \\
+\textbf{Nuc\_DNA\_Repl\_Repair} & $14$ & $+0.579$ ($8.5\times 10^{-8}$) & $\mathbf{+0.644}$ ($6.1\times 10^{-10}$) & \texttt{OGG1} ($+0.63$), \texttt{POLE} ($+0.55$), \texttt{MUTYH} ($+0.52$) \\
+\textbf{Purine\_1C\_Mito} & $13$ & $+0.407$ ($4.3\times 10^{-4}$) & $\mathbf{+0.352}$ ($2.4\times 10^{-3}$) & \texttt{SHMT2} ($+0.44$), \texttt{GOT2} ($+0.41$), \texttt{DGUOK} ($+0.28$) \\
+\textbf{Chromatin\_Methyl\_SAM} & $5$ & $+0.361$ ($1.8\times 10^{-3}$) & $+0.186$ ($1.0\times 10^{-1}$) & \texttt{DNMT1} ($+0.39$), \texttt{MAT2A} ($+0.15$) \\
+\textbf{Chromatin\_Open\_Acetyl\_aKG} & $8$ & $-0.098$ ($3.9\times 10^{-1}$) & $\mathbf{-0.451}$ ($6.8\times 10^{-5}$) & \texttt{TET2} ($-0.83$), \texttt{ACLY} ($+0.39$) \\
+\textbf{Antiviral\_dNTP\_Weapon} & $4$ & $-0.125$ ($3.3\times 10^{-1}$) & $\mathbf{-0.320}$ ($5.2\times 10^{-3}$) & \texttt{CMPK2} ($-0.23$), \texttt{SAMHD1} ($-0.12$) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\atlasfigure{fig_H11_dual_strand_mito_dna_feeder.png}{Track H10 --- Dual-Strand Complementarity and Wet-Lab Mito-to-Nucleus DNA Fueling Circuit. \textbf{A:} Exact $37/37$ zero-exception strand bipartition of \texttt{chrM} ($p = 8.04\times 10^{-9}$). \textbf{B:} Wet-lab \texttt{GSE147507} $\log_2\mathrm{FC}$ heatmap showing coordinated collapse of \texttt{DHODH}, \texttt{SHMT2}, and DNA repair alongside \texttt{CMPK2} induction. \textbf{C:} Per-gene Spearman coupling with OXPHOS across all $n = 78$ samples.}{fig:H11}
+
+% ============================================================================
+% SECTION 10: THERMODYNAMICS & DRUG-MITOCHONDRIAL AUDIT (TRACKS H11-H12)
+% ============================================================================
+\section{Mitochondrial Thermodynamics, Febrile Uncoupling, and Antipyretic Drug Audit (Tracks H11--H12)}
+\label{sec:thermo_drug}
+
+\subsection{Track H11: SantaLucia Duplex Fragility, Arrhenius Kinetics, and Isothermal vs.\ Febrile Uncoupling}
+Evaluating the unified SantaLucia (1998) nearest-neighbor DNA duplex parameters~\cite{SantaLucia1998} at physiological salt ($[\mathrm{Na}^+]=0.15\;\mathrm{M}$) across all $165$ contiguous $100\;\mathrm{bp}$ sectors and all $38$ features reveals that the $22$ human mt-tRNA genes are significantly more thermally fragile than the $13$ OXPHOS CDS: median $T_m = 84.3^\circ\mathrm{C}$ (minimum $76.9^\circ\mathrm{C}$ in \texttt{TRND} and \texttt{TRNR}, followed by \texttt{TRNI} and \texttt{TRNG} at $79^\circ\mathrm{C}$) versus $86.6^\circ\mathrm{C}$ ($\Delta T_m = -2.2^\circ\mathrm{C}$, exact MW $p = 0.0315$; Figure~\ref{fig:H12}A). Under Arrhenius kinetics for single-stranded cytosine deamination ($E_a = 117\;\mathrm{kJ/mol}$~\cite{Frederico1990}), hydrolytic mutagenesis accelerates $1.54\times$ at $40.0^\circ\mathrm{C}$ high fever, $1.91\times$ at $41.5^\circ\mathrm{C}$ hyperpyrexia, $6.20\times$ inside an active $50^\circ\mathrm{C}$ mitochondrial matrix~\cite{Chretien2018}, and $10.57\times$ under combined matrix activity plus fever ($54^\circ\mathrm{C}$; Figure~\ref{fig:H12}C). Honestly, direct tRNA stem H-bond loss does not separate the small strict Pathogenic set ($4/8 = 50.0\%$) from Benign ($130/228 = 57.0\%$, $p = 0.729$) or H2 Neutral ($18/27 = 66.7\%$).
+
+In wet-lab \texttt{GSE147507}, contrasting $37^\circ\mathrm{C}$ isothermal cell infections against febrile \textit{in vivo} human COVID-19 lung biopsies reveals a striking regime inversion (Figure~\ref{fig:H12}B): the proton-leak uncoupler \texttt{UCP2} is strongly suppressed in isothermal viral models (\texttt{Calu3\_SARS2} $-1.37$, \texttt{A549ACE2\_SARS2} $-2.15$, \texttt{A549\_RSV} $-2.12$) yet surges $+3.36\;\log_2\mathrm{FC}$ ($\sim 10.3\times$) in \textit{in vivo} COVID-19 lungs alongside deep OXPHOS ($-1.73$), Complex~V assembly ($-1.66$), and $\mathrm{UPR}^{\mathrm{mt}}$ chaperone ($-1.69$) collapse. Because bulk post-mortem lung biopsies differ from monoculture epithelial lines in cellular composition (including myeloid/immune infiltration rich in \texttt{UCP2}), this inversion reflects combined \textit{in vivo} febrile and inflammatory tissue physiology rather than purely cell-intrinsic temperature. Across all $78$ samples, \texttt{Proton\_Leak\_Uncoupling} ($\rho_S=+0.782$, $\rho_S^{\mathrm{ws}}=+0.775$, $q=2.1\times 10^{-16}$), \texttt{ATP\_Synthase\_ComplexV} ($\rho_S=+0.720$, $\rho_S^{\mathrm{ws}}=+0.782$), and within-series \texttt{Cytosolic\_HeatShock} ($\rho_S^{\mathrm{ws}}=+0.447$, $q=5.0\times 10^{-5}$ vs.\ pooled $+0.137$) track OXPHOS positively, whereas \texttt{Pyrogenic\_Fever\_Axis} (\texttt{IL1B/IL6/TNF/PTGS2}) anti-couples strongly ($\rho_S=-0.702$, $\rho_S^{\mathrm{ws}}=-0.677$, $q=1.7\times 10^{-11}$).
+
+\atlasfigure{fig_H12_thermal_stability_and_uncoupling.png}{Track H11 --- Mitochondrial Thermodynamics, Febrile Stress, and Proton-Leak Uncoupling. \textbf{A:} SantaLucia (1998) duplex $T_m$ across \texttt{chrM} highlighting thermally fragile mt-tRNAs ($\Delta T_m = -2.2^\circ\mathrm{C}$, $p = 0.0315$). \textbf{B:} Wet-lab isothermal ($37^\circ\mathrm{C}$) vs.\ febrile \textit{in vivo} COVID-19 lung uncoupling heatmap showing \texttt{UCP2} inversion ($-2.15 \to +3.36$). \textbf{C:} Exact Arrhenius ssDNA cytosine deamination kinetics ($37\to 54^\circ\mathrm{C}$) with inset summarizing the null strict tRNA stem H-bond loss control ($50.0\%$ vs.\ $66.7\%$).}{fig:H12}
+
+\subsection{Track H12: Antipyretic Matrix Trapping, Viral Detox Collapse, and Direct Ruxolitinib Trial}
+\begin{proposition}[Zero-Parameter Henderson--Hasselbalch and Nernst IMM Drug-Trapping Law]
+\label{prop:drug}
+Across the inner mitochondrial membrane ($\mathrm{pH}_{\mathrm{IMS}} = 7.0 \to \mathrm{pH}_{\mathrm{matrix}} = 8.0$, $\Delta\Psi = -160\;\mathrm{mV}$), weak acids ($\mathrm{HA} \rightleftharpoons \mathrm{H}^+ + \mathrm{A}^-$) equilibrate across the lipid bilayer in neutral form and accumulate in the alkaline matrix by the exact ratio
+\begin{equation}
+R_{\mathrm{matrix}}(\mathrm{p}K_a) = \frac{1 + 10^{\mathrm{pH}_{\mathrm{matrix}} - \mathrm{p}K_a}}{1 + 10^{\mathrm{pH}_{\mathrm{IMS}} - \mathrm{p}K_a}}, \qquad
+\Phi_{\mathrm{Nernst}}(T) = \exp\!\left(\frac{|F\,\Delta\Psi|}{R_{\mathrm{gas}} T}\right),
+\label{eq:hh_nernst}
+\end{equation}
+where $\Phi_{\mathrm{Nernst}} = 398.0\times$ at $37^\circ\mathrm{C}$ ($368.8\times$ at $41^\circ\mathrm{C}$) drives lipophilic anion efflux back to the IMS to complete catalytic protonophore uncoupling whenever $\mathrm{p}K_a < \mathrm{pH}_{\mathrm{matrix}}$.
+\end{proposition}
+
+Applying Eq.~\eqref{eq:hh_nernst} to five clinical antipyretics cleanly partitions acidic NSAIDs/salicylates---Salicylate/Aspirin ($\mathrm{p}K_a=2.97$, $R_{\mathrm{matrix}}=10.00\times$), Diclofenac ($4.15$, $\log P=4.51$, $9.99\times$), Naproxen ($4.15$, $9.99\times$), and Ibuprofen ($4.45$, $9.97\times$)---as strong alkaline-matrix-trapped protonophores, whereas neutral Paracetamol/APAP ($\mathrm{p}K_a=9.38$, $\log P=0.46$, $R_{\mathrm{matrix}}=1.04\times$) is non-protonophoric and instead stresses mitochondria via CYP2E1$\to$NAPQI glutathione depletion (Figure~\ref{fig:H13}A).
+
+Auditing drug-detoxification pathways in live \texttt{GSE147507} (with Complex~V auto-discovered as 3 assembly factors \texttt{ATPAF1}, \texttt{ATPAF2}, \texttt{DMAC2L} due to upstream omission of catalytic $F_1/F_0$ subunits) reveals a critical dual vulnerability during viral OXPHOS shutdown (Table~\ref{tab:h12}, Figure~\ref{fig:H13}B,C): \texttt{APAP\_GSH\_Mito\_Detox} (\texttt{GCLC/GCLM/GPX4/SOD2/TXNRD2}) co-collapses strongly with OXPHOS (pooled $\rho_S=+0.740$, within-series $+0.602$, $q=8.7\times 10^{-9}$; \texttt{A549ACE2\_SARS2} $-1.21$, \texttt{COVID19\_Lung} $-0.91$), \texttt{Reye\_Mito\_BetaOxidation} (\texttt{CPT1A/CPT2/HADHA/HADHB}) co-collapses ($\rho_S=+0.602$, $\rho_S^{\mathrm{ws}}=+0.680$, $q=2.1\times 10^{-11}$; \texttt{A549ACE2\_SARS2} $-0.92$, \texttt{COVID19\_Lung} $-2.31$), and \texttt{PhaseII\_Drug\_Conjugation} (\texttt{UGT/SULT/GST}) shows the strongest within-series OXPHOS coupling ($\rho_S^{\mathrm{ws}}=+0.797$, $q=2.1\times 10^{-17}$), whereas \texttt{APAP\_JNK\_mPTP\_Cascade} ($\rho_S^{\mathrm{ws}}=+0.213$, $q=0.069$) and \texttt{COX\_PGE2\_Fever\_Targets} ($\rho_S^{\mathrm{ws}}=-0.193$, $q=0.091$) remain non-significant controls.
+
+Crucially, \texttt{Series16} of \texttt{GSE147507} provides a \textbf{direct wet-lab pharmacological intervention} with the JAK1/2 inhibitor \textbf{Ruxolitinib} in SARS-CoV-2-infected A549-ACE2 cells: Ruxolitinib obliterates \texttt{IFN\_Antiviral\_Alarm} by $-4.65\;\log_2\mathrm{FC}$ ($\sim 25$-fold) and trims pyrogenic cytokines, yet leaves OXPHOS ($+0.08$), Reye $\beta$-oxidation ($+0.12$), and APAP GSH detox ($+0.08$) virtually unrescued---proving that viral mitochondrial shutdown acts \textit{upstream} of JAK--STAT interferon signaling. Finally, all $4/4$ canonical \texttt{MT-RNR1} aminoglycoside-ototoxicity pharmacogenetic loci are verified across live ClinVar buckets (\texttt{m.1555A>G} Pathogenic, \texttt{m.1494C>T} Likely Pathogenic, \texttt{m.1095T>C} drug response, \texttt{m.827A>G} VUS/drug response).
+
+\begin{table}[htbp]
+\centering
+\caption{Track H12: Wet-Lab Viral Collapse of Drug-Detoxification Pathways, Within-Series OXPHOS Coupling ($n=78$), and Direct Ruxolitinib JAK1/2 Intervention (\texttt{GSE147507}).}
+\label{tab:h12}
+\fittable{%
+\footnotesize
+\begin{tabular}{l r r r r r r}
+\toprule
+\textbf{Drug / Detox Module (Genes)} & \textbf{Pooled $\rho_S$} & \textbf{Within-Series $\rho_S^{\mathrm{ws}}$ ($q_{\mathrm{BH}}$)} & \textbf{Calu3} & \textbf{A549-S2} & \textbf{Rux $\Delta$} & \textbf{COVID Lung} \\
+\midrule
+\textbf{Nuc\_OXPHOS\_23} ($23$) & $1.000$ & $1.000$ (ref) & $-0.64$ & $-0.83$ & $+0.08$ & $-1.73$ \\
+\textbf{PhaseII\_Drug\_Conjugation} ($8$) & $+0.315$ & $\mathbf{+0.797}$ ($2.1\times 10^{-17}$) & $-0.33$ & $-0.81$ & $+0.03$ & $-0.81$ \\
+\textbf{ATP\_Synthase\_ComplexV} ($3$) & $+0.720$ & $\mathbf{+0.782}$ ($1.2\times 10^{-16}$) & $-0.27$ & $-1.08$ & $+0.19$ & $-1.66$ \\
+\textbf{Reye\_Mito\_BetaOxidation} ($8$) & $+0.602$ & $\mathbf{+0.680}$ ($2.1\times 10^{-11}$) & $-0.23$ & $-0.92$ & $+0.12$ & $-2.31$ \\
+\textbf{APAP\_GSH\_Mito\_Detox} ($10$) & $+0.740$ & $\mathbf{+0.602}$ ($8.7\times 10^{-9}$) & $-0.27$ & $-1.21$ & $+0.08$ & $-0.91$ \\
+\textbf{IFN\_Antiviral\_Alarm} ($5$) & $-0.220$ & $\mathbf{-0.447}$ ($5.5\times 10^{-5}$) & $+3.83$ & $+5.31$ & $\mathbf{-4.65}$ & $+4.80$ \\
+\textbf{Pyrogenic\_Fever\_Axis} ($6$) & $-0.702$ & $\mathbf{-0.677}$ ($2.1\times 10^{-11}$) & $+3.66$ & $+2.44$ & $-0.12$ & $-0.16$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\atlasfigure{fig_H13_antipyretic_drug_mito_audit.png}{Track H12 --- Antipyretic and Anti-Inflammatory Drug--Mitochondrial Audit. \textbf{A:} Exact Henderson--Hasselbalch alkaline-matrix trapping ($10.0\times$ acidic NSAIDs vs.\ $1.04\times$ neutral paracetamol; Nernst efflux $398\times$). \textbf{B:} Wet-lab \texttt{GSE147507} detox/Reye collapse and direct Ruxolitinib trial showing $-4.65$ IFN silencing without OXPHOS rescue ($+0.08$). \textbf{C:} Per-gene Spearman coupling of drug-detox, Reye $\beta$-oxidation, and COX/PGE2 genes with the 23-gene Nuclear OXPHOS Core across all $n=78$ samples.}{fig:H13}
+
+% ============================================================================
+% SECTION 11: CENTRAL DOGMA CAUSAL CLOSURE (TRACK H13)
+% ============================================================================
+\section{Central Dogma Causal Closure: \texorpdfstring{DNA $\to$ RNA $\to$ tRNA $\to$ Mitoribosome}{DNA -> RNA -> tRNA -> Mitoribosome} (Track H13)}
+\label{sec:h13}
+
+Track~H13 closes the causal chain from circular DNA strand asymmetry all the way to mitochondrial translation and selective viral ribosome suppression (Table~\ref{tab:h13}, Figure~\ref{fig:H14}):
+\begin{enumerate}
+    \item \textbf{DNA-to-RNA G-Quadruplex and Ratner (1999) $\mathrm{G}_{3+}$ Hole-Sink Asymmetry:} Following the DNA guanine hole-transport mechanism~\cite{Ratner1999,Perez2017}, human \texttt{chrM} partitions $\mathrm{G}_{3+}$ runs $7.0\times$ asymmetrically onto the H-strand ($-$) template/\texttt{ND6} strand ($400$ $\mathrm{G}_{3+}$ runs and $5$ canonical G4 quadruplexes) versus the L-strand ($+$) coding strand carrying 12 mRNAs ($57$ $\mathrm{G}_{3+}$ runs, $0$ G4; exact binomial $p = 1.66\times 10^{-64}$ for $\mathrm{G}_{3+}$, $p = 0.0625$ for G4), insulating 12 sense mRNAs from co-transcriptional R-loop stalling and oxidative hole trapping.
+    \item \textbf{Ojala--Attardi tRNA Punctuation and Poly-A Stop Completion:} Exactly $6/13$ human OXPHOS CDS terminate in incomplete \texttt{T}/\texttt{TA} codons requiring \texttt{ELAC2} $3'$ tRNA cleavage ($7/13$ directly $3'$-flanked by a tRNA) followed by \texttt{MTPAP} polyadenylation to synthesize a functional \texttt{UAA} stop codon~\cite{Ojala1981}.
+    \item \textbf{Anticodon Position-35 Native-Strand Deamination Shield:} Across the 22 mt-tRNAs, the hydropathy-determining anticodon position~35 is shielded from $D_{\mathrm{ssH}}$ hydrolytic deamination by its native DNA strand in $17/22$ ($77.3\%$, exact binomial $p = 0.0169$; $7/8$ on the $-$ strand), whereas wobble position~34 ($9/22$, $p=0.523$) and position~36 ($9/22$, $p=0.523$) sit at chance.
+    \item \textbf{Strand-Asymmetric Taurine ($\tau\mathrm{m}^5\mathrm{U}_{34}$) Wobble-G Bottleneck on \texttt{ND6}:} Decoding \texttt{NNG} codons across the five taurine-modified 2-fold boxes (\texttt{TRNL1}, \texttt{TRNK}, \texttt{TRNQ}, \texttt{TRNE}, \texttt{TRNW}) requires \texttt{GTPBP3}/\texttt{MTO1}/\texttt{TRMU} $\tau\mathrm{m}^5\mathrm{U}_{34}$ wobble modification~\cite{Suzuki2011}. Because \texttt{ND6} sits on the G-rich H-strand, it carries $8$ \texttt{UUG} Leu codons ($4.60\%$ of its sequence) versus only $10$ ($0.28\%$) across all $12$ L-strand proteins combined---a \textbf{$16.6\times$ enrichment} (Fisher $p = 4.98\times 10^{-7}$), accompanied by $35.1\%$ vs.\ $5.0\%$ overall \texttt{NNG} codon usage and an inverse $20.0\%$ vs.\ $83.8\%$ \texttt{Met ATA} ($\mathrm{f}^5\mathrm{C}_{34}$) share (Figure~\ref{fig:H14}A). Across all five taurine boxes, \texttt{NNG} share reaches $60.6\%$ in \texttt{ND6} versus $11.7\%$ in H12 ($p = 4.13\times 10^{-10}$), mechanistically explaining why MELAS (\texttt{TRNL1}) and MERRF (\texttt{TRNK}) taurine-loss defects trigger selective \texttt{ND6}/Complex~I respiratory failure. Consistently, ClinVar Pathogenic tRNA variants concentrate on the 5 taurine tRNAs ($3/8$, $0.8/100\;\mathrm{bp}$) relative to H2 Neutral polymorphisms ($1/27$, Fisher $p = 0.0302$).
+    \item \textbf{Selective Viral Mitoribosome Shutdown in Wet-Lab \texttt{GSE147507}:} Auditing all $76$ pseudogene-free nuclear mitoribosome subunits (\texttt{MRPL*/MRPS*}) directly against $83$ cytosolic ribosome subunits (\texttt{RPL*/RPS*}) and $18$ cytosolic aaRS controls reveals that mitoribosome expression tracks Nuclear OXPHOS with near-perfect fidelity (pooled $\rho_S = +0.912$, within-series $\rho_S^{\mathrm{ws}} = +0.916$, $q_{\mathrm{BH}} = 6.4\times 10^{-31}$), outstripping cytosolic ribosomes ($+0.679$) and null cytosolic aaRS ($+0.180$, $q=0.13$). Conversely, the mitochondrial dsRNA degradosome (\texttt{mtRNA\_Degradosome\_dsRNA}: \texttt{PNPT1/SUPV3L1/REXO2/PDE12}, $\rho_S^{\mathrm{ws}} = -0.367$, $q = 1.6\times 10^{-3}$; \texttt{A549ACE2\_SARS2} $+0.88$) and \texttt{RNA\_Editing\_m6A\_Sensors} (\texttt{ADAR/ZC3HAV1/IFIH1}, $\rho_S^{\mathrm{ws}} = -0.513$, $q = 4.0\times 10^{-6}$) anti-couple with OXPHOS. Direct Mann--Whitney organelle selectivity tests confirm that SARS-CoV-2 suppresses mitoribosomes significantly harder than cytosolic ribosomes in both Calu-3 ($\Delta = -0.30\;\log_2\mathrm{FC}$, $r_{\mathrm{rb}}=-0.425$, $p = 3.83\times 10^{-6}$) and human COVID-19 lungs ($\Delta = -0.45$, $p = 0.0123$; whereas in \texttt{A549ACE2\_SARS2} both ribosome systems drop equally, $-0.59$ vs.\ $-0.56$, $\Delta = -0.02$, $p = 0.699$), while RSV ($\Delta = +0.45$, $p = 7.93\times 10^{-3}$) and HPIV3 ($\Delta = +0.63$, $p = 5.97\times 10^{-6}$) exhibit the inverse cytosolic-ribosome bias. Notably, Ruxolitinib produces a modest but highly specific relative rebound of mitoribosomes over cytosolic ribosomes ($\Delta = +0.09$, $r_{\mathrm{rb}}=+0.451$, $p = 9.43\times 10^{-7}$).
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\caption{Track H13: Wet-Lab Central Dogma Module Coupling ($n=78$) and Direct Mitoribosome (\texttt{MRPL/MRPS}, $76$ Genes) vs.\ Cytosolic Ribosome (\texttt{RPL/RPS}, $83$ Genes) Selectivity Tests in \texttt{GSE147507}.}
+\label{tab:h13}
+\fittable{%
+\footnotesize
+\begin{tabular}{l r r r r r r}
+\toprule
+\textbf{Central Dogma Module (Genes)} & \textbf{Pooled $\rho_S$} & \textbf{Within-Series $\rho_S^{\mathrm{ws}}$ ($q_{\mathrm{BH}}$)} & \textbf{Calu3} & \textbf{A549-S2} & \textbf{Rux $\Delta$} & \textbf{COVID Lung} \\
+\midrule
+\textbf{Mitoribosome\_MRPL\_MRPS} ($76$) & $+0.912$ & $\mathbf{+0.916}$ ($6.4\times 10^{-31}$) & $-0.44$ & $-0.59$ & $+0.10$ & $-1.55$ \\
+\textbf{Cyto\_Ribosome\_RPL\_RPS} ($83$) & $+0.661$ & $+0.679$ ($4.3\times 10^{-11}$) & $-0.13$ & $-0.56$ & $+0.00$ & $-1.09$ \\
+\textbf{mt\_aaRS\_19\_plus\_GatCAB} ($21$) & $+0.548$ & $+0.575$ ($1.3\times 10^{-7}$) & $-0.15$ & $-0.38$ & $+0.11$ & $-1.93$ \\
+\textbf{mtRNA\_Punctuation\_PolyA} ($9$) & $+0.245$ & $+0.369$ ($1.6\times 10^{-3}$) & $-0.34$ & $-0.08$ & $+0.08$ & $-1.60$ \\
+\textbf{mtDNA\_Transcription} ($7$) & $+0.452$ & $+0.325$ ($5.2\times 10^{-3}$) & $-0.19$ & $-0.03$ & $+0.06$ & $-2.28$ \\
+\textbf{Mito\_Translation\_Factors} ($10$) & $+0.371$ & $+0.204$ ($9.2\times 10^{-2}$) & $-0.13$ & $-0.10$ & $+0.10$ & $-1.92$ \\
+\textbf{Cyto\_aaRS\_Control} ($18$) & $+0.175$ & $+0.180$ ($1.3\times 10^{-1}$) & $+0.42$ & $-0.60$ & $+0.14$ & $-1.98$ \\
+\textbf{mt\_tRNA\_Wobble\_Mod} ($12$) & $+0.161$ & $-0.134$ ($2.4\times 10^{-1}$) & $+0.04$ & $+0.35$ & $+0.17$ & $-2.44$ \\
+\textbf{mtRNA\_Degradosome\_dsRNA} ($4$) & $-0.333$ & $\mathbf{-0.367}$ ($1.6\times 10^{-3}$) & $+0.00$ & $+0.88$ & $-0.02$ & $-0.54$ \\
+\textbf{RNA\_Editing\_m6A\_Sensors} ($13$) & $-0.626$ & $\mathbf{-0.513}$ ($4.0\times 10^{-6}$) & $+0.51$ & $+0.80$ & $-0.02$ & $-0.34$ \\
+\midrule
+\multicolumn{7}{l}{\textbf{Direct Organelle Ribosome Selectivity (\texttt{MRPL/MRPS} minus \texttt{RPL/RPS}):} Calu-3 $-0.30$ ($p=3.83\times 10^{-6}$); COVID-19 Lung $-0.45$ ($p=0.0123$);} \\
+\multicolumn{7}{l}{A549-ACE2 $-0.02$ ($p=0.699$); Ruxolitinib $\Delta = +0.09$ ($p=9.43\times 10^{-7}$); RSV $+0.45$ ($p=7.93\times 10^{-3}$); HPIV3 $+0.63$ ($p=5.97\times 10^{-6}$); IAV $-0.08$ ($p=0.301$).} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\atlasfigure{fig_H14_central_dogma_dna_rna_trna_closure.png}{Track H13 --- Central Dogma Causal Closure ($\mathrm{DNA \to RNA \to tRNA \to Mitoribosome}$). \textbf{A:} Strand-asymmetric taurine ($\tau\mathrm{m}^5\mathrm{U}_{34}$) codon bottleneck in \texttt{ND6} vs.\ H12 ($16.6\times$ \texttt{UUG}, $p = 4.98\times 10^{-7}$; $60.6\%$ vs.\ $11.7\%$ taurine 2-box \texttt{NNG}; $35.1\%$ vs.\ $5.0\%$ all \texttt{NNG}; and inverse $20.0\%$ vs.\ $83.8\%$ \texttt{Met ATA}). \textbf{B:} Wet-lab \texttt{GSE147507} Central Dogma $\log_2\mathrm{FC}$ heatmap contrasting mitochondrial RNA/tRNA/mitoribosome modules against cytosolic controls. \textbf{C:} Pooled vs.\ within-series residualized Spearman coupling ($\rho_S$) of all 10 Central Dogma modules with the 23-gene Nuclear OXPHOS Core ($n = 78$).}{fig:H14}
+
+% ============================================================================
+% SECTION 12: MASTER ANTI-OVERCLAIM FIREWALL LEDGER & DISCUSSION
+% ============================================================================
+\section{Master Anti-Overclaim Firewall Ledger and Discussion}
+\label{sec:discussion}
+
+To uphold strict scientific transparency and guard against selective reporting across 14 analytical tracks, Table~\ref{tab:firewall} seals every primary empirical finding alongside every explicitly falsified or scoped null hypothesis encountered in our audit.
+
+\begin{table}[htbp]
+\centering
+\caption{Master Anti-Overclaim and Zero-Numerology Firewall Ledger Across All 14 Tracks (v1.7.2, SHA-256 Verified).}
+\label{tab:firewall}
+\scriptsize
+\begin{tabularx}{\textwidth}{l l X}
+\toprule
+\textbf{Track / Audit Claim} & \textbf{Verdict} & \textbf{Exact Quantitative Basis \& Explicit Boundary Condition} \\
+\midrule
+\textbf{H0.} Algebraic \& Zero-RNG Gate & \textcolor{passgreen}{\textbf{PASS}} & $142/142$ self-tests passed; AST zero-RNG; PELT = exact DP ($\mathrm{err}=0.00$); Table~2 even fibers. \\
+\textbf{H1.} 25th Chr Regime vs.\ T2T-24 & \textcolor{passgreen}{\textbf{PASS}} & CpG O/E $0.641$ vs.\ $0.240$ ($2.67\times$); PR2 raw $53.8\%$ vs.\ $99.95\%$; WW 10-bp SNR $1.48$ (no histones). \\
+\textbf{H2.} OOA Atlas vs.\ Arctic CpG & \textcolor{warnamber}{\textbf{PASS / SCOPED}} & OOA BM2 $r_{\mathrm{rb}}=+0.768$ ($q=1.5\times 10^{-4}$). \textit{Firewall:} Arctic CpG shift is M-vs-N branch ancestry ($r_{\mathrm{rb}}=-0.981$, $p=2.0\times 10^{-12}$), not climate; Arctic N $\chi_{\mathrm{KM}}$ shift is tiny ($\Delta\approx 0.0009$, $n=4$). \\
+\textbf{H3.} 430-kyr Paleo Toric Clock & \textcolor{passgreen}{\textbf{PASS}} & All+Apes $\rho_S=+0.822$ ($p=9.4\times 10^{-5}$); TV-Shield sharpens hominin clock $0.578 \to +0.670$ ($p=0.0171$). \\
+\textbf{H4.} NUMT Fossilization Clock & \textcolor{passgreen}{\textbf{PASS}} & $|\mathrm{GC\text{-}skew}|$ relaxes $23/23$ ($p=2.4\times 10^{-7}$); clock $\rho_S=-0.954$ ($p=2.1\times 10^{-12}$) \& CpG $-0.865$. \\
+\textbf{H5.} 3-Way Clinic \& Editing Map & \textcolor{warnamber}{\textbf{PASS / CAVEAT}} & Antipodal H12/ND6 $\Delta\chi_{\mathrm{KM}}$ flip; ROS $\mathrm{G>T}=0.0\%$; TALED/DdCBE stop bystanders mapped. \textit{Firewall:} Benign $85.1\%$ missense ascertainment vs.\ $29.9\%$ neutral. \\
+\textbf{H6.} Mito-Nuclear Cancer Shield & \textcolor{warnamber}{\textbf{PASS / NULL}} & \texttt{chrM} ROS $\mathrm{G>T}=0.0\%$; Nuclear shield $4.64\%$ stops (MOMP $7.22\%$). \textit{Firewall:} Viral vs.\ non-viral TCGA APOBEC3 is \textbf{null} ($p=0.244$). \\
+\textbf{H7.} $\mathrm{TPI}_{p0}$ \& T1/T2 Stop Trap & \textcolor{warnamber}{\textbf{PASS / NULL}} & Non-circular Holdout AUC $0.819$, ClinGen VCEP $0.821$; $17/21$ ($81.0\%$) T1-blind VUS stops. \textit{Firewall:} Nussinov tRNA stem Fisher is \textbf{null} ($p=0.443$); H2 AUC $0.974$--$0.976$ includes $c_{\mathrm{pop}}=1.000$. \\
+\textbf{H8.} BLAST-Blind \& MDPs & \textcolor{warnamber}{\textbf{PASS / SCOPED}} & At $40\%$ div.\ 11-mer $0.36\%$ vs.\ $V_4$ $77.4\%$; 1.5-Gyr endosymbiont regime confirmed. \textit{Firewall:} MDP conservation ($98.6\%$) confounded by host rRNA ($97.4\%$). \\
+\textbf{H9.} Viral Shutdown vs.\ 10 Viruses & \textcolor{warnamber}{\textbf{PASS / NULL}} & Wet-lab SARS-CoV-2 OXPHOS $22:1$ down ($p=5.7\times 10^{-6}$). \textit{Firewall:} Paired viral hijacker vs.\ rest CDS composition is \textbf{null} ($p \ge 0.18$). \\
+\textbf{H10.} 37/37, Perez FW \& Fueling & \textcolor{warnamber}{\textbf{PASS / FALSIFIED}} & $37/37$ bipartition ($p=8.0\times 10^{-9}$); Pos-2 inversion ($p=0.0094$); \texttt{DHODH} $+0.68$. \textit{Firewall:} Perez 6765-bp hit-drop specificity \textbf{falsified} ($p=0.704$ vs.\ Benign). \\
+\textbf{H11.} Thermo \& Febrile \texttt{UCP2} & \textcolor{warnamber}{\textbf{PASS / NULL}} & tRNAs $\Delta T_m=-2.2^\circ\mathrm{C}$ ($p=0.0315$); \texttt{UCP2} inverts $-2.15 \to +3.36$ in vivo (tissue-composition scoped). \textit{Firewall:} Strict tRNA stem H-bond loss is \textbf{null} ($p=0.729$). \\
+\textbf{H12.} Drugs, Detox \& Ruxolitinib & \textcolor{warnamber}{\textbf{PASS / SCOPED}} & NSAID trap $10.0\times$ vs.\ APAP $1.04\times$; viral Phase-II/Reye/GSH collapse ($\rho_S^{\mathrm{ws}}=+0.60$--$+0.80$). \textit{Firewall:} Ruxolitinib silences IFN ($-4.65$) without rescuing OXPHOS ($+0.08$). \\
+\textbf{H13.} Central Dogma Closure & \textcolor{passgreen}{\textbf{PASS}} & $\mathrm{G}_{3+}$ $7.0\times$ ($p=1.7\times 10^{-64}$); Pos-35 shield $17/22$ ($p=0.0169$); \texttt{ND6} \texttt{UUG} $16.6\times$ ($p=5.0\times 10^{-7}$); Mitoribosome $\rho_S^{\mathrm{ws}}=+0.916$ ($q=6.4\times 10^{-31}$). \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Unified Physical Synthesis}
+Viewed together, Tracks~H0--H13 demonstrate that the 25th human chromosome cannot be understood as a miniature nuclear chromosome. A single root physical asymmetry---asynchronous strand-displacement replication of a closed, histone-free ring---cascades deterministically through every layer of mitochondrial biology:
+\begin{itemize}
+    \item \textbf{From Replication Physics to Protein Folding and Clinical Genetics:} Extended heavy-strand single-stranded exposure ($D_{\mathrm{ssH}}$) drives strong L-strand $\mathrm{A/C}$ vs.\ H-strand $\mathrm{G/T}$ polarization ($\chi_{\mathrm{KM}}=-0.244$), partitions $37/37$ genes without exception ($p=8.04\times 10^{-9}$), concentrates $7.0\times$ oxidative $\mathrm{G}_{3+}$ hole sinks onto the H-strand ($p=1.66\times 10^{-64}$), locks $17/22$ tRNA anticodon Pos-35 bases onto their deamination-protected strands ($p=0.0169$), and traps \texttt{ND6} in a $16.6\times$ taurine-dependent \texttt{UUG} codon bottleneck ($p=4.98\times 10^{-7}$). When clinical variants perturb this balance, the resulting $\Delta\chi_{\mathrm{KM}}$ keto--amino diode flips polarity antipodally between H12 and \texttt{ND6}, while $81.0\%$ of ClinVar VUS stop-gained lesions escape nuclear Table~1 pipelines.
+    \item \textbf{From Organelle Bioenergetics to Viral Pathology and Pharmacology:} Once SARS-CoV-2 suppresses mitochondrial OXPHOS and mitoribosomes ($22/23$ subunits down; $\rho_S^{\mathrm{ws}}=+0.916$) upstream of JAK--STAT signaling (as proven by Ruxolitinib non-rescue), the cell suffers a synchronized cascade: nuclear pyrimidine (\texttt{DHODH}) and BER/HR DNA repair (\texttt{OGG1/POLE/RAD51}) fuel lines collapse alongside mitochondrial GSH detoxification and Reye $\beta$-oxidation ($\rho_S^{\mathrm{ws}}=+0.602$--$+0.797$), simultaneously narrowing the biochemical safety margin for both acidic protonophoric NSAIDs ($10\times$ matrix-trapped) and GSH-consuming paracetamol during severe febrile viral illness.
+\end{itemize}
+
+\subsection{Limitations and Falsifiability Boundaries}
+Four explicit boundaries frame these findings:
+\begin{enumerate}
+    \item \textbf{Bulk RNA-Seq Resolution and Upstream \texttt{chrM} Filtering:} \texttt{GSE147507} is a bulk RNA-seq matrix lacking \texttt{chrM}-encoded transcripts and catalytic nuclear Complex~V subunits (\texttt{ATP5F1A--E}); although within-series residualization removes inter-series baseline confounding, single-cell mito-transcriptomic validation capturing all 13 \texttt{chrM} mRNAs and resolving immune vs.\ epithelial cell composition directly remains an essential next step.
+    \item \textbf{ClinVar Strict Pathogenic Sample Size:} Strict unambiguous ClinVar Pathogenic mtDNA SNVs number $n=32$ ($n=8$ in tRNAs), limiting statistical power for fine-grained tRNA stem tests; expanding through combined P+LP ($n=118$) and FDA-recognized ClinGen VCEP expert panels ($n=95$) resolves this power bottleneck for $\mathrm{TPI}_{p0}$ validation.
+    \item \textbf{Heteroplasmy and Tissue Thresholds:} $\mathrm{TPI}_{p0}$ evaluates variant-intrinsic physical pathogenicity at the sequence level without modeling patient-specific heteroplasmy percentages or tissue-specific biochemical thresholds, which should be integrated multiplicatively in future clinical decision support.
+    \item \textbf{In-Silico Base-Editor Windows:} Track~H5 audits a uniform $\pm 5\;\mathrm{bp}$ editing window; engineered high-precision DdCBE/TALED variants with narrower $2$--$3\;\mathrm{bp}$ windows or relaxed PAM/motif contexts can reduce the bystander burden quantified here.
+\end{enumerate}
+
+% ============================================================================
+% SECTION 13: DATA, CODE AVAILABILITY & CRYPTOGRAPHIC PROVENANCE
+% ============================================================================
+\section{Data, Code Availability, and Cryptographic Provenance}
+\label{sec:data}
+
+All primary datasets are publicly archived: human rCRS (\texttt{NC\_012920.1}), $73$ human haplogroup genomes, $17$ paleo-hominin/ape rings, $23$ NUMTs, $40$ tumor mtDNA rings, $10$ viral RefSeq genomes, and ClinVar/ClinGen VCEP cohorts via NCBI E-utilities; nuclear shield somatic variants via the NCI GDC API; and wet-lab human RNA-seq via NCBI GEO (\texttt{GSE147507}). The complete autonomous Zero-RNG verification engine (\texttt{human\_mito\_atlas\_v172.py}, MIT License), frozen input caches (\texttt{data\_human\_mito/}, \texttt{data\_mito/}), and all sealed outputs (\texttt{results\_human\_mito\_atlas/}) are openly archived at \url{https://github.com/Dr-Logvinovich/mito-torus-atlas}. The engine executes end-to-end in $69.82\;\mathrm{s}$ (\texttt{python3 human\_mito\_atlas\_v172.py -{}-all}, or \texttt{python3 human\_mito\_atlas\_v172.py -{}-all -{}-offline} using the archived caches) and seals SHA-256 provenance across all $17$ generated artifacts (Table~\ref{tab:receipt}).
+
+\begin{table}[htbp]
+\centering
+\caption{Cryptographic SHA-256 Provenance Receipt Sealed by \texttt{human\_mito\_atlas\_v172.py} (UTC \texttt{2026-12-10T16:01:47Z}, $142/142$ Self-Tests Passed, Runtime $69.82\;\mathrm{s}$).}
+\label{tab:receipt}
+\scriptsize
+\begin{tabular}{l l}
+\toprule
+\textbf{Artifact Filename} & \textbf{SHA-256 Digest (Exact Full Hash)} \\
+\midrule
+\texttt{human\_mito\_atlas\_v172.py} & \texttt{f1666a023d2711cc08b9fea30a5a3a0475eed9ea60fd22a805c2dc2a47c1f122} \\
+\texttt{human\_mito\_atlas\_v1\_results.json} & \texttt{910ccd2d5d9f0a03e989f0021d625606ce8df960231e3b8401b96a5342b3e72b} \\
+\texttt{HUMAN\_MITO\_ATLAS\_REPORT.md} & \texttt{d367053fe2ceda92c27f83fac745c7f443076b7e713c196eaa012de4fe9089e7} \\
+\texttt{fig\_H1\_chrM\_25th\_chromosome\_ring.png} & \texttt{caf52d189f3ee2902f4b2e451c3551c9fe4c8b987b5b7298ff0eab647dad8177} \\
+\texttt{fig\_H2\_global\_haplogroup\_atlas.png} & \texttt{13647e48ac2b202f82293023f5f4517f5c29b1eaa4056e4a8563d8f2a8edfe35} \\
+\texttt{fig\_H3\_paleo\_430kyr\_chronology.png} & \texttt{de0b9d3de29781f6643900ec21dface531492f7d3d3256927b573154b2e103f5} \\
+\texttt{fig\_H4\_numt\_nuclear\_fossils.png} & \texttt{141408826d7552585621787c048cb19e5fad07734175ddcea88083a07457dfad} \\
+\texttt{fig\_H5\_clinvar\_3bit\_v4\_and\_nnls.png} & \texttt{d5baf36e922ddaccd90bf1d57877102c0900719e9e8951a971846ea7c54c2686} \\
+\texttt{fig\_H6\_taled\_ddcbe\_editing\_safety\_map.png} & \texttt{8917004b62b401e2cfedc8370acc7f7209a3dd9828d8e85a3e702c9c47f8108f} \\
+\texttt{fig\_H7\_onco\_mito\_gatekeeper\_audit.png} & \texttt{7e9ffbc7207d481dea8991c92dbe23d02619153ccfb0c2245ac5773751774bc2} \\
+\texttt{fig\_H8\_vus\_triage\_and\_roc.png} & \texttt{6dc03adb9d4f4266dba6760f3af5ed29fc5c1d2fab62a83afcbddc5ae79621c9} \\
+\texttt{fig\_H9\_blast\_blind\_cryptic\_mdps.png} & \texttt{3cbb4b95876f1b3295c174186c35b723336e05188a10a280d9792f8c1f55be4b} \\
+\texttt{fig\_H10\_viral\_mito\_shutdown\_wetlab.png} & \texttt{011c6956c212bb9f695c40e2c5a6c10ba9a84bc58c0e7ee8277e5dc3c23fc6ed} \\
+\texttt{fig\_H11\_dual\_strand\_mito\_dna\_feeder.png} & \texttt{098bc349169166e60e7b13c44e681312b30321b72e9977f98869ede0851d8ee5} \\
+\texttt{fig\_H12\_thermal\_stability\_and\_uncoupling.png} & \texttt{1d356513821a3e53bee7671e72959bb72e2ef1c4a74fe4fafcdabb0bb41a15f8} \\
+\texttt{fig\_H13\_antipyretic\_drug\_mito\_audit.png} & \texttt{da5f15471c97ec781494217e1566e0d7d980761b9ba91e2d690cf542d8fda8f4} \\
+\texttt{fig\_H14\_central\_dogma\_dna\_rna\_trna\_closure.png} & \texttt{f607533de4dcebbe5f6eea041897e81160ad934475d0b2baec2cd5dca298d7b5} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ============================================================================
+% APPENDIX: SUPPLEMENTARY REFERENCE TABLES A1-A4
+% ============================================================================
+\clearpage
+\appendix
+\renewcommand{\thetable}{A\arabic{table}}
+\setcounter{table}{0}
+
+\section{Supplementary Reference Ledgers (Tracks H3, H6, H7, H9)}
+\label{sec:appendix}
+
+\begin{table}[htbp]
+\centering
+\caption{Track H3 Complete 17-Ring Paleo-mtDNA and Great Ape Chronology (\texttt{NC\_012920.1} Reference, Raw Beyond-M2, Chiral $W_{--}$, Symmetric TV-Shield, and aDNA Transition Ratio).}
+\label{tab:a1}
+\fittable{%
+\scriptsize
+\begin{tabular}{l l r l r r r r r}
+\toprule
+\textbf{Specimen} & \textbf{Group} & \textbf{Age (BP)} & \textbf{Accession} & \textbf{BM2 (ppm)} & \textbf{$W_{--}$ (ppm)} & \textbf{TV-Shield (ppm)} & \textbf{SNPs} & \textbf{CTGA/TCAG} \\
+\midrule
+Modern Human rCRS & modern\_sapiens & $0$ & \texttt{NC\_012920.1} & $0.0$ & $0.0$ & --- & --- & --- \\
+\"Otzi Iceman (K1f) & ancient\_sapiens & $5,300$ & \texttt{EU810403.1} & $10,011.6$ & $10,599.7$ & $0.0$ & $30$ & $0.36$ \\
+Loschbour WHG (U5b1a) & ancient\_sapiens & $8,000$ & \texttt{KC521455.1} & $7,401.6$ & $7,397.7$ & $0.0$ & $24$ & $0.41$ \\
+Kostenki 14 (U2) & ancient\_sapiens & $37,000$ & \texttt{FN600416.1} & $7,743.0$ & $6,745.5$ & $0.0$ & $20$ & $0.33$ \\
+Tianyuan (B) & ancient\_sapiens & $40,000$ & \texttt{KC417443.1} & $5,914.0$ & $5,659.0$ & $313.9$ & $16$ & $0.50$ \\
+Vindija 33.16 Neand. & neanderthal & $38,000$ & \texttt{NC\_011137.1} & $59,524.9$ & $62,473.4$ & $2,695.3$ & $197$ & $0.95$ \\
+Mezmaiskaya 1 Neand. & neanderthal & $65,000$ & \texttt{FM865411.1} & $62,626.8$ & $62,084.4$ & $2,690.0$ & $194$ & $1.11$ \\
+Chagyrskaya Neand. & neanderthal & $80,000$ & \texttt{MK388903.1} & $58,562.1$ & $60,013.5$ & $2,565.6$ & $184$ & $1.07$ \\
+Altai Neand. (Den 5) & neanderthal & $122,000$ & \texttt{KC879692.1} & $58,060.9$ & $60,496.8$ & $2,149.0$ & $179$ & $1.02$ \\
+Denisova 3 & denisovan & $72,000$ & \texttt{NC\_013993.1} & $133,009.4$ & $133,347.8$ & $7,376.5$ & $369$ & $1.09$ \\
+Denisova 4 & denisovan & $80,000$ & \texttt{FR695060.1} & $132,862.8$ & $133,414.9$ & $7,374.7$ & $369$ & $1.10$ \\
+Denisova 8 & denisovan & $110,000$ & \texttt{KT780370.1} & $118,847.3$ & $123,488.8$ & $8,794.0$ & $353$ & $1.07$ \\
+Sima de los Huesos & sima\_archaic & $430,000$ & \texttt{NC\_023100.1} & $113,758.7$ & $109,476.7$ & $3,651.7$ & $271$ & $1.11$ \\
+Chimpanzee (\textit{P. troglodytes}) & great\_ape & $6,000,000$ & \texttt{NC\_001643.1} & $373,484.1$ & $373,802.0$ & --- & --- & --- \\
+Bonobo (\textit{P. paniscus}) & great\_ape & $6,000,000$ & \texttt{NC\_001644.1} & $375,037.4$ & $374,007.2$ & --- & --- & --- \\
+Gorilla (\textit{G. gorilla}) & great\_ape & $8,500,000$ & \texttt{NC\_001645.1} & $404,373.3$ & $444,694.8$ & --- & --- & --- \\
+Orangutan (\textit{P. pygmaeus}) & great\_ape & $14,000,000$ & \texttt{NC\_001646.1} & $555,927.5$ & $480,917.8$ & --- & --- & --- \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Track H6 Layer~2 Per-Gene NCI GDC Paired Tumor--Normal Somatic Audit Across All 18 Nuclear Mitochondrial and Antiviral Shield Gatekeepers ($n = 1,659$ Unique GRCh38-Verified SNVs).}
+\label{tab:a2}
+\fittable{%
+\scriptsize
+\begin{tabular}{l l r r r r r r r}
+\toprule
+\textbf{Gene} & \textbf{Shield Module} & \textbf{Unique $n$} & \textbf{CDS $n$} & \textbf{Stop-Gained} & \textbf{Stop \%} & \textbf{Mis \%} & \textbf{Mean $\Delta\chi_{\mathrm{SW}}$} & \textbf{Mean $\Delta\chi_{\mathrm{KM}}$} \\
+\midrule
+\texttt{CGAS} & Antiviral\_MAVS\_cGAS & $99$ & $93$ & $8$ & $\mathbf{8.60\%}$ & $74.1\%$ & $-0.465$ & $-0.091$ \\
+\texttt{BAX} & MOMP\_Apoptosis & $82$ & $71$ & $6$ & $\mathbf{8.45\%}$ & $70.8\%$ & $-0.671$ & $+0.183$ \\
+\texttt{BAK1} & MOMP\_Apoptosis & $64$ & $59$ & $4$ & $\mathbf{6.78\%}$ & $69.1\%$ & $-0.672$ & $-0.063$ \\
+\texttt{PRKN} & Antiviral\_MAVS\_cGAS & $135$ & $124$ & $8$ & $\mathbf{6.45\%}$ & $73.3\%$ & $-0.570$ & $-0.052$ \\
+\texttt{VDAC1} & MOMP\_Apoptosis & $68$ & $64$ & $4$ & $\mathbf{6.25\%}$ & $73.3\%$ & $-0.353$ & $-0.103$ \\
+\texttt{SDHC} & Complex\_II\_ETC & $59$ & $50$ & $3$ & $6.00\%$ & $78.7\%$ & $-0.542$ & $-0.068$ \\
+\texttt{TFAM} & mtDNA\_Maintenance & $70$ & $56$ & $3$ & $5.36\%$ & $75.5\%$ & $-0.471$ & $-0.043$ \\
+\texttt{POLG} & mtDNA\_Maintenance & $137$ & $128$ & $6$ & $4.69\%$ & $78.7\%$ & $-0.701$ & $+0.044$ \\
+\texttt{MAVS} & Antiviral\_MAVS\_cGAS & $128$ & $117$ & $5$ & $4.27\%$ & $72.3\%$ & $-0.656$ & $+0.039$ \\
+\texttt{FH} & TCA\_Oncometabolite & $128$ & $118$ & $5$ & $4.24\%$ & $81.4\%$ & $-0.273$ & $+0.000$ \\
+\texttt{TOMM70} & Antiviral\_MAVS\_cGAS & $132$ & $124$ & $5$ & $4.03\%$ & $70.6\%$ & $-0.379$ & $+0.061$ \\
+\texttt{IDH1} & TCA\_Oncometabolite & $29$ & $28$ & $1$ & $3.57\%$ & $85.2\%$ & $-0.172$ & $-0.103$ \\
+\texttt{PINK1} & Antiviral\_MAVS\_cGAS & $124$ & $108$ & $3$ & $2.78\%$ & $68.6\%$ & $-0.532$ & $-0.024$ \\
+\texttt{SDHA} & Complex\_II\_ETC & $125$ & $109$ & $3$ & $2.75\%$ & $79.2\%$ & $-0.608$ & $-0.016$ \\
+\texttt{SDHD} & Complex\_II\_ETC & $42$ & $38$ & $1$ & $2.63\%$ & $81.1\%$ & $-0.571$ & $-0.095$ \\
+\texttt{SDHB} & Complex\_II\_ETC & $47$ & $42$ & $1$ & $2.38\%$ & $75.6\%$ & $-0.340$ & $+0.340$ \\
+\texttt{STING1} & Antiviral\_MAVS\_cGAS & $94$ & $88$ & $2$ & $2.27\%$ & $73.3\%$ & $-0.553$ & $+0.106$ \\
+\texttt{IDH2} & TCA\_Oncometabolite & $96$ & $92$ & $2$ & $2.17\%$ & $70.0\%$ & $-0.625$ & $-0.104$ \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Track H7 Top-15 Highest-Risk ClinVar VUS ($\mathrm{TPI}_{p0}=1.000$) Annotated with Table~2 Consequence, Live Somatic Cancer Overlap, and $\pm 5\;\mathrm{bp}$ Base-Editing Safety.}
+\label{tab:a3}
+\fittable{%
+\scriptsize
+\begin{tabular}{r l l l r r r c l}
+\toprule
+\textbf{Pos} & \textbf{Sub} & \textbf{Gene} & \textbf{Table~2 Consequence} & \textbf{$\mathrm{TPI}_{p0}$} & \textbf{$c_{\mathrm{evo}}$} & \textbf{$\Delta\chi_{\mathrm{KM}}$} & \textbf{Cancer?} & \textbf{Editor \& Window Safety} \\
+\midrule
+$6264$ & \texttt{G>A} & \texttt{COX1} & \texttt{stop\_gained} & $\mathbf{1.000}$ & $1.00$ & $-1.0$ & \textbf{YES} & \texttt{TALED} (Missense\_Bystander) \\
+$3249$ & \texttt{G>A} & \texttt{TRNL1} & \texttt{non\_coding} (stem break) & $\mathbf{1.000}$ & $1.00$ & $-1.0$ & \textbf{YES} & \texttt{TALED} (RNA\_Bystander) \\
+$4974$ & \texttt{G>A} & \texttt{ND2} & \texttt{stop\_gained} & $\mathbf{1.000}$ & $1.00$ & $-1.0$ & no & \texttt{TALED} (\textbf{Clean\_Safe\_Window}) \\
+$8782$ & \texttt{G>A} & \texttt{ATP6} & \texttt{stop\_gained} & $\mathbf{1.000}$ & $1.00$ & $-1.0$ & no & \texttt{TALED} (\textbf{Clean\_Safe\_Window}) \\
+$9379$ & \texttt{G>A} & \texttt{COX3} & \texttt{stop\_gained} & $\mathbf{1.000}$ & $1.00$ & $-1.0$ & no & \texttt{TALED} (\textbf{Clean\_Safe\_Window}) \\
+$15170$ & \texttt{G>A} & \texttt{CYTB} & \texttt{stop\_gained} & $\mathbf{1.000}$ & $1.00$ & $-1.0$ & no & \texttt{TALED} (\textbf{Clean\_Safe\_Window}) \\
+$9984$ & \texttt{G>A} & \texttt{COX3} & \texttt{stop\_gained} & $\mathbf{1.000}$ & $1.00$ & $-1.0$ & no & \texttt{TALED} (\textbf{Clean\_Safe\_Window}) \\
+$8529$ & \texttt{G>A} & \texttt{ATP8} & \texttt{stop\_gained} & $\mathbf{1.000}$ & $1.00$ & $-1.0$ & no & \texttt{TALED} (Lethal\_Stop\_Bystander) \\
+$9049$ & \texttt{G>A} & \texttt{ATP6} & \texttt{stop\_gained} & $\mathbf{1.000}$ & $1.00$ & $-1.0$ & no & \texttt{TALED} (Missense\_Bystander) \\
+$8570$ & \texttt{T>C} & \texttt{ATP8} & \texttt{stop\_loss} & $\mathbf{1.000}$ & $1.00$ & $-1.0$ & no & \texttt{DdCBE} (Missense\_Bystander) \\
+$15059$ & \texttt{G>A} & \texttt{CYTB} & \texttt{stop\_gained} & $\mathbf{1.000}$ & $1.00$ & $-1.0$ & no & \texttt{TALED} (Missense\_Bystander) \\
+$9205$ & \texttt{T>C} & \texttt{ATP6} & \texttt{stop\_loss} & $\mathbf{1.000}$ & $1.00$ & $-1.0$ & no & \texttt{DdCBE} (Missense\_Bystander) \\
+$15882$ & \texttt{G>A} & \texttt{CYTB} & \texttt{stop\_gained} & $\mathbf{1.000}$ & $1.00$ & $-1.0$ & no & \texttt{TALED} (Lethal\_Stop\_Bystander) \\
+$4788$ & \texttt{G>A} & \texttt{ND2} & \texttt{stop\_gained} & $\mathbf{1.000}$ & $1.00$ & $-1.0$ & no & \texttt{TALED} (Lethal\_Stop\_Bystander) \\
+$14748$ & \texttt{T>C} & \texttt{CYTB} & \texttt{start\_loss} & $\mathbf{1.000}$ & $1.00$ & $-1.0$ & no & \texttt{DdCBE} (Missense\_Bystander) \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Track H9 Live 10-Virus NCBI RefSeq Audit of Canonical Mitochondria-Hijacking Human Pathogens.}
+\label{tab:a4}
+\fittable{%
+\scriptsize
+\begin{tabular}{l l l r r r r r l}
+\toprule
+\textbf{Virus} & \textbf{Class} & \textbf{RefSeq Acc} & \textbf{Length} & \textbf{GC \%} & \textbf{CpG O/E} & \textbf{PR2 raw \%} & \textbf{$\chi_{\mathrm{KM}}$} & \textbf{Mitochondrial Hijacking Mechanism} \\
+\midrule
+SARS-CoV-2 & RNA\_Resp & \texttt{NC\_045512.2} & $29,903$ & $38.0\%$ & $0.408$ & $62.6\%$ & $+0.034$ & ORF9b$\to$TOM70/MAVS shutdown; OXPHOS suppression \\
+EBV (HHV-4) & DNA\_Onco & \texttt{NC\_007605.1} & $171,823$ & $59.5\%$ & $0.614$ & $81.1\%$ & $+0.010$ & BHRF1 (vBcl-2) directly blocks BAX/BAK MOMP \\
+KSHV (HHV-8) & DNA\_Onco & \texttt{NC\_009333.1} & $137,969$ & $53.8\%$ & $0.816$ & $77.7\%$ & $-0.025$ & ORF16 (vBcl-2) \& K7 block mitochondrial apoptosis \\
+HCMV (HHV-5) & DNA\_Herpes & \texttt{NC\_006273.2} & $235,646$ & $57.5\%$ & $1.193$ & $87.7\%$ & $+0.001$ & UL37x1 (vMIA) binds \& neutralizes BAX on OMM \\
+HBV & DNA\_Onco & \texttt{NC\_003977.2} & $3,182$ & $48.5\%$ & $0.535$ & $50.7\%$ & $+0.006$ & HBx binds VDAC3/MAVS; induces mitophagy \& HCC \\
+HCV & RNA\_Onco & \texttt{NC\_004102.1} & $9,646$ & $58.2\%$ & $0.731$ & $49.1\%$ & $+0.009$ & NS3/4A protease cleaves MAVS off mitochondria \\
+HPV-16 & DNA\_Onco & \texttt{NC\_001526.4} & $7,906$ & $36.5\%$ & $0.425$ & $59.1\%$ & $-0.006$ & E6/E7 block p53/BAX \& remodel cristae; APOBEC3+ \\
+HPV-18 & DNA\_Onco & \texttt{NC\_001357.1} & $7,857$ & $40.4\%$ & $0.525$ & $60.2\%$ & $+0.017$ & E6/E7 block p53/BAX \& remodel mitochondrial ROS \\
+HIV-1 & Retro & \texttt{NC\_001802.1} & $9,181$ & $42.1\%$ & $0.206$ & $52.6\%$ & $-0.070$ & Vpr binds ANT/VDAC permeability transition pore \\
+HTLV-1 & Retro\_Onco & \texttt{NC\_001436.1} & $8,507$ & $53.5\%$ & $0.580$ & $54.0\%$ & $-0.167$ & p13II/Tax localize to IMM, altering $\Delta\Psi$ \& ROS \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+% ============================================================================
+% REFERENCES
+% ============================================================================
+\clearpage
+\begin{thebibliography}{99}
+\small
+
+\bibitem{Anderson1981}
+Anderson, S. \textit{et al.} Sequence and organization of the human mitochondrial genome. \textit{Nature} \textbf{290}, 457--465 (1981).
+
+\bibitem{Andrews1999}
+Andrews, R.\,M. \textit{et al.} Reanalysis and revision of the Cambridge reference sequence for human mitochondrial DNA. \textit{Nat.\ Genet.} \textbf{23}, 147 (1999).
+
+\bibitem{Wallace1999}
+Wallace, D.\,C. Mitochondrial diseases in man and mouse. \textit{Science} \textbf{283}, 1482--1488 (1999).
+
+\bibitem{Nurk2022}
+Nurk, S. \textit{et al.} The complete sequence of a human genome. \textit{Science} \textbf{376}, 44--53 (2022).
+
+\bibitem{Ojala1981}
+Ojala, D., Montoya, J. \& Attardi, G. tRNA punctuation model of RNA processing in human mitochondria. \textit{Nature} \textbf{290}, 470--474 (1981).
+
+\bibitem{Tanaka1994}
+Tanaka, M. \& Ozawa, T. Strand asymmetry in human mitochondrial DNA mutations. \textit{Genomics} \textbf{22}, 327--335 (1994).
+
+\bibitem{JimenezMontano1996}
+Jim\'enez-Monta\~no, M.\,A., de la Mora-Bas\'a\~nez, C.\,R. \& P\"oschel, T. The hypercube structure of the genetic code explains conservative and non-conservative aminoacid substitutions in vivo and in vitro. \textit{BioSystems} \textbf{39}, 117--125 (1996).
+
+\bibitem{Sanchez2005}
+S\'anchez, R., Morgado, E. \& Grau, R. Gene algebra from a genetic code algebraic structure. \textit{J.\ Math.\ Biol.} \textbf{51}, 431--457 (2005).
+
+\bibitem{Benjamini1995}
+Benjamini, Y. \& Hochberg, Y. Controlling the false discovery rate: a practical and powerful approach to multiple testing. \textit{J.\ R.\ Stat.\ Soc.\ B} \textbf{57}, 289--300 (1995).
+
+\bibitem{Killick2012}
+Killick, R., Fearnhead, P. \& Eckley, I.\,A. Optimal detection of changepoints with a linear computational cost. \textit{J.\ Am.\ Stat.\ Assoc.} \textbf{107}, 1590--1598 (2012).
+
+\bibitem{Ju2015}
+Ju, Y.\,S. \textit{et al.} Frequent somatic transfer of mitochondrial DNA into the nuclear genome of human cancer cells. \textit{Genome Res.} \textbf{25}, 814--824 (2015).
+
+\bibitem{Fogleman2016}
+Fogleman, S., Santana, C., Bishop, C., Miller, A. \& Capco, D.\,G. CRISPR/Cas9 and mitochondrial gene replacement therapy: promising techniques and ethical considerations. \textit{Am.\ J.\ Stem Cells} \textbf{5}, 39--52 (2016).
+
+\bibitem{Mok2020}
+Mok, B.\,Y. \textit{et al.} A bacterial cytidine deaminase toxin enables CRISPR-free mitochondrial base editing. \textit{Nature} \textbf{583}, 631--637 (2020).
+
+\bibitem{Cho2022}
+Cho, S.-I. \textit{et al.} Targeted A-to-G base editing in human mitochondrial DNA with programmable deaminases. \textit{Cell} \textbf{185}, 1764--1776 (2022).
+
+\bibitem{BlancoMelo2020}
+Blanco-Melo, D. \textit{et al.} Imbalanced host response to SARS-CoV-2 drives development of COVID-19. \textit{Cell} \textbf{181}, 1036--1045 (2020). NCBI GEO \texttt{GSE147507}.
+
+\bibitem{Perez2017}
+Perez, J.-C. Sapiens mitochondrial DNA genome circular long range numerical meta structures are highly correlated with cancers and genetic diseases mtDNA mutations. \textit{J.\ Cancer Sci.\ Ther.} \textbf{9}, 512--527 (2017).
+
+\bibitem{SantaLucia1998}
+SantaLucia, J., Jr. A unified view of polymer, dumbbell, and oligonucleotide DNA nearest-neighbor thermodynamics. \textit{Proc.\ Natl.\ Acad.\ Sci.\ U.S.A.} \textbf{95}, 1460--1465 (1998).
+
+\bibitem{Frederico1990}
+Frederico, L.\,A., Kunkel, T.\,A. \& Shaw, B.\,R. A sensitive genetic assay for the detection of cytosine deamination: determination of rate constants and the activation energy. \textit{Biochemistry} \textbf{29}, 2532--2537 (1990).
+
+\bibitem{Chretien2018}
+Chr\'etien, D. \textit{et al.} Mitochondria are physiologically maintained at close to $50^\circ\mathrm{C}$. \textit{PLoS Biol.} \textbf{16}, e2003992 (2018).
+
+\bibitem{Ratner1999}
+Ratner, M. Electronic motion in DNA. \textit{Nature} \textbf{397}, 480--481 (1999).
+
+\bibitem{Suzuki2011}
+Suzuki, T., Nagao, A. \& Suzuki, T. Human mitochondrial tRNAs: biogenesis, function, structural aspects, and diseases. \textit{Annu.\ Rev.\ Genet.} \textbf{45}, 299--329 (2011).
+
+\bibitem{Logvinovich2026a}
+Logvinovich, V. \& Perez, J.-C. The keto-amino structural diode of the genetic code: from live human DNA-repair knockouts to 5,234 hereditary diseases and chiral base-editing safety. Zenodo Preprint / GitHub \texttt{Dr-Logvinovich/keto-amino-codon-diode} (2026).
+
+\bibitem{Logvinovich2026b}
+Logvinovich, V. \& Perez, J.-C. Alignment-free $64\times 64$ dicodon Klein $V_4$ torus syntax, convergent endothermy, and the Atlas-100 metazoan longevity benchmark. Zenodo Preprint / GitHub \texttt{Dr-Logvinovich/longevity-codon-torus} (2026).
+
+\end{thebibliography}
+
+\end{document}
